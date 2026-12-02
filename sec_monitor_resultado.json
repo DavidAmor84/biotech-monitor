@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "30/11/2026 19:58",
+  "generado": "02/12/2026 04:01",
   "periodo_dias": 7,
-  "desde": "2026-11-23",
-  "hasta": "2026-11-30",
+  "desde": "2026-11-25",
+  "hasta": "2026-12-02",
   "resumen": {
-    "total_filings": 16,
+    "total_filings": 17,
     "alertas_rojas": 0,
-    "alertas_verdes": 0,
-    "alertas_amarillas": 13,
-    "alertas_azules": 3,
-    "sin_novedad": 11
+    "alertas_verdes": 1,
+    "alertas_amarillas": 11,
+    "alertas_azules": 5,
+    "sin_novedad": 12
   },
   "tickers": {
     "SNDX": {
@@ -52,36 +52,9 @@
       "cik": "0001714899",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-11-23",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Krognes Steve E. (Director) → Ejercicio opción 125,000 acciones @ $5.28 | Post: 163,202 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "Denali Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1714899/000166623626000026/xslF345X06/wk-form4_1795471810.xml",
-          "form4_detail": {
-            "insider_nombre": "Krognes Steve E.",
-            "insider_cargo": "Director",
-            "transaccion_codigo": "M",
-            "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "125000",
-            "transaccion_precio": "5.28",
-            "transaccion_fecha": "2026-11-19",
-            "acciones_post": "163202",
-            "footnotes": "Includes 6,408 Unvested RSUs. The shares are held of record by The Steve Edward Krognes Revocable Trust U/A DTD 01/25/2016, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vest monthly thereafter.",
-            "es_rutinaria": true,
-            "resumen_detail": "Krognes Steve E. (Director) → Ejercicio opción 125,000 acciones @ $5.28 | Post: 163,202 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "azul",
-      "badge": "🔵",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "VKTX": {
@@ -101,9 +74,62 @@
       "cik": "0000875320",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "4",
+          "fecha": "2026-12-01",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "Garber Alan M (Director) → Ejercicio opción 5,320 acciones @ $125.11 | Post: 12,664 | Rutinaria/RSU/impuestos",
+          "detalle": "FORM 4",
+          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/xslF345X06/wk-form4_1796159607.xml",
+          "form4_detail": {
+            "insider_nombre": "Garber Alan M",
+            "insider_cargo": "Director",
+            "transaccion_codigo": "M",
+            "transaccion_tipo": "Ejercicio opción",
+            "transaccion_acciones": "5320",
+            "transaccion_precio": "125.11",
+            "transaccion_fecha": "2026-11-27",
+            "acciones_post": "12664",
+            "footnotes": "Transaction made pursuant to Dr. Garber's company approved trading plan under Rule 10b5-1, which was entered into on 8/27/2026. Fully vested.",
+            "es_rutinaria": true,
+            "resumen_detail": "Garber Alan M (Director) → Ejercicio opción 5,320 acciones @ $125.11 | Post: 12,664 | Rutinaria/RSU/impuestos"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
+        {
+          "form": "4",
+          "fecha": "2026-11-30",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos",
+          "detalle": "FORM 4",
+          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000301/xslF345X06/wk-form4_1796072795.xml",
+          "form4_detail": {
+            "insider_nombre": "Liu Joy",
+            "insider_cargo": "EVP and Chief Legal Officer",
+            "transaccion_codigo": "M",
+            "transaccion_tipo": "Ejercicio opción",
+            "transaccion_acciones": "7044",
+            "transaccion_precio": "155.57",
+            "transaccion_fecha": "2026-11-25",
+            "acciones_post": "26175",
+            "footnotes": "Transaction made pursuant to Ms. Liu's company approved trading plan under Rule 10b5-1, which was entered into on 8/21/2026. Fully vested.",
+            "es_rutinaria": true,
+            "resumen_detail": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        }
+      ],
+      "nivel": "azul",
+      "badge": "🔵",
       "error": null
     },
     "ALNY": {
@@ -257,36 +283,9 @@
       "cik": "0001831828",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-11-24",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "Skelton Laurence Matthew (Chief Commercial Officer) → Venta 2,728 acciones @ $26.75 | Post: 61,490 | Rutinaria/RSU/impuestos",
-          "detalle": "xslF345X06/form4-11242026_101138.xml",
-          "empresa_sec": "Vera Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1831828/000210808026000005/xslF345X06/form4-11242026_101138.xml",
-          "form4_detail": {
-            "insider_nombre": "Skelton Laurence Matthew",
-            "insider_cargo": "Chief Commercial Officer",
-            "transaccion_codigo": "S",
-            "transaccion_tipo": "Venta",
-            "transaccion_acciones": "2728",
-            "transaccion_precio": "26.7477",
-            "transaccion_fecha": "2026-11-23",
-            "acciones_post": "61490",
-            "footnotes": "Shares sold to solely satisfy tax withholding obligations incurred upon vesting of restricted stock units. The sale was mandated by the Issuer's election under its equity incentive plans to require the satisfaction of a tax withholding obligation to be funded by a \"sell-to-cover\" transaction and does not represent a discretionary trade by the reporting person. The price reported is a weighted-average price. These shares were sold in multiple transactions at prices ranging from $25.915 to $27.08, inclusive. The Reporting Person will provide upon request to the staff of the Securities and Exchange Commission, the Issuer or any security holder of the Issuer, full information regarding the number of shares sold at each separate price.",
-            "es_rutinaria": true,
-            "resumen_detail": "Skelton Laurence Matthew (Chief Commercial Officer) → Venta 2,728 acciones @ $26.75 | Post: 61,490 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "ACRV": {
@@ -515,6 +514,55 @@
       "validacion_empresa": "OK",
       "filings": [
         {
+          "form": "4",
+          "fecha": "2026-12-01",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "Flannelly Barry P (Chief Executive Officer) → Concesión 56,250 acciones @ $0.00 | Post: 56,250 | Rutinaria/RSU/impuestos",
+          "detalle": "PRIMARY DOCUMENT",
+          "empresa_sec": "Protara Therapeutics, Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026125472/xslF345X06/marketforms-74457.xml",
+          "form4_detail": {
+            "insider_nombre": "Flannelly Barry P",
+            "insider_cargo": "Chief Executive Officer",
+            "transaccion_codigo": "A",
+            "transaccion_tipo": "Concesión",
+            "transaccion_acciones": "56250",
+            "transaccion_precio": "0",
+            "transaccion_fecha": "2026-11-30",
+            "acciones_post": "56250",
+            "footnotes": "The shares being reported are being issued pursuant to a restricted stock unit (RSU) award, of which each RSU represents a contingent right to receive one share of Issuer's common stock. The RSUs vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date. The Options vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date.",
+            "es_rutinaria": true,
+            "resumen_detail": "Flannelly Barry P (Chief Executive Officer) → Concesión 56,250 acciones @ $0.00 | Post: 56,250 | Rutinaria/RSU/impuestos"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
+        {
+          "form": "8-K",
+          "fecha": "2026-11-30",
+          "nivel": "verde",
+          "badge": "🟢 ALTA",
+          "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
+          "detalle": "CURRENT REPORT",
+          "empresa_sec": "Protara Therapeutics, Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
+          "form4_detail": null,
+          "8k_detail": {
+            "items_detectados": [
+              "8.01"
+            ],
+            "clasificacion_item": null,
+            "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
+            "nivel_ajustado": "verde",
+            "badge_ajustado": "🟢 ALTA",
+            "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
+          },
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
+        {
           "form": "8-K",
           "fecha": "2026-11-30",
           "nivel": "amarillo",
@@ -540,8 +588,8 @@
           "prospecto_detail": null
         }
       ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "nivel": "verde",
+      "badge": "🟢",
       "error": null
     },
     "SENS": {
@@ -564,58 +612,33 @@
       "filings": [
         {
           "form": "4",
-          "fecha": "2026-11-24",
+          "fecha": "2026-11-30",
           "nivel": "azul",
           "badge": "🔵 INFO",
-          "resumen": "Flammer Martina M.D. (Chief Medical Officer) → Ejercicio opción 18,277 acciones @ $18.95 | Post: 78,763 | Rutinaria/RSU/impuestos",
+          "resumen": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos",
           "detalle": "FORM 4",
           "empresa_sec": "INSMED Inc",
-          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000179696026000022/xslF345X06/wk-form4_1795556599.xml",
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000140205126000044/xslF345X06/wk-form4_1796072765.xml",
           "form4_detail": {
-            "insider_nombre": "Flammer Martina M.D.",
-            "insider_cargo": "Chief Medical Officer",
+            "insider_nombre": "Lewis William",
+            "insider_cargo": "Director / Chair and CEO",
             "transaccion_codigo": "M",
             "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "18277",
-            "transaccion_precio": "18.95",
-            "transaccion_fecha": "2026-11-24",
-            "acciones_post": "78763",
-            "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on March 16, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first anniversary of the grant date and an additional 12.5% vest on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. The options become exercisable based on the following vesting schedule: 25% vest on the first day of the first month following the first anniversary of the date of grant and an additional 12.5% vest every six months thereafter until fully vested.",
+            "transaccion_acciones": "11764",
+            "transaccion_precio": "13.91",
+            "transaccion_fecha": "2026-11-27",
+            "acciones_post": "270822",
+            "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on August 27, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. This is the weighted average sales price representing 11,764 shares sold at prices ranging from $170.30 to $170.77 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. The options became exercisable based on the following vesting schedule: 25% vested on the first anniversary of the grant date and an additional 12.5% vested on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. All options are currently exercisable.",
             "es_rutinaria": true,
-            "resumen_detail": "Flammer Martina M.D. (Chief Medical Officer) → Ejercicio opción 18,277 acciones @ $18.95 | Post: 78,763 | Rutinaria/RSU/impuestos"
+            "resumen_detail": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos"
           },
           "8k_detail": null,
           "10q_detail": null,
           "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-11-24",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "8-K — Posible deuda/obligación financiera; revisar condiciones [Items: 1.01, 7.01, 9.01]",
-          "detalle": "8-K",
-          "empresa_sec": "INSMED Inc",
-          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "1.01",
-              "7.01",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger On November 23, 2026, Insmed Incorporated (the Company or Insmed ) entered into an Agreement and Plan of Merger (the Merger Agreement ) with Sanofi, a French soci t anonyme ( Parent ), and Polaris Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Parent ( Merger Sub ). The Merger Agreement provides that, among other things and on the terms and subject to the conditions of the Merger Agreement, (1) Merger Sub will merge with and into the Company (the Merger ), with the Company surviving the Merger as a wholly owned subsidiary of Parent, and (2) at the effective time of the Merger (the Effective Time ), each issued and outstanding share of common stock of the Company, par value $0.01 per share (the Company Common Stock ) as of immediately prior to the Effective Time (other than any shares of Company Common Stock that are held by Parent or Merger Sub or by any direct or indirect wholly owned subsidiary of the Company, Parent or Merger Sub) will be converted into the right to receive $175.00 in cash, without interest and subject to any withholding of taxes (the Merger Consideration ). The Board of Directors of the Company has approved the Merger Agreement and the transactions contemplated thereby and resolved to recommend that the Company s shareholders approve the Merger Agreement and the related plan of merger. Treatment of Company Equity Awards At the Effective Time, (1) each stock option of the Company that is subject only to time-based vesting ( Company Option ) that",
-            "nivel_ajustado": "amarillo",
-            "badge_ajustado": "🟡 MEDIA",
-            "resumen_ajustado": "8-K — Posible deuda/obligación financiera; revisar condiciones"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
         }
       ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "nivel": "azul",
+      "badge": "🔵",
       "error": null
     },
     "NWL": {
@@ -626,8 +649,143 @@
       "error": "Sin CIK SEC"
     }
   },
-  "alertas_criticas": [],
+  "alertas_criticas": [
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "8-K",
+      "fecha": "2026-11-30",
+      "nivel": "verde",
+      "badge": "🟢 ALTA",
+      "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
+      "detalle": "CURRENT REPORT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "8.01"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
+        "nivel_ajustado": "verde",
+        "badge_ajustado": "🟢 ALTA",
+        "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    }
+  ],
   "todos_filings": [
+    {
+      "ticker": "VRTX",
+      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
+      "form": "4",
+      "fecha": "2026-12-01",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "Garber Alan M (Director) → Ejercicio opción 5,320 acciones @ $125.11 | Post: 12,664 | Rutinaria/RSU/impuestos",
+      "detalle": "FORM 4",
+      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/xslF345X06/wk-form4_1796159607.xml",
+      "form4_detail": {
+        "insider_nombre": "Garber Alan M",
+        "insider_cargo": "Director",
+        "transaccion_codigo": "M",
+        "transaccion_tipo": "Ejercicio opción",
+        "transaccion_acciones": "5320",
+        "transaccion_precio": "125.11",
+        "transaccion_fecha": "2026-11-27",
+        "acciones_post": "12664",
+        "footnotes": "Transaction made pursuant to Dr. Garber's company approved trading plan under Rule 10b5-1, which was entered into on 8/27/2026. Fully vested.",
+        "es_rutinaria": true,
+        "resumen_detail": "Garber Alan M (Director) → Ejercicio opción 5,320 acciones @ $125.11 | Post: 12,664 | Rutinaria/RSU/impuestos"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "4",
+      "fecha": "2026-12-01",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "Flannelly Barry P (Chief Executive Officer) → Concesión 56,250 acciones @ $0.00 | Post: 56,250 | Rutinaria/RSU/impuestos",
+      "detalle": "PRIMARY DOCUMENT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026125472/xslF345X06/marketforms-74457.xml",
+      "form4_detail": {
+        "insider_nombre": "Flannelly Barry P",
+        "insider_cargo": "Chief Executive Officer",
+        "transaccion_codigo": "A",
+        "transaccion_tipo": "Concesión",
+        "transaccion_acciones": "56250",
+        "transaccion_precio": "0",
+        "transaccion_fecha": "2026-11-30",
+        "acciones_post": "56250",
+        "footnotes": "The shares being reported are being issued pursuant to a restricted stock unit (RSU) award, of which each RSU represents a contingent right to receive one share of Issuer's common stock. The RSUs vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date. The Options vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date.",
+        "es_rutinaria": true,
+        "resumen_detail": "Flannelly Barry P (Chief Executive Officer) → Concesión 56,250 acciones @ $0.00 | Post: 56,250 | Rutinaria/RSU/impuestos"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "VRTX",
+      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
+      "form": "4",
+      "fecha": "2026-11-30",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos",
+      "detalle": "FORM 4",
+      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000301/xslF345X06/wk-form4_1796072795.xml",
+      "form4_detail": {
+        "insider_nombre": "Liu Joy",
+        "insider_cargo": "EVP and Chief Legal Officer",
+        "transaccion_codigo": "M",
+        "transaccion_tipo": "Ejercicio opción",
+        "transaccion_acciones": "7044",
+        "transaccion_precio": "155.57",
+        "transaccion_fecha": "2026-11-25",
+        "acciones_post": "26175",
+        "footnotes": "Transaction made pursuant to Ms. Liu's company approved trading plan under Rule 10b5-1, which was entered into on 8/21/2026. Fully vested.",
+        "es_rutinaria": true,
+        "resumen_detail": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "8-K",
+      "fecha": "2026-11-30",
+      "nivel": "verde",
+      "badge": "🟢 ALTA",
+      "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
+      "detalle": "CURRENT REPORT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "8.01"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
+        "nivel_ajustado": "verde",
+        "badge_ajustado": "🟢 ALTA",
+        "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
     {
       "ticker": "TARA",
       "nombre": "Protara Therapeutics, Inc.",
@@ -652,6 +810,34 @@
         "badge_ajustado": "🟡 MEDIA",
         "resumen_ajustado": "Item 5.02: Cambio directivo relevante"
       },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "INSM",
+      "nombre": "INSMED Inc",
+      "form": "4",
+      "fecha": "2026-11-30",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos",
+      "detalle": "FORM 4",
+      "empresa_sec": "INSMED Inc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000140205126000044/xslF345X06/wk-form4_1796072765.xml",
+      "form4_detail": {
+        "insider_nombre": "Lewis William",
+        "insider_cargo": "Director / Chair and CEO",
+        "transaccion_codigo": "M",
+        "transaccion_tipo": "Ejercicio opción",
+        "transaccion_acciones": "11764",
+        "transaccion_precio": "13.91",
+        "transaccion_fecha": "2026-11-27",
+        "acciones_post": "270822",
+        "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on August 27, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. This is the weighted average sales price representing 11,764 shares sold at prices ranging from $170.30 to $170.77 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. The options became exercisable based on the following vesting schedule: 25% vested on the first anniversary of the grant date and an additional 12.5% vested on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. All options are currently exercisable.",
+        "es_rutinaria": true,
+        "resumen_detail": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos"
+      },
+      "8k_detail": null,
       "10q_detail": null,
       "prospecto_detail": null
     },
@@ -956,117 +1142,6 @@
         "footnotes": "Shares sold automatically to satisfy the mandatory tax withholding requirement upon vesting of restricted stock units. The price reported in Column 4 above reflects the weighted average price of 59,991 shares sold by a broker on November 23, 2026, to satisfy the payment of withholding tax liability of a group of employees of the Issuer, including the reporting persons. The proceeds of all such sales were allocated to the employees, including the reporting persons, on a pro rata basis. These securities are held by President and CEO, Dr. Peter Blume-Jensen, who is also Dr. Kristina Masson's spouse. Dr. Masson disclaims beneficial ownership of such securities except to the extent of her pecuniary interest therein. These securities are held by co-founder and EVP, Dr. Kristina Masson, who is also Dr. Blume-Jensen's spouse. Dr. Blume-Jensen disclaims beneficial ownership of such securities except to the extent of his pecuniary interest therein.",
         "es_rutinaria": true,
         "resumen_detail": "Blume-Jensen Peter (President and CEO) → Venta 13,884 acciones @ $1.20 | Post: 2,214,892 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "VERA",
-      "nombre": "Vera Therapeutics, Inc.",
-      "form": "4",
-      "fecha": "2026-11-24",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "Skelton Laurence Matthew (Chief Commercial Officer) → Venta 2,728 acciones @ $26.75 | Post: 61,490 | Rutinaria/RSU/impuestos",
-      "detalle": "xslF345X06/form4-11242026_101138.xml",
-      "empresa_sec": "Vera Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1831828/000210808026000005/xslF345X06/form4-11242026_101138.xml",
-      "form4_detail": {
-        "insider_nombre": "Skelton Laurence Matthew",
-        "insider_cargo": "Chief Commercial Officer",
-        "transaccion_codigo": "S",
-        "transaccion_tipo": "Venta",
-        "transaccion_acciones": "2728",
-        "transaccion_precio": "26.7477",
-        "transaccion_fecha": "2026-11-23",
-        "acciones_post": "61490",
-        "footnotes": "Shares sold to solely satisfy tax withholding obligations incurred upon vesting of restricted stock units. The sale was mandated by the Issuer's election under its equity incentive plans to require the satisfaction of a tax withholding obligation to be funded by a \"sell-to-cover\" transaction and does not represent a discretionary trade by the reporting person. The price reported is a weighted-average price. These shares were sold in multiple transactions at prices ranging from $25.915 to $27.08, inclusive. The Reporting Person will provide upon request to the staff of the Securities and Exchange Commission, the Issuer or any security holder of the Issuer, full information regarding the number of shares sold at each separate price.",
-        "es_rutinaria": true,
-        "resumen_detail": "Skelton Laurence Matthew (Chief Commercial Officer) → Venta 2,728 acciones @ $26.75 | Post: 61,490 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "INSM",
-      "nombre": "INSMED Inc",
-      "form": "4",
-      "fecha": "2026-11-24",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Flammer Martina M.D. (Chief Medical Officer) → Ejercicio opción 18,277 acciones @ $18.95 | Post: 78,763 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "INSMED Inc",
-      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000179696026000022/xslF345X06/wk-form4_1795556599.xml",
-      "form4_detail": {
-        "insider_nombre": "Flammer Martina M.D.",
-        "insider_cargo": "Chief Medical Officer",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "18277",
-        "transaccion_precio": "18.95",
-        "transaccion_fecha": "2026-11-24",
-        "acciones_post": "78763",
-        "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on March 16, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first anniversary of the grant date and an additional 12.5% vest on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. The options become exercisable based on the following vesting schedule: 25% vest on the first day of the first month following the first anniversary of the date of grant and an additional 12.5% vest every six months thereafter until fully vested.",
-        "es_rutinaria": true,
-        "resumen_detail": "Flammer Martina M.D. (Chief Medical Officer) → Ejercicio opción 18,277 acciones @ $18.95 | Post: 78,763 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "INSM",
-      "nombre": "INSMED Inc",
-      "form": "8-K",
-      "fecha": "2026-11-24",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "8-K — Posible deuda/obligación financiera; revisar condiciones [Items: 1.01, 7.01, 9.01]",
-      "detalle": "8-K",
-      "empresa_sec": "INSMED Inc",
-      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "1.01",
-          "7.01",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger On November 23, 2026, Insmed Incorporated (the Company or Insmed ) entered into an Agreement and Plan of Merger (the Merger Agreement ) with Sanofi, a French soci t anonyme ( Parent ), and Polaris Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Parent ( Merger Sub ). The Merger Agreement provides that, among other things and on the terms and subject to the conditions of the Merger Agreement, (1) Merger Sub will merge with and into the Company (the Merger ), with the Company surviving the Merger as a wholly owned subsidiary of Parent, and (2) at the effective time of the Merger (the Effective Time ), each issued and outstanding share of common stock of the Company, par value $0.01 per share (the Company Common Stock ) as of immediately prior to the Effective Time (other than any shares of Company Common Stock that are held by Parent or Merger Sub or by any direct or indirect wholly owned subsidiary of the Company, Parent or Merger Sub) will be converted into the right to receive $175.00 in cash, without interest and subject to any withholding of taxes (the Merger Consideration ). The Board of Directors of the Company has approved the Merger Agreement and the transactions contemplated thereby and resolved to recommend that the Company s shareholders approve the Merger Agreement and the related plan of merger. Treatment of Company Equity Awards At the Effective Time, (1) each stock option of the Company that is subject only to time-based vesting ( Company Option ) that",
-        "nivel_ajustado": "amarillo",
-        "badge_ajustado": "🟡 MEDIA",
-        "resumen_ajustado": "8-K — Posible deuda/obligación financiera; revisar condiciones"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "DNLI",
-      "nombre": "Denali Therapeutics Inc.",
-      "form": "4",
-      "fecha": "2026-11-23",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Krognes Steve E. (Director) → Ejercicio opción 125,000 acciones @ $5.28 | Post: 163,202 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "Denali Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1714899/000166623626000026/xslF345X06/wk-form4_1795471810.xml",
-      "form4_detail": {
-        "insider_nombre": "Krognes Steve E.",
-        "insider_cargo": "Director",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "125000",
-        "transaccion_precio": "5.28",
-        "transaccion_fecha": "2026-11-19",
-        "acciones_post": "163202",
-        "footnotes": "Includes 6,408 Unvested RSUs. The shares are held of record by The Steve Edward Krognes Revocable Trust U/A DTD 01/25/2016, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vest monthly thereafter.",
-        "es_rutinaria": true,
-        "resumen_detail": "Krognes Steve E. (Director) → Ejercicio opción 125,000 acciones @ $5.28 | Post: 163,202 | Rutinaria/RSU/impuestos"
       },
       "8k_detail": null,
       "10q_detail": null,

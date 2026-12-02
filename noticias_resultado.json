@@ -1,14 +1,39 @@
 {
-  "generado": "30/11/2026 20:09 UTC",
+  "generado": "02/12/2026 04:20 UTC",
   "plazo_horas": 72,
-  "desde": "2026-11-27",
-  "hasta": "2026-11-30",
+  "desde": "2026-11-29",
+  "hasta": "2026-12-02",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "SNDX",
+          "titulo": "Syndax’s Revuforj® (revumenib) Showed Higher Overall Response Rate Than Komzifti™ (ziftomenib) in Relapsed or Refractory NPM1-Mutated Acute Myeloid Leukemia in Indirect Treatment Comparison",
+          "resumen": "– Matching-adjusted indirect comparison showed statistically significant and clinically meaningful higher overall response rate (ORR) with Revuforj (56%) vs. Komzifti (33%) in adults with R/R NPM1m AML – – Patients treated with Revuforj were 71% more likely to achieve an overall response than those ",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 12:00 UTC",
+          "url": "https://finnhub.io/api/news?id=67a3fbc28811ddc150362cb931383729d5a256d33172d435cbe19b9aa2e3109e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "SNDX",
+          "titulo": "Syndax Pharmaceuticals Says Patients Treated With Revuforj Were 71% More Likely To Achieve An Overall Response Than Those Treated With Komzifti",
+          "resumen": "Syndax Pharmaceuticals (NASDAQ:SNDX), a commercial-stage biopharmaceutical company advancing innovative cancer therapies, today announced that results from a matching-adjusted indirect comparison of Revuforj®",
+          "fuente": "Benzinga",
+          "fecha": "01 Dec 2026 08:03 UTC",
+          "url": "https://finnhub.io/api/news?id=878978b870de39a4aa5caeb3030722b4e5e095792f5a50d6fbe647c1722e13ae",
+          "imagen": "",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 2
     },
     "ARGX": {
       "nombre": "ARGX",
@@ -33,6 +58,30 @@
       "noticias": [
         {
           "ticker": "VKTX",
+          "titulo": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
+          "resumen": "A lot depends on medium-term sales projections for Viking’s leading candidate.",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 22:20 UTC",
+          "url": "https://finnhub.io/api/news?id=4a7f2cee63201b389cf95b985581eb3232b74673a076fc5364636791f6c55dd4",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Life After Bariatric Surgery Is Getting Fresh Attention From Biotech",
+          "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 15:00 UTC",
+          "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
           "titulo": "Viking Therapeutics: My Take On Rumored M&A Interest From 3 Major Players (Upgrade)",
           "resumen": "Analyst rates Viking Therapeutics, Inc. a Buy as a credible acquisition target amid rumored M&A interest; VK2735 data showed 22% mean weight loss.",
           "fuente": "SeekingAlpha",
@@ -42,45 +91,33 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
-          "resumen": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
-          "fuente": "Yahoo",
-          "fecha": "28 Nov 2026 16:37 UTC",
-          "url": "https://finnhub.io/api/news?id=65475f7a7598edf6930ee89e98644f57d52ef53ff9d2e33cbcb8a682b8fd2824",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 3
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
         {
           "ticker": "VRTX",
-          "titulo": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-          "resumen": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
-          "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 15:40 UTC",
-          "url": "https://finnhub.io/api/news?id=d53f752b7e2a6273de67c85f4c4eb6bb3b04a0dcf92d56747ed5ab279f0ab233",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
+          "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
+          "resumen": "Vertex Pharmaceuticals Incorporated (VRTX) 9th Annual Evercore ISI HealthCONx Conference December 1, 2026 4:15 PM ESTCompany ParticipantsReshma Kewalramani...",
+          "fuente": "SeekingAlpha",
+          "fecha": "01 Dec 2026 20:11 UTC",
+          "url": "https://finnhub.io/api/news?id=74dab0e88a0b06112b82e452ac2208f7046a6d3f064f6f21c6af245a778163d3",
+          "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         },
         {
           "ticker": "VRTX",
-          "titulo": "What Is The Biggest Threat To Vertex Stock?",
-          "resumen": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "titulo": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
+          "resumen": "These stocks all soared more than 20% back in 2022, when the Nasdaq crashed by more than 33%.",
           "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 14:54 UTC",
-          "url": "https://finnhub.io/api/news?id=1a474c7f1d5d3003b7ec3502ffe3b6314c448959dd2c4b5df0a7d85403e73b20",
+          "fecha": "01 Dec 2026 17:50 UTC",
+          "url": "https://finnhub.io/api/news?id=d65404077c0676a0734690717cc922b760a503d45c0227b78f8dc83d0e1f3713",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -88,11 +125,11 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "Vertex Pharmaceuticals Up 22% in 6 Months: How to Play the Stock?",
-          "resumen": "Vertex gains from strong CF drug demand, with Alyftrek nine-month 2026 sales surging 272.2% year over year.",
+          "titulo": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
+          "resumen": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
           "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 13:45 UTC",
-          "url": "https://finnhub.io/api/news?id=ead02e5b729e52c63247dbaa74da578ccb61f2b90987d9ad0cdc17bb0a72e1d4",
+          "fecha": "01 Dec 2026 08:25 UTC",
+          "url": "https://finnhub.io/api/news?id=dcb1e2e81422e68f4851738e27e4dd054392877dd724a7a762d8ceebb2982401",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -100,11 +137,11 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "Did Vertex Stock Drop On Friday As Biotech Rose?",
-          "resumen": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "titulo": "Top Analyst Reports for Tesla, GE Vernova & Vertex",
+          "resumen": "Tesla, GE Vernova and Vertex navigate distinct growth opportunities and challenges as software expansion, power demand and pipeline catalysts shape their outlook.",
           "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 13:40 UTC",
-          "url": "https://finnhub.io/api/news?id=de4f8bd9fefb71dba49292f33656fe2735ca1fe8d6d7126bfa7120ce55b9c63a",
+          "fecha": "30 Nov 2026 20:31 UTC",
+          "url": "https://finnhub.io/api/news?id=e8e413bcc2999124045797929ad518fa5bdbd14aee4d9962332176f10ec0bac3",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -112,11 +149,11 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week",
-          "resumen": "Several drugmakers await regulatory decisions this month, but December starts relatively lightly after a series of early approvals and regulatory delays.",
+          "titulo": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
+          "resumen": "Canaccord termed the delay news as incrementally negative, but not thesis-changing for now, as reported by TheFly on Monday.",
           "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 10:52 UTC",
-          "url": "https://finnhub.io/api/news?id=0089c5123990fab7e26d35c154ed4cd251ca7f6f0d62f9ee510b95019d7cce15",
+          "fecha": "30 Nov 2026 20:07 UTC",
+          "url": "https://finnhub.io/api/news?id=f85117407fedfd34b22cebc84f6f0f98595cf5c5d05947d2a7cd9fc83a888e99",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -131,12 +168,12 @@
       "noticias": [
         {
           "ticker": "ALNY",
-          "titulo": "Regeneron: Dupixent Is Booming, And The Pipeline Is Heating Up",
-          "resumen": "Regeneron Pharmaceuticals is rated a Buy, as new R&D catalysts and Dupixent sales are up 36.8% YoY to â¬5.69 billion, supporting an attractive risk/reward ratio.",
-          "fuente": "SeekingAlpha",
-          "fecha": "28 Nov 2026 08:50 UTC",
-          "url": "https://finnhub.io/api/news?id=efd059eabc0141559ed688d90b156cdd62e63ffe75f83aa17dc0ab210af53a93",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1296183274/image_1296183274.jpg?io=getty-c-og",
+          "titulo": "Von Willebrand Disease Market Forecast Signals Strong Growth Potential at a CAGR of 8% Amid Evolving Treatment Paradigms and Pipeline Innovation | DelveInsight",
+          "resumen": "Recently published Von Willebrand Disease Market Insights report includes a comprehensive understanding of current treatment practices, Von Willebrand disease emerging drugs, market share of individual therapies, and current and forecasted market size from 2022 to 2036, segmented into leading market",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 15:31 UTC",
+          "url": "https://finnhub.io/api/news?id=65dda7bd479ba940c2f3eec2445504dc264ce2cd8f23a9bd14ca83d12f12bb2a",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
@@ -150,6 +187,30 @@
       "noticias": [
         {
           "ticker": "BEAM",
+          "titulo": "Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors",
+          "resumen": "Recursion Pharmaceuticals Inc. (NASDAQ:RXRX) is one of the 10 Stocks Delivering Eye-Popping Gains. Recursion Pharmaceuticals climbed by 12.18 percent on Monday to end at $3.04, as growing institutional interest in the biotech company helped fuel investor optimism. This followed a regulatory filing f",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 02:40 UTC",
+          "url": "https://finnhub.io/api/news?id=1eeda8da00619367cdf95842dcceebb23755f9e772a551c9b5fcbee92951df8d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "BEAM",
+          "titulo": "Pressure Cooker Picks: 10 Most Shorted Stocks Heading Into December",
+          "resumen": "Venture Global tops the most-shorted stocks at 96.17% of float, while nine others range from 35%-43%, creating potential squeeze plays.",
+          "fuente": "Benzinga",
+          "fecha": "30 Nov 2026 16:58 UTC",
+          "url": "https://finnhub.io/api/news?id=c16a0a10e0e69acf2fd9bca15a99c575a9bbb9edae4451e24e5f178e8611569e",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Short-squeeze-Team-Of-People-Holding-Hea.jpg?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "BEAM",
           "titulo": "Cathie Wood's Biotech Switch: Ark Cuts Illumina, Adds CRISPR and Recursion",
           "resumen": "Cathie Wood’s ARKK sold nearly $50M of Illumina while buying CRISPR, Recursion and other AI-driven biotech stocks during the Thanksgiving week.",
           "fuente": "Benzinga",
@@ -161,8 +222,8 @@
           "badge": "🔵"
         }
       ],
-      "nivel": "azul",
-      "total": 1
+      "nivel": "rojo",
+      "total": 3
     },
     "OCUL": {
       "nombre": "OCUL",
@@ -191,15 +252,53 @@
     },
     "GPCR": {
       "nombre": "GPCR",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "GPCR",
+          "titulo": "Life After Bariatric Surgery Is Getting Fresh Attention From Biotech",
+          "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 15:00 UTC",
+          "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "ABVX": {
       "nombre": "ABVX",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "ABVX",
+          "titulo": "ABIVAX Société Anonyme (ABVX) Discusses Obefazimod Clinical Evidence and Planned NDA Submission for Ulcerative Colitis Transcript",
+          "resumen": "ABIVAX SociÃ©tÃ© Anonyme (ABVX) Discusses Obefazimod Clinical Evidence and Planned NDA Submission for Ulcerative Colitis November 30, 2026 4:00 PM ESTCompany...",
+          "fuente": "SeekingAlpha",
+          "fecha": "30 Nov 2026 19:01 UTC",
+          "url": "https://finnhub.io/api/news?id=7ebb33b1dc23f153bd63e030f62b4ff82729b1a387e7ccaed029b0aab26b3734",
+          "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ABVX",
+          "titulo": "BTIG Reiterates Buy on Abivax, Maintains $175 Price Target",
+          "resumen": "BTIG  analyst Julian Harrison   reiterates Abivax (NASDAQ:ABVX) with a Buy and maintains $175 price target.",
+          "fuente": "Benzinga",
+          "fecha": "30 Nov 2026 10:57 UTC",
+          "url": "https://finnhub.io/api/news?id=a31009c5f580bd2f9b8620f926772758970d9485ffb2c8045fc5457825d8c703",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 2
     },
     "VERA": {
       "nombre": "VERA",
@@ -215,22 +314,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VERA",
-          "titulo": "Vera Therapeutics Is the Real Winner in Vertex’s FDA Delay. Its Rival Drug Already Sells",
-          "resumen": "Key TakeawaysThe FDA pushed back its decision on Vertex’s IgA nephropathy drug povetacicept by up to three months, and Vera Therapeutics jumped. Vera’s Trutakna, the first U.",
-          "fuente": "Yahoo",
-          "fecha": "28 Nov 2026 06:51 UTC",
-          "url": "https://finnhub.io/api/news?id=f3c47afc9c1040d65727ab7e0d8c0de770d6545b075daf7ffdeddbcf2954630e",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 1
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -240,9 +327,70 @@
     },
     "TARA": {
       "nombre": "TARA",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "TARA",
+          "titulo": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+          "resumen": "Healthcare stocks fell Monday afternoon with the NYSE Healthcare Index decreasing 0.6% and the State",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 18:50 UTC",
+          "url": "https://finnhub.io/api/news?id=1c8f28795741385915bb60be8957ceef09acfef3029a00a05b422727c84582c9",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Therapeutics Unveils Strong Clinical Results in Bladder Cancer and Pediatric Lymphatic Trials",
+          "resumen": "Protara Therapeutics reports positive interim Phase 2 data for TARA-002 in lymphatic malformations and bladder cancer while appointing Barry Flannelly as CEO.",
+          "fuente": "Benzinga",
+          "fecha": "30 Nov 2026 13:44 UTC",
+          "url": "https://finnhub.io/api/news?id=d823c56a6dc51aadcc02eccf688bea31954a2d7239416eeeb644230f2fe85e97",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Tumor-Microenvironment-Concept-With-Canc.jpg?width=2048&height=1536",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Reports Updated Interim ADVANCED-2 Results: TARA-002 Demonstrates a Landmark 43% Complete Response Rate at 12 Months in BCG-Unresponsive NMIBC",
+          "resumen": "TARA-002 demonstrates 70% six-month complete response rate with 68% of patients maintaining a complete response from 6 to 12 months Favorable safety and tolerability profile with no Grade 3 or greater treatment-related adverse events Company expects to complete enrollment of the registrational BCG-U",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 13:00 UTC",
+          "url": "https://finnhub.io/api/news?id=83a04998f51f71bb766c6e320174d822406cfc1f2e90b1bf545ea6d4124b9803",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations",
+          "resumen": "100% of patients who reached the 32-week post-treatment assessment maintained their response TARA-002 continued to demonstrate a favorable safety and tolerability profile with no treatment-related serious adverse events reported Enrollment in registrational STARBORN-1 trial expected to complete in e",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 13:00 UTC",
+          "url": "https://finnhub.io/api/news?id=d89f9f3db34ac19a0c3548b9f3abf36ca3da98be4b30608b47f194284b9fdbb0",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company’s Transition to Commercialization",
+          "resumen": "Dr. Flannelly, former Executive Vice President and General Manager, North America at Incyte Corporation, has served as an independent member of Protara’s Board of Directors since 2020 Jesse Shefferman steps down as CEO and member of the Board; will serve as an advisor to support the transition NEW Y",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 13:00 UTC",
+          "url": "https://finnhub.io/api/news?id=7a3da3ca1b2551649043295b198705341c607b2806d72dfd68fa0a657370938e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 5
     },
     "SENS": {
       "nombre": "SENS",
@@ -255,60 +403,60 @@
       "noticias": [
         {
           "ticker": "INSM",
+          "titulo": "Sanofi weighs $35 billion bond sale to refinance Insmed buyout loan - Bloomberg",
+          "resumen": "Investing.com -- Sanofi (NASDAQ:SNY) is preparing a multi-currency debt offering of roughly $35 billion to refinance the bridge loan backing its acquisition of Insmed Inc., Bloomberg reported, citing people familiar with the matter. The French pharmaceutical group could enter the market as early as ",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 17:53 UTC",
+          "url": "https://finnhub.io/api/news?id=d80190f89da6eb9bea235a828c63156f4e392c9be084d06a445cfaa6f6b3966b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Three U.S. stocks with strong momentum: REGN, INSM, and NTSK",
+          "resumen": "Investing.com -- The strongest three candidates from a live U.S. screen are Regeneron Pharmaceuticals (REGN), Insmed (INSM), and Netskope (NTSK). The screen required at least $10B in market value, positive revenue and EPS growth, plus strong six-month momentum.",
+          "fuente": "Yahoo",
+          "fecha": "01 Dec 2026 14:27 UTC",
+          "url": "https://finnhub.io/api/news?id=6c1cf78274f5caad24fb2c7a90350261a1cfac0c36276eb716de131c81009643",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Insmed: 3 Key Takeaways for Long-Term Investors",
+          "resumen": "Undiagnosed comorbidities could potentially unlock a multibillion-dollar patient population beyond current estimates.",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 19:25 UTC",
+          "url": "https://finnhub.io/api/news?id=915fe77e8f81d971644fc9727b88869fc52e2c993d0dfa1b31213f850b87036e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
+          "resumen": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of exclusivity for blockbuster drug Dupixent.",
+          "fuente": "Yahoo",
+          "fecha": "30 Nov 2026 12:41 UTC",
+          "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
           "titulo": "This Synchrony Financial Analyst Turns Bearish; Here Are Top 5 Downgrades For Monday",
           "resumen": "Analysts downgraded Logitech, Synchrony Financial, and more, with mixed price-target changes.",
           "fuente": "Benzinga",
           "fecha": "30 Nov 2026 09:56 UTC",
           "url": "https://finnhub.io/api/news?id=431c0f302dee7aaec4f772cbc44f130f248ea8175e2acb9b157e21ba15391d4f",
           "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Analyst-Works-On-Personal-Computer-Showi.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "5 Stock Picks Last Week From Wall Street's Most Accurate Analysts",
-          "resumen": "U.S. stocks surged, posting strong weekly gains; top analysts issued mixed calls on HP, Diodes, Dell, Analog Devices and Insmed.",
-          "fuente": "Benzinga",
-          "fecha": "30 Nov 2026 05:29 UTC",
-          "url": "https://finnhub.io/api/news?id=e1626cd60816f026d0ebcab3b2f10330588e8ecf233fdf6160dd42e340ab612f",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Analysts.jpg?width=2048&height=1536",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Street Calls of the Week",
-          "resumen": "Investing.com -- This reruns the same method for Nov.",
-          "fuente": "Yahoo",
-          "fecha": "29 Nov 2026 10:30 UTC",
-          "url": "https://finnhub.io/api/news?id=f433012d062dd7ccc02ecbe5b3b8cd8b997f7908f5423c69905f9078eba51622",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Sterling Infrastructure And 2 Fast Growing Stocks To Watch",
-          "resumen": "High interest rates are pressuring housing and borrowing costs, yet analysts still expect a group of financially solid US companies to grow earnings strongly over the next three years. That mix of resilience and growth potential is rare when money stays expensive. This article walks through three st",
-          "fuente": "Yahoo",
-          "fecha": "28 Nov 2026 21:09 UTC",
-          "url": "https://finnhub.io/api/news?id=a672173a12a540d251e420323cf1f7f64e53ff0f2da8d8561354b440a2334240",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Sanofi (ENXTPA:SAN) Gains Key US And EU Drug Approvals",
-          "resumen": "Sanofi (ENXTPA:SAN) received US and EU regulatory approvals for Infilbray, an oral therapy for Type 3 Gaucher disease. The firm secured European Commission approval for VaxRabeo, its next generation rabies vaccine, expanding its vaccines portfolio in the EU. Sanofi is in advanced discussions regardi",
-          "fuente": "Yahoo",
-          "fecha": "28 Nov 2026 14:10 UTC",
-          "url": "https://finnhub.io/api/news?id=347e0a5e45739879ce558c245fabb204172bb19c609027c76ff6325f23963ff0",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
@@ -319,19 +467,43 @@
     }
   },
   "resumen": {
-    "total_noticias": 17,
-    "tickers_con_noticias": 7,
-    "alertas_urgentes": 5,
-    "sin_noticias": 10
+    "total_noticias": 29,
+    "tickers_con_noticias": 11,
+    "alertas_urgentes": 10,
+    "sin_noticias": 6
   },
   "todas_noticias": [
     {
-      "ticker": "VERA",
-      "titulo": "Vera Therapeutics Is the Real Winner in Vertex’s FDA Delay. Its Rival Drug Already Sells",
-      "resumen": "Key TakeawaysThe FDA pushed back its decision on Vertex’s IgA nephropathy drug povetacicept by up to three months, and Vera Therapeutics jumped. Vera’s Trutakna, the first U.",
+      "ticker": "BEAM",
+      "titulo": "Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors",
+      "resumen": "Recursion Pharmaceuticals Inc. (NASDAQ:RXRX) is one of the 10 Stocks Delivering Eye-Popping Gains. Recursion Pharmaceuticals climbed by 12.18 percent on Monday to end at $3.04, as growing institutional interest in the biotech company helped fuel investor optimism. This followed a regulatory filing f",
       "fuente": "Yahoo",
-      "fecha": "28 Nov 2026 06:51 UTC",
-      "url": "https://finnhub.io/api/news?id=f3c47afc9c1040d65727ab7e0d8c0de770d6545b075daf7ffdeddbcf2954630e",
+      "fecha": "01 Dec 2026 02:40 UTC",
+      "url": "https://finnhub.io/api/news?id=1eeda8da00619367cdf95842dcceebb23755f9e772a551c9b5fcbee92951df8d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "SNDX",
+      "titulo": "Syndax Pharmaceuticals Says Patients Treated With Revuforj Were 71% More Likely To Achieve An Overall Response Than Those Treated With Komzifti",
+      "resumen": "Syndax Pharmaceuticals (NASDAQ:SNDX), a commercial-stage biopharmaceutical company advancing innovative cancer therapies, today announced that results from a matching-adjusted indirect comparison of Revuforj®",
+      "fuente": "Benzinga",
+      "fecha": "01 Dec 2026 08:03 UTC",
+      "url": "https://finnhub.io/api/news?id=878978b870de39a4aa5caeb3030722b4e5e095792f5a50d6fbe647c1722e13ae",
+      "imagen": "",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "SNDX",
+      "titulo": "Syndax’s Revuforj® (revumenib) Showed Higher Overall Response Rate Than Komzifti™ (ziftomenib) in Relapsed or Refractory NPM1-Mutated Acute Myeloid Leukemia in Indirect Treatment Comparison",
+      "resumen": "– Matching-adjusted indirect comparison showed statistically significant and clinically meaningful higher overall response rate (ORR) with Revuforj (56%) vs. Komzifti (33%) in adults with R/R NPM1m AML – – Patients treated with Revuforj were 71% more likely to achieve an overall response than those ",
+      "fuente": "Yahoo",
+      "fecha": "01 Dec 2026 12:00 UTC",
+      "url": "https://finnhub.io/api/news?id=67a3fbc28811ddc150362cb931383729d5a256d33172d435cbe19b9aa2e3109e",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -339,11 +511,11 @@
     },
     {
       "ticker": "INSM",
-      "titulo": "Sanofi (ENXTPA:SAN) Gains Key US And EU Drug Approvals",
-      "resumen": "Sanofi (ENXTPA:SAN) received US and EU regulatory approvals for Infilbray, an oral therapy for Type 3 Gaucher disease. The firm secured European Commission approval for VaxRabeo, its next generation rabies vaccine, expanding its vaccines portfolio in the EU. Sanofi is in advanced discussions regardi",
+      "titulo": "Three U.S. stocks with strong momentum: REGN, INSM, and NTSK",
+      "resumen": "Investing.com -- The strongest three candidates from a live U.S. screen are Regeneron Pharmaceuticals (REGN), Insmed (INSM), and Netskope (NTSK). The screen required at least $10B in market value, positive revenue and EPS growth, plus strong six-month momentum.",
       "fuente": "Yahoo",
-      "fecha": "28 Nov 2026 14:10 UTC",
-      "url": "https://finnhub.io/api/news?id=347e0a5e45739879ce558c245fabb204172bb19c609027c76ff6325f23963ff0",
+      "fecha": "01 Dec 2026 14:27 UTC",
+      "url": "https://finnhub.io/api/news?id=6c1cf78274f5caad24fb2c7a90350261a1cfac0c36276eb716de131c81009643",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -351,11 +523,23 @@
     },
     {
       "ticker": "VKTX",
-      "titulo": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
-      "resumen": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+      "titulo": "Life After Bariatric Surgery Is Getting Fresh Attention From Biotech",
+      "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
       "fuente": "Yahoo",
-      "fecha": "28 Nov 2026 16:37 UTC",
-      "url": "https://finnhub.io/api/news?id=65475f7a7598edf6930ee89e98644f57d52ef53ff9d2e33cbcb8a682b8fd2824",
+      "fecha": "01 Dec 2026 15:00 UTC",
+      "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "GPCR",
+      "titulo": "Life After Bariatric Surgery Is Getting Fresh Attention From Biotech",
+      "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
+      "fuente": "Yahoo",
+      "fecha": "01 Dec 2026 15:00 UTC",
+      "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -363,11 +547,23 @@
     },
     {
       "ticker": "INSM",
-      "titulo": "Sterling Infrastructure And 2 Fast Growing Stocks To Watch",
-      "resumen": "High interest rates are pressuring housing and borrowing costs, yet analysts still expect a group of financially solid US companies to grow earnings strongly over the next three years. That mix of resilience and growth potential is rare when money stays expensive. This article walks through three st",
+      "titulo": "Sanofi weighs $35 billion bond sale to refinance Insmed buyout loan - Bloomberg",
+      "resumen": "Investing.com -- Sanofi (NASDAQ:SNY) is preparing a multi-currency debt offering of roughly $35 billion to refinance the bridge loan backing its acquisition of Insmed Inc., Bloomberg reported, citing people familiar with the matter. The French pharmaceutical group could enter the market as early as ",
       "fuente": "Yahoo",
-      "fecha": "28 Nov 2026 21:09 UTC",
-      "url": "https://finnhub.io/api/news?id=a672173a12a540d251e420323cf1f7f64e53ff0f2da8d8561354b440a2334240",
+      "fecha": "01 Dec 2026 17:53 UTC",
+      "url": "https://finnhub.io/api/news?id=d80190f89da6eb9bea235a828c63156f4e392c9be084d06a445cfaa6f6b3966b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
+      "resumen": "A lot depends on medium-term sales projections for Viking’s leading candidate.",
+      "fuente": "Yahoo",
+      "fecha": "01 Dec 2026 22:20 UTC",
+      "url": "https://finnhub.io/api/news?id=4a7f2cee63201b389cf95b985581eb3232b74673a076fc5364636791f6c55dd4",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -422,12 +618,96 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "FDA Decision Watch: Savara’s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week",
-      "resumen": "Several drugmakers await regulatory decisions this month, but December starts relatively lightly after a series of early approvals and regulatory delays.",
+      "ticker": "INSM",
+      "titulo": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
+      "resumen": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of exclusivity for blockbuster drug Dupixent.",
       "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 10:52 UTC",
-      "url": "https://finnhub.io/api/news?id=0089c5123990fab7e26d35c154ed4cd251ca7f6f0d62f9ee510b95019d7cce15",
+      "fecha": "30 Nov 2026 12:41 UTC",
+      "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "Protara Reports Updated Interim ADVANCED-2 Results: TARA-002 Demonstrates a Landmark 43% Complete Response Rate at 12 Months in BCG-Unresponsive NMIBC",
+      "resumen": "TARA-002 demonstrates 70% six-month complete response rate with 68% of patients maintaining a complete response from 6 to 12 months Favorable safety and tolerability profile with no Grade 3 or greater treatment-related adverse events Company expects to complete enrollment of the registrational BCG-U",
+      "fuente": "Yahoo",
+      "fecha": "30 Nov 2026 13:00 UTC",
+      "url": "https://finnhub.io/api/news?id=83a04998f51f71bb766c6e320174d822406cfc1f2e90b1bf545ea6d4124b9803",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations",
+      "resumen": "100% of patients who reached the 32-week post-treatment assessment maintained their response TARA-002 continued to demonstrate a favorable safety and tolerability profile with no treatment-related serious adverse events reported Enrollment in registrational STARBORN-1 trial expected to complete in e",
+      "fuente": "Yahoo",
+      "fecha": "30 Nov 2026 13:00 UTC",
+      "url": "https://finnhub.io/api/news?id=d89f9f3db34ac19a0c3548b9f3abf36ca3da98be4b30608b47f194284b9fdbb0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company’s Transition to Commercialization",
+      "resumen": "Dr. Flannelly, former Executive Vice President and General Manager, North America at Incyte Corporation, has served as an independent member of Protara’s Board of Directors since 2020 Jesse Shefferman steps down as CEO and member of the Board; will serve as an advisor to support the transition NEW Y",
+      "fuente": "Yahoo",
+      "fecha": "30 Nov 2026 13:00 UTC",
+      "url": "https://finnhub.io/api/news?id=7a3da3ca1b2551649043295b198705341c607b2806d72dfd68fa0a657370938e",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "Protara Therapeutics Unveils Strong Clinical Results in Bladder Cancer and Pediatric Lymphatic Trials",
+      "resumen": "Protara Therapeutics reports positive interim Phase 2 data for TARA-002 in lymphatic malformations and bladder cancer while appointing Barry Flannelly as CEO.",
+      "fuente": "Benzinga",
+      "fecha": "30 Nov 2026 13:44 UTC",
+      "url": "https://finnhub.io/api/news?id=d823c56a6dc51aadcc02eccf688bea31954a2d7239416eeeb644230f2fe85e97",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Tumor-Microenvironment-Concept-With-Canc.jpg?width=2048&height=1536",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+      "resumen": "Healthcare stocks fell Monday afternoon with the NYSE Healthcare Index decreasing 0.6% and the State",
+      "fuente": "Yahoo",
+      "fecha": "30 Nov 2026 18:50 UTC",
+      "url": "https://finnhub.io/api/news?id=1c8f28795741385915bb60be8957ceef09acfef3029a00a05b422727c84582c9",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ABVX",
+      "titulo": "ABIVAX Société Anonyme (ABVX) Discusses Obefazimod Clinical Evidence and Planned NDA Submission for Ulcerative Colitis Transcript",
+      "resumen": "ABIVAX SociÃ©tÃ© Anonyme (ABVX) Discusses Obefazimod Clinical Evidence and Planned NDA Submission for Ulcerative Colitis November 30, 2026 4:00 PM ESTCompany...",
+      "fuente": "SeekingAlpha",
+      "fecha": "30 Nov 2026 19:01 UTC",
+      "url": "https://finnhub.io/api/news?id=7ebb33b1dc23f153bd63e030f62b4ff82729b1a387e7ccaed029b0aab26b3734",
+      "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
+      "resumen": "Canaccord termed the delay news as incrementally negative, but not thesis-changing for now, as reported by TheFly on Monday.",
+      "fuente": "Yahoo",
+      "fecha": "30 Nov 2026 20:07 UTC",
+      "url": "https://finnhub.io/api/news?id=f85117407fedfd34b22cebc84f6f0f98595cf5c5d05947d2a7cd9fc83a888e99",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -435,48 +715,48 @@
     },
     {
       "ticker": "VRTX",
-      "titulo": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-      "resumen": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends.",
+      "titulo": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
+      "resumen": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
       "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 15:40 UTC",
-      "url": "https://finnhub.io/api/news?id=d53f752b7e2a6273de67c85f4c4eb6bb3b04a0dcf92d56747ed5ab279f0ab233",
+      "fecha": "01 Dec 2026 08:25 UTC",
+      "url": "https://finnhub.io/api/news?id=dcb1e2e81422e68f4851738e27e4dd054392877dd724a7a762d8ceebb2982401",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
     },
     {
       "ticker": "ALNY",
-      "titulo": "Regeneron: Dupixent Is Booming, And The Pipeline Is Heating Up",
-      "resumen": "Regeneron Pharmaceuticals is rated a Buy, as new R&D catalysts and Dupixent sales are up 36.8% YoY to â¬5.69 billion, supporting an attractive risk/reward ratio.",
-      "fuente": "SeekingAlpha",
-      "fecha": "28 Nov 2026 08:50 UTC",
-      "url": "https://finnhub.io/api/news?id=efd059eabc0141559ed688d90b156cdd62e63ffe75f83aa17dc0ab210af53a93",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1296183274/image_1296183274.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Street Calls of the Week",
-      "resumen": "Investing.com -- This reruns the same method for Nov.",
+      "titulo": "Von Willebrand Disease Market Forecast Signals Strong Growth Potential at a CAGR of 8% Amid Evolving Treatment Paradigms and Pipeline Innovation | DelveInsight",
+      "resumen": "Recently published Von Willebrand Disease Market Insights report includes a comprehensive understanding of current treatment practices, Von Willebrand disease emerging drugs, market share of individual therapies, and current and forecasted market size from 2022 to 2036, segmented into leading market",
       "fuente": "Yahoo",
-      "fecha": "29 Nov 2026 10:30 UTC",
-      "url": "https://finnhub.io/api/news?id=f433012d062dd7ccc02ecbe5b3b8cd8b997f7908f5423c69905f9078eba51622",
+      "fecha": "01 Dec 2026 15:31 UTC",
+      "url": "https://finnhub.io/api/news?id=65dda7bd479ba940c2f3eec2445504dc264ce2cd8f23a9bd14ca83d12f12bb2a",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
     },
     {
-      "ticker": "INSM",
-      "titulo": "5 Stock Picks Last Week From Wall Street's Most Accurate Analysts",
-      "resumen": "U.S. stocks surged, posting strong weekly gains; top analysts issued mixed calls on HP, Diodes, Dell, Analog Devices and Insmed.",
-      "fuente": "Benzinga",
-      "fecha": "30 Nov 2026 05:29 UTC",
-      "url": "https://finnhub.io/api/news?id=e1626cd60816f026d0ebcab3b2f10330588e8ecf233fdf6160dd42e340ab612f",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Analysts.jpg?width=2048&height=1536",
+      "ticker": "VRTX",
+      "titulo": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
+      "resumen": "These stocks all soared more than 20% back in 2022, when the Nasdaq crashed by more than 33%.",
+      "fuente": "Yahoo",
+      "fecha": "01 Dec 2026 17:50 UTC",
+      "url": "https://finnhub.io/api/news?id=d65404077c0676a0734690717cc922b760a503d45c0227b78f8dc83d0e1f3713",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
+      "resumen": "Vertex Pharmaceuticals Incorporated (VRTX) 9th Annual Evercore ISI HealthCONx Conference December 1, 2026 4:15 PM ESTCompany ParticipantsReshma Kewalramani...",
+      "fuente": "SeekingAlpha",
+      "fecha": "01 Dec 2026 20:11 UTC",
+      "url": "https://finnhub.io/api/news?id=74dab0e88a0b06112b82e452ac2208f7046a6d3f064f6f21c6af245a778163d3",
+      "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -494,12 +774,36 @@
       "badge": "🔵"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "Did Vertex Stock Drop On Friday As Biotech Rose?",
-      "resumen": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+      "ticker": "ABVX",
+      "titulo": "BTIG Reiterates Buy on Abivax, Maintains $175 Price Target",
+      "resumen": "BTIG  analyst Julian Harrison   reiterates Abivax (NASDAQ:ABVX) with a Buy and maintains $175 price target.",
+      "fuente": "Benzinga",
+      "fecha": "30 Nov 2026 10:57 UTC",
+      "url": "https://finnhub.io/api/news?id=a31009c5f580bd2f9b8620f926772758970d9485ffb2c8045fc5457825d8c703",
+      "imagen": "",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Pressure Cooker Picks: 10 Most Shorted Stocks Heading Into December",
+      "resumen": "Venture Global tops the most-shorted stocks at 96.17% of float, while nine others range from 35%-43%, creating potential squeeze plays.",
+      "fuente": "Benzinga",
+      "fecha": "30 Nov 2026 16:58 UTC",
+      "url": "https://finnhub.io/api/news?id=c16a0a10e0e69acf2fd9bca15a99c575a9bbb9edae4451e24e5f178e8611569e",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Short-squeeze-Team-Of-People-Holding-Hea.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Insmed: 3 Key Takeaways for Long-Term Investors",
+      "resumen": "Undiagnosed comorbidities could potentially unlock a multibillion-dollar patient population beyond current estimates.",
       "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 13:40 UTC",
-      "url": "https://finnhub.io/api/news?id=de4f8bd9fefb71dba49292f33656fe2735ca1fe8d6d7126bfa7120ce55b9c63a",
+      "fecha": "30 Nov 2026 19:25 UTC",
+      "url": "https://finnhub.io/api/news?id=915fe77e8f81d971644fc9727b88869fc52e2c993d0dfa1b31213f850b87036e",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
@@ -507,23 +811,11 @@
     },
     {
       "ticker": "VRTX",
-      "titulo": "Vertex Pharmaceuticals Up 22% in 6 Months: How to Play the Stock?",
-      "resumen": "Vertex gains from strong CF drug demand, with Alyftrek nine-month 2026 sales surging 272.2% year over year.",
+      "titulo": "Top Analyst Reports for Tesla, GE Vernova & Vertex",
+      "resumen": "Tesla, GE Vernova and Vertex navigate distinct growth opportunities and challenges as software expansion, power demand and pipeline catalysts shape their outlook.",
       "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 13:45 UTC",
-      "url": "https://finnhub.io/api/news?id=ead02e5b729e52c63247dbaa74da578ccb61f2b90987d9ad0cdc17bb0a72e1d4",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "What Is The Biggest Threat To Vertex Stock?",
-      "resumen": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-      "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 14:54 UTC",
-      "url": "https://finnhub.io/api/news?id=1a474c7f1d5d3003b7ec3502ffe3b6314c448959dd2c4b5df0a7d85403e73b20",
+      "fecha": "30 Nov 2026 20:31 UTC",
+      "url": "https://finnhub.io/api/news?id=e8e413bcc2999124045797929ad518fa5bdbd14aee4d9962332176f10ec0bac3",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",

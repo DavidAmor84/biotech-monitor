@@ -1,8 +1,8 @@
 {
-  "generado": "02/12/2026 04:20 UTC",
+  "generado": "03/12/2026 08:56 UTC",
   "plazo_horas": 72,
-  "desde": "2026-11-29",
-  "hasta": "2026-12-02",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-03",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -37,25 +37,136 @@
     },
     "ARGX": {
       "nombre": "ARGX",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "Argenx (ENXTBR:ARGX) Stock May Trade Above Fair Value Following MMN Trial Win",
+          "resumen": "argenx has been on a powerful multi‑year run, and recent trial wins plus strong product sales have kept the story in the headlines. The question for anyone looking at the stock today is whether that share price still lines up with what its earnings can support. Over the past 5 years the stock has re",
+          "fuente": "Yahoo",
+          "fecha": "03 Dec 2026 03:19 UTC",
+          "url": "https://finnhub.io/api/news?id=bae0e150212ecbfe922498a43c63a78b46702d42db48efb6d4582d3a3ff2b078",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "Argenx Blasts Higher, Hitting A Record High. Its Next Big Act Is Here.",
+          "resumen": "Argenx scored a \"bull case\" for its neuropathy treatment Wednesday, sending the stock soaring into record-high territory.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 22:13 UTC",
+          "url": "https://finnhub.io/api/news?id=fdcfd5294bfcc3ebd8f3b90d83bfb34f0ef1652cbb39df8cd7cbb1e3d1c966c3",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "Sector Update: Healthcare Stocks Gain Late Afternoon",
+          "resumen": "Healthcare stocks were higher late Wednesday afternoon, with the NYSE Healthcare Index rising 1.6% a",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 20:51 UTC",
+          "url": "https://finnhub.io/api/news?id=9d635b849b993629a448061617c1d693d095be20d04796b026d92ba8e5f9cc45",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
+          "resumen": "Healthcare stocks rose Wednesday afternoon, with the NYSE Healthcare Index and the State Street Heal",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 18:43 UTC",
+          "url": "https://finnhub.io/api/news?id=e0979231501f319a4df6d9c644a3ee1e91c483547c1a6c889c2eca67b57d93bc",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
+          "resumen": "European equities traded in the US as American depositary receipts were moving sharply higher late W",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 16:19 UTC",
+          "url": "https://finnhub.io/api/news?id=57612a8a3fcdd5909081dc7eba07a32ffa364ba88997211276ebe0a6f9315330",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 5
     },
     "DYN": {
       "nombre": "DYN",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "DYN",
+          "titulo": "Morgan Stanley Maintains Overweight on Dyne Therapeutics, Raises Price Target to $40",
+          "resumen": "Morgan Stanley  analyst Michael Ulz   maintains Dyne Therapeutics (NASDAQ:DYN) with a Overweight and raises the price target from $36 to $40.",
+          "fuente": "Benzinga",
+          "fecha": "01 Dec 2026 11:51 UTC",
+          "url": "https://finnhub.io/api/news?id=9094da63c1d5bb510f1f07d1541fe468e5e2c13534946f3367b84e2445c487b9",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "DNLI": {
       "nombre": "DNLI",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "DNLI",
+          "titulo": "Bezos Backed a Brain Shuttle. Is Denali (DNLI) His Next Big Biotech Win?",
+          "resumen": "We recently published our list of Jeff Bezos Stock Portfolio: 10 Best Stock Picks, and Denali Therapeutics Inc. (NASDAQ:DNLI) came in at No. 9. Since stepping down as CEO of the company he founded in 2021, Jeff Bezos has spent much of his time placing bets on what comes next. Through Bezos Expeditio",
+          "fuente": "Yahoo",
+          "fecha": "03 Dec 2026 01:02 UTC",
+          "url": "https://finnhub.io/api/news?id=662fef450772d9bc10a8c9614c2b20af46c228ca714c6c9ef9f15842c07f548d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "VKTX": {
       "nombre": "VKTX",
       "noticias": [
+        {
+          "ticker": "VKTX",
+          "titulo": "Why Is CRISPR Therapeutics (CRSP) Down 8.8% Since Last Earnings Report?",
+          "resumen": "CRISPR Therapeutics (CRSP) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 15:30 UTC",
+          "url": "https://finnhub.io/api/news?id=252d32d8c6870f537631f2c69b30fa053a5bf18099cdc143fd71036c351001d0",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Is Another Share Sale Coming For Viking Therapeutics?",
+          "resumen": "If you own Viking Therapeutics (VKTX), its obesity drug trials decide most of what the stock is worth. Cash decides how much of the company you still own when the results arrive. Viking held about $960 million at the end of September, and at the pace it spent over the past year that lasts about two ",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 14:03 UTC",
+          "url": "https://finnhub.io/api/news?id=461155b583e88f219e25bd88cb09d60f0db485153c3d87e1d7c21f5517ff93e0",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "VKTX",
           "titulo": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
@@ -94,70 +205,70 @@
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 5
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
         {
           "ticker": "VRTX",
-          "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
-          "resumen": "Vertex Pharmaceuticals Incorporated (VRTX) 9th Annual Evercore ISI HealthCONx Conference December 1, 2026 4:15 PM ESTCompany ParticipantsReshma Kewalramani...",
-          "fuente": "SeekingAlpha",
-          "fecha": "01 Dec 2026 20:11 UTC",
-          "url": "https://finnhub.io/api/news?id=74dab0e88a0b06112b82e452ac2208f7046a6d3f064f6f21c6af245a778163d3",
-          "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
-          "resumen": "These stocks all soared more than 20% back in 2022, when the Nasdaq crashed by more than 33%.",
+          "titulo": "Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says",
+          "resumen": "BMO's Evan Seigerman says AI outflows are lifting biotech stocks, with Vertex's FDA delay and the Insmed deal in focus.",
           "fuente": "Yahoo",
-          "fecha": "01 Dec 2026 17:50 UTC",
-          "url": "https://finnhub.io/api/news?id=d65404077c0676a0734690717cc922b760a503d45c0227b78f8dc83d0e1f3713",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
-          "resumen": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
-          "fuente": "Yahoo",
-          "fecha": "01 Dec 2026 08:25 UTC",
-          "url": "https://finnhub.io/api/news?id=dcb1e2e81422e68f4851738e27e4dd054392877dd724a7a762d8ceebb2982401",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Top Analyst Reports for Tesla, GE Vernova & Vertex",
-          "resumen": "Tesla, GE Vernova and Vertex navigate distinct growth opportunities and challenges as software expansion, power demand and pipeline catalysts shape their outlook.",
-          "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 20:31 UTC",
-          "url": "https://finnhub.io/api/news?id=e8e413bcc2999124045797929ad518fa5bdbd14aee4d9962332176f10ec0bac3",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
-          "resumen": "Canaccord termed the delay news as incrementally negative, but not thesis-changing for now, as reported by TheFly on Monday.",
-          "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 20:07 UTC",
-          "url": "https://finnhub.io/api/news?id=f85117407fedfd34b22cebc84f6f0f98595cf5c5d05947d2a7cd9fc83a888e99",
+          "fecha": "03 Dec 2026 03:29 UTC",
+          "url": "https://finnhub.io/api/news?id=56c8598eed679009d6c8934d9e01a5a6494670522521f7878d38151b00750b31",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Which Gives You More Biotech Growth, Vertex Or Regeneron?",
+          "resumen": "If you want a profitable biotech whose medicines pay for its next ones, Vertex Pharmaceuticals and Regeneron Pharmaceuticals both fit, but they earn that money differently and cost very different amounts. At the close on Tuesday, December 1, Vertex stock cost about 33 times its earnings over the pas",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 20:00 UTC",
+          "url": "https://finnhub.io/api/news?id=c946b83779f19075fdff9b7e582ee9ec16ea4e9be61df50f415bafa7952dfa9b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Pfizer vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+          "resumen": "Pfizer's oncology push and Vertex's cystic fibrosis dominance set up a choice between a pharma giant and a specialist biotech.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 16:35 UTC",
+          "url": "https://finnhub.io/api/news?id=63dc859bad44995b195c654a0a0a44b7e626e92c3c41d09ed1fe25605d861d58",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Vertex (VRTX) Down 2.1% Since Last Earnings Report: Can It Rebound?",
+          "resumen": "Vertex (VRTX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 15:30 UTC",
+          "url": "https://finnhub.io/api/news?id=3f9fd1b19215e725688115d3969ba7a82176e2aa745613268219b046d3edaa3c",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Is Vertex Pharmaceuticals Stock Outperforming the S&P 500?",
+          "resumen": "Over the past year, Vertex Pharmaceuticals has outperformed the S&P 500, and analysts remain highly bullish on the stock.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 10:45 UTC",
+          "url": "https://finnhub.io/api/news?id=c6890b0c1628e489f38b7719b1cb018aa9e3a3c55fdd6c85251cf26b0df81f6a",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
@@ -233,22 +344,9 @@
     },
     "CAI": {
       "nombre": "CAI",
-      "noticias": [
-        {
-          "ticker": "CAI",
-          "titulo": "3 AI Healthcare Stocks With Up To 24% Earnings Growth",
-          "resumen": "Corporate profits in the US recently reached 13.4% of GDP, a level economists flag as hard to sustain, which puts more pressure on companies to use every tool possible to protect earnings. Few areas speak to that need like artificial intelligence in healthcare, where software can cut costs, sharpen ",
-          "fuente": "Yahoo",
-          "fecha": "29 Nov 2026 10:08 UTC",
-          "url": "https://finnhub.io/api/news?id=f8e69b2d9d73d5d8fbdf1892e12275735ff2177a18150c5d8d38d504971ffd71",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 1
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "GPCR": {
       "nombre": "GPCR",
@@ -259,7 +357,7 @@
           "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
           "fuente": "Yahoo",
           "fecha": "01 Dec 2026 15:00 UTC",
-          "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
+          "url": "https://finnhub.io/api/news?id=fafe0cf3b859cd63203389ef2ea6c785ca334cd2ab5c22b8d7f559238256a531",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -302,22 +400,9 @@
     },
     "VERA": {
       "nombre": "VERA",
-      "noticias": [
-        {
-          "ticker": "VERA",
-          "titulo": "Vera Therapeutics: IgAN Competition Comes Down To Kidney Outcomes",
-          "resumen": "The bull case for Vera Therapeutics: $2.2B enterprise value is about a year of gross revenue at 3% U.S.",
-          "fuente": "SeekingAlpha",
-          "fecha": "30 Nov 2026 04:15 UTC",
-          "url": "https://finnhub.io/api/news?id=003cb56a7fccfe1466347fe5d0e14c179d603e39024fdb467fcab3e7ce0c37a9",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2194222148/image_2194222148.jpg?io=getty-c-og",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 1
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -403,6 +488,42 @@
       "noticias": [
         {
           "ticker": "INSM",
+          "titulo": "Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says",
+          "resumen": "BMO's Evan Seigerman says AI outflows are lifting biotech stocks, with Vertex's FDA delay and the Insmed deal in focus.",
+          "fuente": "Yahoo",
+          "fecha": "03 Dec 2026 03:29 UTC",
+          "url": "https://finnhub.io/api/news?id=56c8598eed679009d6c8934d9e01a5a6494670522521f7878d38151b00750b31",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Why Is Axsome (AXSM) Up 3.8% Since Last Earnings Report?",
+          "resumen": "Axsome (AXSM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 15:30 UTC",
+          "url": "https://finnhub.io/api/news?id=34a2b6bb37ca79ddc2954352d79c65a3ba653e99f152c39d5770b13bc9c88876",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors",
+          "resumen": "FRAMINGHAM, Mass., December 02, 2026--Tortugas Neuroscience (\"Tortugas\"), a clinical-stage biotech company focused on developing transformative therapies for central nervous system (\"CNS\") disorders, today announced the appointment of Roger Adsett to its Board of Directors.",
+          "fuente": "Yahoo",
+          "fecha": "02 Dec 2026 13:00 UTC",
+          "url": "https://finnhub.io/api/news?id=83f2ecddf110ceeec43be61c530eb622dc1068aeb7e002c789e4796d26f5231d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
           "titulo": "Sanofi weighs $35 billion bond sale to refinance Insmed buyout loan - Bloomberg",
           "resumen": "Investing.com -- Sanofi (NASDAQ:SNY) is preparing a multi-currency debt offering of roughly $35 billion to refinance the bridge loan backing its acquisition of Insmed Inc., Bloomberg reported, citing people familiar with the matter. The French pharmaceutical group could enter the market as early as ",
           "fuente": "Yahoo",
@@ -424,42 +545,6 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Insmed: 3 Key Takeaways for Long-Term Investors",
-          "resumen": "Undiagnosed comorbidities could potentially unlock a multibillion-dollar patient population beyond current estimates.",
-          "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 19:25 UTC",
-          "url": "https://finnhub.io/api/news?id=915fe77e8f81d971644fc9727b88869fc52e2c993d0dfa1b31213f850b87036e",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
-          "resumen": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of exclusivity for blockbuster drug Dupixent.",
-          "fuente": "Yahoo",
-          "fecha": "30 Nov 2026 12:41 UTC",
-          "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "This Synchrony Financial Analyst Turns Bearish; Here Are Top 5 Downgrades For Monday",
-          "resumen": "Analysts downgraded Logitech, Synchrony Financial, and more, with mixed price-target changes.",
-          "fuente": "Benzinga",
-          "fecha": "30 Nov 2026 09:56 UTC",
-          "url": "https://finnhub.io/api/news?id=431c0f302dee7aaec4f772cbc44f130f248ea8175e2acb9b157e21ba15391d4f",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Analyst-Works-On-Personal-Computer-Showi.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
@@ -467,10 +552,10 @@
     }
   },
   "resumen": {
-    "total_noticias": 29,
-    "tickers_con_noticias": 11,
-    "alertas_urgentes": 10,
-    "sin_noticias": 6
+    "total_noticias": 36,
+    "tickers_con_noticias": 12,
+    "alertas_urgentes": 9,
+    "sin_noticias": 5
   },
   "todas_noticias": [
     {
@@ -539,7 +624,7 @@
       "resumen": "American News Group News Commentary - Metabolic medicine is coming off one of its busiest stretches of the year. At ObesityWeek 2026, which ran November 14 to 17, drug developers presented new data on weight loss, cardiometabolic health and post-bariatric hypoglycemia (PBH), a condition for which th",
       "fuente": "Yahoo",
       "fecha": "01 Dec 2026 15:00 UTC",
-      "url": "https://finnhub.io/api/news?id=c29c596e9d2165fce7ab1e6da950c8efc763f4815679fa740465712bf2e9687b",
+      "url": "https://finnhub.io/api/news?id=fafe0cf3b859cd63203389ef2ea6c785ca334cd2ab5c22b8d7f559238256a531",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -570,37 +655,121 @@
       "badge": "🔴"
     },
     {
-      "ticker": "CAI",
-      "titulo": "3 AI Healthcare Stocks With Up To 24% Earnings Growth",
-      "resumen": "Corporate profits in the US recently reached 13.4% of GDP, a level economists flag as hard to sustain, which puts more pressure on companies to use every tool possible to protect earnings. Few areas speak to that need like artificial intelligence in healthcare, where software can cut costs, sharpen ",
+      "ticker": "INSM",
+      "titulo": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors",
+      "resumen": "FRAMINGHAM, Mass., December 02, 2026--Tortugas Neuroscience (\"Tortugas\"), a clinical-stage biotech company focused on developing transformative therapies for central nervous system (\"CNS\") disorders, today announced the appointment of Roger Adsett to its Board of Directors.",
       "fuente": "Yahoo",
-      "fecha": "29 Nov 2026 10:08 UTC",
-      "url": "https://finnhub.io/api/news?id=f8e69b2d9d73d5d8fbdf1892e12275735ff2177a18150c5d8d38d504971ffd71",
+      "fecha": "02 Dec 2026 13:00 UTC",
+      "url": "https://finnhub.io/api/news?id=83f2ecddf110ceeec43be61c530eb622dc1068aeb7e002c789e4796d26f5231d",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
     },
     {
-      "ticker": "VERA",
-      "titulo": "Vera Therapeutics: IgAN Competition Comes Down To Kidney Outcomes",
-      "resumen": "The bull case for Vera Therapeutics: $2.2B enterprise value is about a year of gross revenue at 3% U.S.",
-      "fuente": "SeekingAlpha",
-      "fecha": "30 Nov 2026 04:15 UTC",
-      "url": "https://finnhub.io/api/news?id=003cb56a7fccfe1466347fe5d0e14c179d603e39024fdb467fcab3e7ce0c37a9",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2194222148/image_2194222148.jpg?io=getty-c-og",
+      "ticker": "VKTX",
+      "titulo": "Is Another Share Sale Coming For Viking Therapeutics?",
+      "resumen": "If you own Viking Therapeutics (VKTX), its obesity drug trials decide most of what the stock is worth. Cash decides how much of the company you still own when the results arrive. Viking held about $960 million at the end of September, and at the pace it spent over the past year that lasts about two ",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 14:03 UTC",
+      "url": "https://finnhub.io/api/news?id=461155b583e88f219e25bd88cb09d60f0db485153c3d87e1d7c21f5517ff93e0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Why Is CRISPR Therapeutics (CRSP) Down 8.8% Since Last Earnings Report?",
+      "resumen": "CRISPR Therapeutics (CRSP) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 15:30 UTC",
+      "url": "https://finnhub.io/api/news?id=252d32d8c6870f537631f2c69b30fa053a5bf18099cdc143fd71036c351001d0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Vertex (VRTX) Down 2.1% Since Last Earnings Report: Can It Rebound?",
+      "resumen": "Vertex (VRTX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 15:30 UTC",
+      "url": "https://finnhub.io/api/news?id=3f9fd1b19215e725688115d3969ba7a82176e2aa745613268219b046d3edaa3c",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
     },
     {
       "ticker": "INSM",
-      "titulo": "This Synchrony Financial Analyst Turns Bearish; Here Are Top 5 Downgrades For Monday",
-      "resumen": "Analysts downgraded Logitech, Synchrony Financial, and more, with mixed price-target changes.",
-      "fuente": "Benzinga",
-      "fecha": "30 Nov 2026 09:56 UTC",
-      "url": "https://finnhub.io/api/news?id=431c0f302dee7aaec4f772cbc44f130f248ea8175e2acb9b157e21ba15391d4f",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Analyst-Works-On-Personal-Computer-Showi.jpg?width=2048&height=1536",
+      "titulo": "Why Is Axsome (AXSM) Up 3.8% Since Last Earnings Report?",
+      "resumen": "Axsome (AXSM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 15:30 UTC",
+      "url": "https://finnhub.io/api/news?id=34a2b6bb37ca79ddc2954352d79c65a3ba653e99f152c39d5770b13bc9c88876",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Which Gives You More Biotech Growth, Vertex Or Regeneron?",
+      "resumen": "If you want a profitable biotech whose medicines pay for its next ones, Vertex Pharmaceuticals and Regeneron Pharmaceuticals both fit, but they earn that money differently and cost very different amounts. At the close on Tuesday, December 1, Vertex stock cost about 33 times its earnings over the pas",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 20:00 UTC",
+      "url": "https://finnhub.io/api/news?id=c946b83779f19075fdff9b7e582ee9ec16ea4e9be61df50f415bafa7952dfa9b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Argenx Blasts Higher, Hitting A Record High. Its Next Big Act Is Here.",
+      "resumen": "Argenx scored a \"bull case\" for its neuropathy treatment Wednesday, sending the stock soaring into record-high territory.",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 22:13 UTC",
+      "url": "https://finnhub.io/api/news?id=fdcfd5294bfcc3ebd8f3b90d83bfb34f0ef1652cbb39df8cd7cbb1e3d1c966c3",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Argenx (ENXTBR:ARGX) Stock May Trade Above Fair Value Following MMN Trial Win",
+      "resumen": "argenx has been on a powerful multi‑year run, and recent trial wins plus strong product sales have kept the story in the headlines. The question for anyone looking at the stock today is whether that share price still lines up with what its earnings can support. Over the past 5 years the stock has re",
+      "fuente": "Yahoo",
+      "fecha": "03 Dec 2026 03:19 UTC",
+      "url": "https://finnhub.io/api/news?id=bae0e150212ecbfe922498a43c63a78b46702d42db48efb6d4582d3a3ff2b078",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says",
+      "resumen": "BMO's Evan Seigerman says AI outflows are lifting biotech stocks, with Vertex's FDA delay and the Insmed deal in focus.",
+      "fuente": "Yahoo",
+      "fecha": "03 Dec 2026 03:29 UTC",
+      "url": "https://finnhub.io/api/news?id=56c8598eed679009d6c8934d9e01a5a6494670522521f7878d38151b00750b31",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says",
+      "resumen": "BMO's Evan Seigerman says AI outflows are lifting biotech stocks, with Vertex's FDA delay and the Insmed deal in focus.",
+      "fuente": "Yahoo",
+      "fecha": "03 Dec 2026 03:29 UTC",
+      "url": "https://finnhub.io/api/news?id=56c8598eed679009d6c8934d9e01a5a6494670522521f7878d38151b00750b31",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
@@ -613,18 +782,6 @@
       "fecha": "30 Nov 2026 10:38 UTC",
       "url": "https://finnhub.io/api/news?id=e4998fb6aa65901e3afdf487a9f0b47b5658852f98526ab21275b30f5855fa03",
       "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2254457967/image_2254457967.jpg?io=getty-c-og",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
-      "resumen": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of exclusivity for blockbuster drug Dupixent.",
-      "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 12:41 UTC",
-      "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
@@ -702,25 +859,13 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
-      "resumen": "Canaccord termed the delay news as incrementally negative, but not thesis-changing for now, as reported by TheFly on Monday.",
-      "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 20:07 UTC",
-      "url": "https://finnhub.io/api/news?id=f85117407fedfd34b22cebc84f6f0f98595cf5c5d05947d2a7cd9fc83a888e99",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "The Zacks Analyst Blog Highlights Tesla, GE Vernova, Vertex and United Bancorp",
-      "resumen": "TSLA, GEV and VRTX headline new analyst research, with growth opportunities, strategic investments and key risks shaping their outlook alongside UBCP.",
-      "fuente": "Yahoo",
-      "fecha": "01 Dec 2026 08:25 UTC",
-      "url": "https://finnhub.io/api/news?id=dcb1e2e81422e68f4851738e27e4dd054392877dd724a7a762d8ceebb2982401",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "ticker": "DYN",
+      "titulo": "Morgan Stanley Maintains Overweight on Dyne Therapeutics, Raises Price Target to $40",
+      "resumen": "Morgan Stanley  analyst Michael Ulz   maintains Dyne Therapeutics (NASDAQ:DYN) with a Overweight and raises the price target from $36 to $40.",
+      "fuente": "Benzinga",
+      "fecha": "01 Dec 2026 11:51 UTC",
+      "url": "https://finnhub.io/api/news?id=9094da63c1d5bb510f1f07d1541fe468e5e2c13534946f3367b84e2445c487b9",
+      "imagen": "",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -739,11 +884,23 @@
     },
     {
       "ticker": "VRTX",
-      "titulo": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
-      "resumen": "These stocks all soared more than 20% back in 2022, when the Nasdaq crashed by more than 33%.",
+      "titulo": "Is Vertex Pharmaceuticals Stock Outperforming the S&P 500?",
+      "resumen": "Over the past year, Vertex Pharmaceuticals has outperformed the S&P 500, and analysts remain highly bullish on the stock.",
       "fuente": "Yahoo",
-      "fecha": "01 Dec 2026 17:50 UTC",
-      "url": "https://finnhub.io/api/news?id=d65404077c0676a0734690717cc922b760a503d45c0227b78f8dc83d0e1f3713",
+      "fecha": "02 Dec 2026 10:45 UTC",
+      "url": "https://finnhub.io/api/news?id=c6890b0c1628e489f38b7719b1cb018aa9e3a3c55fdd6c85251cf26b0df81f6a",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
+      "resumen": "European equities traded in the US as American depositary receipts were moving sharply higher late W",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 16:19 UTC",
+      "url": "https://finnhub.io/api/news?id=57612a8a3fcdd5909081dc7eba07a32ffa364ba88997211276ebe0a6f9315330",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
@@ -751,12 +908,48 @@
     },
     {
       "ticker": "VRTX",
-      "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
-      "resumen": "Vertex Pharmaceuticals Incorporated (VRTX) 9th Annual Evercore ISI HealthCONx Conference December 1, 2026 4:15 PM ESTCompany ParticipantsReshma Kewalramani...",
-      "fuente": "SeekingAlpha",
-      "fecha": "01 Dec 2026 20:11 UTC",
-      "url": "https://finnhub.io/api/news?id=74dab0e88a0b06112b82e452ac2208f7046a6d3f064f6f21c6af245a778163d3",
-      "imagen": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "titulo": "Pfizer vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+      "resumen": "Pfizer's oncology push and Vertex's cystic fibrosis dominance set up a choice between a pharma giant and a specialist biotech.",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 16:35 UTC",
+      "url": "https://finnhub.io/api/news?id=63dc859bad44995b195c654a0a0a44b7e626e92c3c41d09ed1fe25605d861d58",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
+      "resumen": "Healthcare stocks rose Wednesday afternoon, with the NYSE Healthcare Index and the State Street Heal",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 18:43 UTC",
+      "url": "https://finnhub.io/api/news?id=e0979231501f319a4df6d9c644a3ee1e91c483547c1a6c889c2eca67b57d93bc",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Sector Update: Healthcare Stocks Gain Late Afternoon",
+      "resumen": "Healthcare stocks were higher late Wednesday afternoon, with the NYSE Healthcare Index rising 1.6% a",
+      "fuente": "Yahoo",
+      "fecha": "02 Dec 2026 20:51 UTC",
+      "url": "https://finnhub.io/api/news?id=9d635b849b993629a448061617c1d693d095be20d04796b026d92ba8e5f9cc45",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "DNLI",
+      "titulo": "Bezos Backed a Brain Shuttle. Is Denali (DNLI) His Next Big Biotech Win?",
+      "resumen": "We recently published our list of Jeff Bezos Stock Portfolio: 10 Best Stock Picks, and Denali Therapeutics Inc. (NASDAQ:DNLI) came in at No. 9. Since stepping down as CEO of the company he founded in 2021, Jeff Bezos has spent much of his time placing bets on what comes next. Through Bezos Expeditio",
+      "fuente": "Yahoo",
+      "fecha": "03 Dec 2026 01:02 UTC",
+      "url": "https://finnhub.io/api/news?id=662fef450772d9bc10a8c9614c2b20af46c228ca714c6c9ef9f15842c07f548d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -793,30 +986,6 @@
       "fecha": "30 Nov 2026 16:58 UTC",
       "url": "https://finnhub.io/api/news?id=c16a0a10e0e69acf2fd9bca15a99c575a9bbb9edae4451e24e5f178e8611569e",
       "imagen": "https://cdn.benzinga.com/files/images/story/2026/11/30/Short-squeeze-Team-Of-People-Holding-Hea.jpg?width=2048&height=1536",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Insmed: 3 Key Takeaways for Long-Term Investors",
-      "resumen": "Undiagnosed comorbidities could potentially unlock a multibillion-dollar patient population beyond current estimates.",
-      "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 19:25 UTC",
-      "url": "https://finnhub.io/api/news?id=915fe77e8f81d971644fc9727b88869fc52e2c993d0dfa1b31213f850b87036e",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Top Analyst Reports for Tesla, GE Vernova & Vertex",
-      "resumen": "Tesla, GE Vernova and Vertex navigate distinct growth opportunities and challenges as software expansion, power demand and pipeline catalysts shape their outlook.",
-      "fuente": "Yahoo",
-      "fecha": "30 Nov 2026 20:31 UTC",
-      "url": "https://finnhub.io/api/news?id=e8e413bcc2999124045797929ad518fa5bdbd14aee4d9962332176f10ec0bac3",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

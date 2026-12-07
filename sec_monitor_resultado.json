@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "04/12/2026 15:41",
+  "generado": "07/12/2026 20:32",
   "periodo_dias": 7,
-  "desde": "2026-11-27",
-  "hasta": "2026-12-04",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-07",
   "resumen": {
-    "total_filings": 15,
+    "total_filings": 16,
     "alertas_rojas": 0,
     "alertas_verdes": 1,
     "alertas_amarillas": 2,
-    "alertas_azules": 12,
-    "sin_novedad": 12
+    "alertas_azules": 13,
+    "sin_novedad": 11
   },
   "tickers": {
     "SNDX": {
@@ -52,9 +52,34 @@
       "cik": "0001714899",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "8-K",
+          "fecha": "2026-12-07",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "8-K — Sin clasificación específica por Item [Items: 7.01, 9.01]",
+          "detalle": "8-K",
+          "empresa_sec": "Denali Therapeutics Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm",
+          "form4_detail": null,
+          "8k_detail": {
+            "items_detectados": [
+              "7.01",
+              "9.01"
+            ],
+            "clasificacion_item": null,
+            "extracto": "Item 7.01 Regulation FD Disclosure. On December 7, 2026, Denali Therapeutics Inc. (the Company ) issued a press release announcing topline results from the Phase 1/2 study evaluating zafinofusp alfa (DNL126) for the treatment of Sanfilippo syndrome type A (mucopolysaccharidosis IIIA, or MPS IIIA). A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8 K and is incorporated herein by reference. The information in this Item 7.01 (including Exhibit 99.1) shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such a filing. Item 9.01 Financial Statements and Exhibits. (d) Exhibits Exhibit No. Description 99.1 Press Release dated December 7, 2026 104 Cover Page Interactive Data File (formatted as Inline XBRL) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. DENALI THERAPEUTICS INC. Date: December 7, 2026 By: /s/ Alexander O. Schuth Alexander O. Schuth, M.D. Chief Operating and Financial Officer",
+            "nivel_ajustado": "azul",
+            "badge_ajustado": "🔵 INFO",
+            "resumen_ajustado": "8-K — Sin clasificación específica por Item"
+          },
+          "10q_detail": null,
+          "prospecto_detail": null
+        }
+      ],
+      "nivel": "azul",
+      "badge": "🔵",
       "error": null
     },
     "VKTX": {
@@ -624,6 +649,32 @@
     }
   ],
   "todos_filings": [
+    {
+      "ticker": "DNLI",
+      "nombre": "Denali Therapeutics Inc.",
+      "form": "8-K",
+      "fecha": "2026-12-07",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "8-K — Sin clasificación específica por Item [Items: 7.01, 9.01]",
+      "detalle": "8-K",
+      "empresa_sec": "Denali Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "7.01",
+          "9.01"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 7.01 Regulation FD Disclosure. On December 7, 2026, Denali Therapeutics Inc. (the Company ) issued a press release announcing topline results from the Phase 1/2 study evaluating zafinofusp alfa (DNL126) for the treatment of Sanfilippo syndrome type A (mucopolysaccharidosis IIIA, or MPS IIIA). A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8 K and is incorporated herein by reference. The information in this Item 7.01 (including Exhibit 99.1) shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such a filing. Item 9.01 Financial Statements and Exhibits. (d) Exhibits Exhibit No. Description 99.1 Press Release dated December 7, 2026 104 Cover Page Interactive Data File (formatted as Inline XBRL) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. DENALI THERAPEUTICS INC. Date: December 7, 2026 By: /s/ Alexander O. Schuth Alexander O. Schuth, M.D. Chief Operating and Financial Officer",
+        "nivel_ajustado": "azul",
+        "badge_ajustado": "🔵 INFO",
+        "resumen_ajustado": "8-K — Sin clasificación específica por Item"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
     {
       "ticker": "VRTX",
       "nombre": "VERTEX PHARMACEUTICALS INC / MA",

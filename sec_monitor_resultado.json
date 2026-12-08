@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "07/12/2026 20:32",
+  "generado": "08/12/2026 19:20",
   "periodo_dias": 7,
-  "desde": "2026-11-30",
-  "hasta": "2026-12-07",
+  "desde": "2026-12-01",
+  "hasta": "2026-12-08",
   "resumen": {
-    "total_filings": 16,
+    "total_filings": 13,
     "alertas_rojas": 0,
-    "alertas_verdes": 1,
-    "alertas_amarillas": 2,
-    "alertas_azules": 13,
-    "sin_novedad": 11
+    "alertas_verdes": 0,
+    "alertas_amarillas": 1,
+    "alertas_azules": 12,
+    "sin_novedad": 12
   },
   "tickers": {
     "SNDX": {
@@ -53,6 +53,32 @@
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
       "filings": [
+        {
+          "form": "4",
+          "fecha": "2026-12-07",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos",
+          "detalle": "FORM 4",
+          "empresa_sec": "Denali Therapeutics Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1714899/000172431026000009/xslF345X06/wk-form4_1796680024.xml",
+          "form4_detail": {
+            "insider_nombre": "Watts Ryan J.",
+            "insider_cargo": "Director / President and CEO",
+            "transaccion_codigo": "M",
+            "transaccion_tipo": "Ejercicio opción",
+            "transaccion_acciones": "20369",
+            "transaccion_precio": "5.28",
+            "transaccion_fecha": "2026-12-03",
+            "acciones_post": "317202",
+            "footnotes": "Includes 184,915  Unvested RSUs. The sales reported by the Reporting Person were effected pursuant to a Rule 10b5-1 trading plan adopted on August 10, 2026. The sale price reported in column 4 of Table I represents the weighted average sale price of the shares ranging from $22.00 to $22.24 per share. Upon request by the Commission staff, the Issuer, or a\nsecurity holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price. The shares are held of record by the Watts Family 2015 Trust dated July 7, 2015, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vested monthly thereafter. The shares subject to the option were fully vested and exercisable.",
+            "es_rutinaria": true,
+            "resumen_detail": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
         {
           "form": "8-K",
           "fecha": "2026-12-07",
@@ -307,32 +333,6 @@
           "8k_detail": null,
           "10q_detail": null,
           "prospecto_detail": null
-        },
-        {
-          "form": "4",
-          "fecha": "2026-11-30",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000301/xslF345X06/wk-form4_1796072795.xml",
-          "form4_detail": {
-            "insider_nombre": "Liu Joy",
-            "insider_cargo": "EVP and Chief Legal Officer",
-            "transaccion_codigo": "M",
-            "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "7044",
-            "transaccion_precio": "155.57",
-            "transaccion_fecha": "2026-11-25",
-            "acciones_post": "26175",
-            "footnotes": "Transaction made pursuant to Ms. Liu's company approved trading plan under Rule 10b5-1, which was entered into on 8/21/2026. Fully vested.",
-            "es_rutinaria": true,
-            "resumen_detail": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
         }
       ],
       "nivel": "azul",
@@ -510,58 +510,10 @@
           "8k_detail": null,
           "10q_detail": null,
           "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-11-30",
-          "nivel": "verde",
-          "badge": "🟢 ALTA",
-          "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
-          "detalle": "CURRENT REPORT",
-          "empresa_sec": "Protara Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "8.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
-            "nivel_ajustado": "verde",
-            "badge_ajustado": "🟢 ALTA",
-            "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-11-30",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "Item 5.02: Cambio directivo relevante [Items: 5.02, 7.01, 9.01]",
-          "detalle": "CURRENT REPORT",
-          "empresa_sec": "Protara Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea0313847-8k_protara.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "5.02",
-              "7.01",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 5.02 Departure of Directors or Certain Officers; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. Transition of Jesse Shefferman as CEO and Director; Appointment of Barry Flannelly as CEO On November 30, 2026, the Company announced that, effective as of November 30, 2026 (the CEO Transition Date ), Jesse Shefferman s service as Chief Executive Officer of the Company ( CEO ) and principal executive officer and as a director has ceased and, as of such date, Mr. Shefferman has transitioned into a non-employee advisor role ( Founder and Advisor ) and will continue in such role with the Company through February 28, 2027 (such date the Advisor Termination Date , and such period, the Advisory Period ). As of the Advisor Termination Date, Mr. Shefferman s service relationship with the Company will cease. On November 30, 2026, the Company announced that, effective as of the CEO Transition Date, the Board of Directors of the Company (the Board ) appointed Barry Flannelly as CEO and principal executive officer. Effective as of the CEO Transition Date, Dr. Flannelly resigned from his role as a member of the Compensation Committee of the Board. Dr. Flannelly, age 68, has served as a director of the Company since July 2020. He is the former Executive Vice President and General Manager, North America of Incyte Corporation ( Incyte ), a publicly traded biopharmaceutical company focused on developing and commercializing medicines, serving in this role from June 2015 to January 2025; he remained employed with Incyte through July 2025 to assist with the tra",
-            "nivel_ajustado": "amarillo",
-            "badge_ajustado": "🟡 MEDIA",
-            "resumen_ajustado": "Item 5.02: Cambio directivo relevante"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
         }
       ],
-      "nivel": "verde",
-      "badge": "🟢",
+      "nivel": "azul",
+      "badge": "🔵",
       "error": null
     },
     "SENS": {
@@ -581,36 +533,9 @@
       "cik": "0001104506",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-11-30",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "INSMED Inc",
-          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000140205126000044/xslF345X06/wk-form4_1796072765.xml",
-          "form4_detail": {
-            "insider_nombre": "Lewis William",
-            "insider_cargo": "Director / Chair and CEO",
-            "transaccion_codigo": "M",
-            "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "11764",
-            "transaccion_precio": "13.91",
-            "transaccion_fecha": "2026-11-27",
-            "acciones_post": "270822",
-            "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on August 27, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. This is the weighted average sales price representing 11,764 shares sold at prices ranging from $170.30 to $170.77 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. The options became exercisable based on the following vesting schedule: 25% vested on the first anniversary of the grant date and an additional 12.5% vested on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. All options are currently exercisable.",
-            "es_rutinaria": true,
-            "resumen_detail": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "azul",
-      "badge": "🔵",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "NWL": {
@@ -621,34 +546,36 @@
       "error": "Sin CIK SEC"
     }
   },
-  "alertas_criticas": [
+  "alertas_criticas": [],
+  "todos_filings": [
     {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "8-K",
-      "fecha": "2026-11-30",
-      "nivel": "verde",
-      "badge": "🟢 ALTA",
-      "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
-      "detalle": "CURRENT REPORT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "8.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
-        "nivel_ajustado": "verde",
-        "badge_ajustado": "🟢 ALTA",
-        "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
+      "ticker": "DNLI",
+      "nombre": "Denali Therapeutics Inc.",
+      "form": "4",
+      "fecha": "2026-12-07",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos",
+      "detalle": "FORM 4",
+      "empresa_sec": "Denali Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714899/000172431026000009/xslF345X06/wk-form4_1796680024.xml",
+      "form4_detail": {
+        "insider_nombre": "Watts Ryan J.",
+        "insider_cargo": "Director / President and CEO",
+        "transaccion_codigo": "M",
+        "transaccion_tipo": "Ejercicio opción",
+        "transaccion_acciones": "20369",
+        "transaccion_precio": "5.28",
+        "transaccion_fecha": "2026-12-03",
+        "acciones_post": "317202",
+        "footnotes": "Includes 184,915  Unvested RSUs. The sales reported by the Reporting Person were effected pursuant to a Rule 10b5-1 trading plan adopted on August 10, 2026. The sale price reported in column 4 of Table I represents the weighted average sale price of the shares ranging from $22.00 to $22.24 per share. Upon request by the Commission staff, the Issuer, or a\nsecurity holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price. The shares are held of record by the Watts Family 2015 Trust dated July 7, 2015, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vested monthly thereafter. The shares subject to the option were fully vested and exercisable.",
+        "es_rutinaria": true,
+        "resumen_detail": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos"
       },
+      "8k_detail": null,
       "10q_detail": null,
       "prospecto_detail": null
-    }
-  ],
-  "todos_filings": [
+    },
     {
       "ticker": "DNLI",
       "nombre": "Denali Therapeutics Inc.",
@@ -975,114 +902,6 @@
         "footnotes": "The shares being reported are being issued pursuant to a restricted stock unit (RSU) award, of which each RSU represents a contingent right to receive one share of Issuer's common stock. The RSUs vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date. The Options vest one hundred percent (100%) on the first anniversary of November 30, 2026, subject to the Reporting Owner's continuous service with the Company as of such date.",
         "es_rutinaria": true,
         "resumen_detail": "Flannelly Barry P (Chief Executive Officer) → Concesión 56,250 acciones @ $0.00 | Post: 56,250 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "VRTX",
-      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
-      "form": "4",
-      "fecha": "2026-11-30",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000301/xslF345X06/wk-form4_1796072795.xml",
-      "form4_detail": {
-        "insider_nombre": "Liu Joy",
-        "insider_cargo": "EVP and Chief Legal Officer",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "7044",
-        "transaccion_precio": "155.57",
-        "transaccion_fecha": "2026-11-25",
-        "acciones_post": "26175",
-        "footnotes": "Transaction made pursuant to Ms. Liu's company approved trading plan under Rule 10b5-1, which was entered into on 8/21/2026. Fully vested.",
-        "es_rutinaria": true,
-        "resumen_detail": "Liu Joy (EVP and Chief Legal Officer) → Ejercicio opción 7,044 acciones @ $155.57 | Post: 26,175 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "8-K",
-      "fecha": "2026-11-30",
-      "nivel": "verde",
-      "badge": "🟢 ALTA",
-      "resumen": "8-K — Evento positivo potencial: Breakthrough Therapy [Items: 8.01]",
-      "detalle": "CURRENT REPORT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "8.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 8.01 Other Events. On November 30, 2026, Protara Therapeutics, Inc. (the Company or Protara ) announced updated interim clinical data from (i) the ongoing Phase 2 open-label ADVANCED-2 trial of assessing intravesical TARA-002 in patients with Bacillus Calmette-Gu rin (BCG)-unresponsive patients with high-risk non-muscle invasive bladder cancer ( NMIBC ) and (ii) the ongoing Phase 2 STARBORN-1 trial of TARA-002 in pediatric patients with macrocystic and mixed cystic lymphatic malformations ( LMs ). TARA-002 is the Company s investigational cell-based therapy. Updated Interim ADVANCED-2 Results ADVANCED-2 is an open-label trial assessing intravesical TARA-002 in patients with carcinoma in situ ( CIS ) ( Ta/T1) NMIBC who are BCG-Unresponsive or BCG-Na ve. Patients receive an induction course of six weekly intravesical instillations of TARA-002, with reinduction permitted for eligible patients, followed by maintenance treatment. As of the November 4, 2026 data cutoff, 79 BCG-Unresponsive patients had received at least one dose of TARA-002, and 56 patients were evaluable for efficacy, including 44 at six months and 35 at 12 months. Among the 79 treated patients, 42% (33/79) had received at least one prior non-BCG therapy. High-grade complete response ( CR ) was based on central pathology, including a mandatory biopsy at month three. Landmark CR rates include patients evaluable at the relevant time point and patients who experienced disease progression or treatment failure before the scheduled visit. Patients who discontinued due to disease progression or treatment failure r",
-        "nivel_ajustado": "verde",
-        "badge_ajustado": "🟢 ALTA",
-        "resumen_ajustado": "8-K — Evento positivo potencial: Breakthrough Therapy"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "8-K",
-      "fecha": "2026-11-30",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "Item 5.02: Cambio directivo relevante [Items: 5.02, 7.01, 9.01]",
-      "detalle": "CURRENT REPORT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea0313847-8k_protara.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "5.02",
-          "7.01",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 5.02 Departure of Directors or Certain Officers; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. Transition of Jesse Shefferman as CEO and Director; Appointment of Barry Flannelly as CEO On November 30, 2026, the Company announced that, effective as of November 30, 2026 (the CEO Transition Date ), Jesse Shefferman s service as Chief Executive Officer of the Company ( CEO ) and principal executive officer and as a director has ceased and, as of such date, Mr. Shefferman has transitioned into a non-employee advisor role ( Founder and Advisor ) and will continue in such role with the Company through February 28, 2027 (such date the Advisor Termination Date , and such period, the Advisory Period ). As of the Advisor Termination Date, Mr. Shefferman s service relationship with the Company will cease. On November 30, 2026, the Company announced that, effective as of the CEO Transition Date, the Board of Directors of the Company (the Board ) appointed Barry Flannelly as CEO and principal executive officer. Effective as of the CEO Transition Date, Dr. Flannelly resigned from his role as a member of the Compensation Committee of the Board. Dr. Flannelly, age 68, has served as a director of the Company since July 2020. He is the former Executive Vice President and General Manager, North America of Incyte Corporation ( Incyte ), a publicly traded biopharmaceutical company focused on developing and commercializing medicines, serving in this role from June 2015 to January 2025; he remained employed with Incyte through July 2025 to assist with the tra",
-        "nivel_ajustado": "amarillo",
-        "badge_ajustado": "🟡 MEDIA",
-        "resumen_ajustado": "Item 5.02: Cambio directivo relevante"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "INSM",
-      "nombre": "INSMED Inc",
-      "form": "4",
-      "fecha": "2026-11-30",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "INSMED Inc",
-      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000140205126000044/xslF345X06/wk-form4_1796072765.xml",
-      "form4_detail": {
-        "insider_nombre": "Lewis William",
-        "insider_cargo": "Director / Chair and CEO",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "11764",
-        "transaccion_precio": "13.91",
-        "transaccion_fecha": "2026-11-27",
-        "acciones_post": "270822",
-        "footnotes": "This transaction was effected pursuant to a 10b5-1 trading plan adopted by the Reporting Person on August 27, 2026, in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934, as amended. This is the weighted average sales price representing 11,764 shares sold at prices ranging from $170.30 to $170.77 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. The options became exercisable based on the following vesting schedule: 25% vested on the first anniversary of the grant date and an additional 12.5% vested on each sixth month anniversary date thereafter through the fourth anniversary of the date of grant. All options are currently exercisable.",
-        "es_rutinaria": true,
-        "resumen_detail": "Lewis William (Director / Chair and CEO) → Ejercicio opción 11,764 acciones @ $13.91 | Post: 270,822 | Rutinaria/RSU/impuestos"
       },
       "8k_detail": null,
       "10q_detail": null,

@@ -1,8 +1,8 @@
 {
-  "generado": "08/12/2026 19:28 UTC",
+  "generado": "09/12/2026 22:21 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-05",
-  "hasta": "2026-12-08",
+  "desde": "2026-12-06",
+  "hasta": "2026-12-09",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -13,6 +13,30 @@
     "ARGX": {
       "nombre": "ARGX",
       "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "Dianthus Therapeutics: MMN Data Sets Up (Another?) Battle Royale With argenx",
+          "resumen": "Dianthus Therapeutics is rated Buy, on potential upside valued at approximately $5.2 billion, if claseprubart can win share across three autoimmune indications.",
+          "fuente": "SeekingAlpha",
+          "fecha": "09 Dec 2026 15:21 UTC",
+          "url": "https://finnhub.io/api/news?id=f97a640a25c59ecf58919cd4e1377c833051c62300aaf1b3cf25b8387dbdd4fd",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/146780753/image_146780753.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
+          "resumen": "Halozyme inks an ENHANZE licensing deal with AbbVie for immunology therapies, with upfront, milestone and royalty payments in the agreement.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 14:55 UTC",
+          "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ARGX",
           "titulo": "ValuEngine Weekly Market Commentary",
@@ -26,31 +50,42 @@
           "badge": "🔵"
         }
       ],
-      "nivel": "azul",
-      "total": 1
+      "nivel": "rojo",
+      "total": 3
     },
     "DYN": {
       "nombre": "DYN",
-      "noticias": [
-        {
-          "ticker": "DYN",
-          "titulo": "Dyne Therapeutics (DYN) Stock Looks Reasonable Following Its 66% Three Year Run",
-          "resumen": "Dyne Therapeutics has given long term holders a bumpy ride, with the stock rising strongly over several years but slipping over the past 12 months. With that backdrop, the question is whether the current share price can be explained by the cash flows the business is expected to generate. Over the la",
-          "fuente": "Yahoo",
-          "fecha": "05 Dec 2026 22:08 UTC",
-          "url": "https://finnhub.io/api/news?id=8a521f73ae2f4130996b54642ce192da781a5ad74f9526f21538ec53e63e1461",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 1
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "DNLI": {
       "nombre": "DNLI",
       "noticias": [
+        {
+          "ticker": "DNLI",
+          "titulo": "DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study",
+          "resumen": "Denali's positive zafinofusp alfa data for Sanfilippo syndrome type A set the stage for a planned FDA filing in 2027.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 16:42 UTC",
+          "url": "https://finnhub.io/api/news?id=3e7ae45adedb0c51322338aa336fbba4d07ef7f6695633b9c6ed4e88af72e77f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "DNLI",
+          "titulo": "JP Morgan Maintains Overweight on Denali Therapeutics, Raises Price Target to $34",
+          "resumen": "JP Morgan  analyst Jessica Fye   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $29 to $34.",
+          "fuente": "Benzinga",
+          "fecha": "08 Dec 2026 13:14 UTC",
+          "url": "https://finnhub.io/api/news?id=ae055ce90c03b28ffc0ae3fe604b18060490ae7cce5741e2f451c2e2c1623660",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "DNLI",
           "titulo": "Denali Therapeutics to file for approval of rare disease drug on Phase I/II data",
@@ -65,6 +100,18 @@
         },
         {
           "ticker": "DNLI",
+          "titulo": "Wells Fargo Maintains Overweight on Denali Therapeutics, Raises Price Target to $36",
+          "resumen": "Wells Fargo  analyst Benjamin Burnett   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $35 to $36.",
+          "fuente": "Benzinga",
+          "fecha": "08 Dec 2026 11:46 UTC",
+          "url": "https://finnhub.io/api/news?id=af55d01fd77a5d5e753f47231bb2b341ac127c286af8c7ff6ac9517fdfc29fd7",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "DNLI",
           "titulo": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
           "resumen": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial reductions were also observed in a biomarker of neuronal damage (serum neurofilament lig",
           "fuente": "Yahoo",
@@ -74,34 +121,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "DNLI",
-          "titulo": "Denali Therapeutics Plans 2027 FDA Filing for Rare Genetic Disease Drug",
-          "resumen": "Denali Therapeutics (DNLI) posts positive pivotal data for zafinofusp alfa in Sanfilippo syndrome type A. Shares rise 2%.",
-          "fuente": "Benzinga",
-          "fecha": "07 Dec 2026 12:29 UTC",
-          "url": "https://finnhub.io/api/news?id=fb9c9c7042adbec1a9119eb6ea1076f16f0f2e3e358c190f718d12b6163ef2e9",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "DNLI",
-          "titulo": "Denali Reports Phase 1/2 Zafinofusp Alfa Study Met Primary Endpoint In Sanfilippo Syndrome Type A, Achieving >90% Reduction In CSF Heparan Sulfate Levels",
-          "resumen": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial",
-          "fuente": "Benzinga",
-          "fecha": "07 Dec 2026 09:01 UTC",
-          "url": "https://finnhub.io/api/news?id=7f7956ca3d9c6b171654fa50d651082e184d88b6d211856657cd853972dec80e",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 4
+      "total": 5
     },
     "VKTX": {
       "nombre": "VKTX",
@@ -129,69 +152,21 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year",
-          "resumen": "These biotechs’ 2027 catalysts could spark a rebound.",
-          "fuente": "Yahoo",
-          "fecha": "06 Dec 2026 21:50 UTC",
-          "url": "https://finnhub.io/api/news?id=eb4b8e66a6b542e1bedc84a9dde4439402439ad7e02147d425ee9dc16457850a",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 2
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
         {
           "ticker": "VRTX",
-          "titulo": "Why Vera Therapeutics Stock Slumped Today",
-          "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
+          "titulo": "Is Extended FDA Review Altering The Investment Case For Vertex Stock?",
+          "resumen": "Vertex Pharmaceuticals reported that the FDA extended the PDUFA target action date for its povetacicept BLA in IgA nephropathy from November 30, 2026 to no later than February 28, 2027, after classifying newly submitted information as a major amendment. The delay keeps povetacicept under review for ",
           "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 17:14 UTC",
-          "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "How Far Could Vertex Stock Move By Late 2027?",
-          "resumen": "For questions about this article or underlying research, email help@trefis.com.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 14:32 UTC",
-          "url": "https://finnhub.io/api/news?id=ac1df9189a1940484bc5357c060f0684f6408ad2af388e9860d5bbfb5ad4fd9f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) is Attracting Investor Attention: Here is What You Should Know",
-          "resumen": "Vertex (VRTX) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 13:00 UTC",
-          "url": "https://finnhub.io/api/news?id=21e2957f768938ba5856e24c90a78590d132c1ec73e7bffb0b2a0d5a24e496bb",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Brokers Suggest Investing in Vertex (VRTX): Read This Before Placing a Bet",
-          "resumen": "The average brokerage recommendation (ABR) for Vertex (VRTX) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 13:30 UTC",
-          "url": "https://finnhub.io/api/news?id=5e8500950fe055cefc3ef8dea4c38be866ccb36930f1664e52c64f4db31c8250",
+          "fecha": "09 Dec 2026 13:14 UTC",
+          "url": "https://finnhub.io/api/news?id=39518f9ea6eb6536c94009182f652b3d3373d61ef5b8d535580eb1892ff57be0",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -199,11 +174,47 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "5 Big Funds Bought Vertex Pharmaceuticals Last Quarter, While 6 Sold. Who’s Right?",
-          "resumen": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the third quarter, 5 bought Vertex Pharmaceuticals and 6 sold. Edgewood Management’s sale of about $275 million of stock was the biggest move.",
+          "titulo": "Is Vertex Stock Increasing Your Market Risk?",
+          "resumen": "If you own Vertex Pharmaceuticals or are thinking about it, the shares likely sit beside money that already tracks the market. A stock that falls with the market makes your bad days worse, while one that goes its own way can soften them. So does Vertex add to your risk, and have you been paid for ho",
           "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 08:02 UTC",
-          "url": "https://finnhub.io/api/news?id=d9d538531a0c8b7881fc085a3c1600779d67d509f1ebb38bae92178a87ae2c83",
+          "fecha": "09 Dec 2026 12:18 UTC",
+          "url": "https://finnhub.io/api/news?id=047c6f96aaf0e01a1cb002a38b82044dde8403965f869341b363e86bf0138b90",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+          "resumen": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 20:21 UTC",
+          "url": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
+          "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
+          "fuente": "SeekingAlpha",
+          "fecha": "08 Dec 2026 17:45 UTC",
+          "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Why Vera Therapeutics Stock Slumped Today",
+          "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 17:14 UTC",
+          "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -216,6 +227,30 @@
     "ALNY": {
       "nombre": "ALNY",
       "noticias": [
+        {
+          "ticker": "ALNY",
+          "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
+          "resumen": "The bear case on Wave Life Sciences: $207.1 million in operating cash burn leaves about 2.1 years of runway, despite WVE-007 and WVE-006 progress.",
+          "fuente": "SeekingAlpha",
+          "fecha": "09 Dec 2026 09:29 UTC",
+          "url": "https://finnhub.io/api/news?id=d8e0a6dd6643df24dd99389ac412f4fe61abdf8b3378d0dc1221c431073bbe91",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1372801108/image_1372801108.jpg?io=getty-c-og",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ALNY",
+          "titulo": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
+          "resumen": "Alisha Alaima will be tasked with turning around slower-than-expected growth for the company’s TTR franchise.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 21:01 UTC",
+          "url": "https://finnhub.io/api/news?id=1d9259da97b06cdbee46ef3bb30bd5593be8f6c60bb3c2bef31aba7c39051bfe",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "ALNY",
           "titulo": "Cell and Gene Therapy Market Forecast to Grow from $15.99 Billion (2025) to $43.95 Billion by 2030, Profiling Novartis, Gilead Sciences, Biogen, Alnylam & 22 Other Key Players",
@@ -251,26 +286,26 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam's Royalty Savings May Not Be Enough To Justify Its Valuation",
-          "resumen": "Alnylam's 340B pricing concerns may be overdone, but new physician adoption and Medicare Advantage restrictions remain important risks.",
-          "fuente": "SeekingAlpha",
-          "fecha": "07 Dec 2026 02:13 UTC",
-          "url": "https://finnhub.io/api/news?id=0061cdeaafcf144b646eef805510459513b6e090af5380d2bd2f5996e9231875",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2235820338/image_2235820338.jpg?io=getty-c-og",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 4
+      "total": 5
     },
     "BEAM": {
       "nombre": "BEAM",
       "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
+          "resumen": "The bear case on Wave Life Sciences: $207.1 million in operating cash burn leaves about 2.1 years of runway, despite WVE-007 and WVE-006 progress.",
+          "fuente": "SeekingAlpha",
+          "fecha": "09 Dec 2026 09:29 UTC",
+          "url": "https://finnhub.io/api/news?id=d8e0a6dd6643df24dd99389ac412f4fe61abdf8b3378d0dc1221c431073bbe91",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1372801108/image_1372801108.jpg?io=getty-c-og",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "BEAM",
           "titulo": "Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight",
@@ -309,11 +344,47 @@
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 4
     },
     "OCUL": {
       "nombre": "OCUL",
       "noticias": [
+        {
+          "ticker": "OCUL",
+          "titulo": "Ocular Therapeutix’s Fast Track Designation For Axpaxli A Positive, Says William Blair: Rolling NDA Makes Sense But Adds Timing Uncertainty",
+          "resumen": "William Blair, which rates the stock 'Outperform', noted that the shift to a rolling new drug application (NDA) for the drug was somewhat of a surprise.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 20:17 UTC",
+          "url": "https://finnhub.io/api/news?id=8da64879efb578b204a080600dc5a8c53db37b2bd86b0a56fabaf3299915ff98",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "OCUL",
+          "titulo": "OCUL Stock Rises After Ocular’s Wet AMD Therapy Gets FDA Fast Track Designation",
+          "resumen": "Ocular has initiated the New Drug Application submission process for Axpaxli to treat wet age-related macular degeneration",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 15:04 UTC",
+          "url": "https://finnhub.io/api/news?id=8240287dfdf44ee96e2e9d9adf4401dad472a0c844fe9f70f8c063eee3075b70",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "OCUL",
+          "titulo": "Ocular Therapeutix stock rises after FDA grants fast track to wet AMD drug",
+          "resumen": "Investing.com -- Ocular Therapeutix Inc (NASDAQ:OCUL) stock rose 8% in premarket trading Tuesday after the U.S. Food and Drug Administration granted Fast Track designation to the company's investigational wet age-related macular degeneration (wet AMD) drug, AXPAXLI, and the company initiated its New",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 14:15 UTC",
+          "url": "https://finnhub.io/api/news?id=8126122db9a3b361d8c0c60b9794b4b734cc7c83918dcefae37cdf858c2eaf2f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "OCUL",
           "titulo": "Ocular Therapeutix™ Announces FDA Fast Track Designation and Initiation of NDA Submission Process for AXPAXLI™ in Wet AMD",
@@ -328,23 +399,35 @@
         },
         {
           "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix Receives FDA Fast Track Designation For AXPAXLI For The Treatment Of Wet Age-Related Macular Degeneration; Has Initiated Its New Drug Application Submission Process",
-          "resumen": "Fast Track designation underscores AXPAXLI’s potential to address a significant unmet medical need in wet AMD despite the availability of numerous approved bolus therapiesDesignation and initiation of NDA submission",
+          "titulo": "Ocular Therapeutix Shares Volatile on FDA Fast Track Nod for AXPAXLI, NDA Filing Underway",
+          "resumen": "Ocular Therapeutix shares are volatile Tuesday after the FDA granted Fast Track status to AXPAXLI and the company began its NDA submission.",
           "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 08:05 UTC",
-          "url": "https://finnhub.io/api/news?id=679eba52b15a8e5d99be21ace4bbfd090a0665509a29892687cf0b173e856281",
-          "imagen": "",
+          "fecha": "08 Dec 2026 11:05 UTC",
+          "url": "https://finnhub.io/api/news?id=f81d0c5808a2f61fe613d140997789a0b409d65a7b1b2a9c032de167199af574",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/08/fed-chart-ai.png?width=2048&height=1536",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 5
     },
     "CAI": {
       "nombre": "CAI",
       "noticias": [
+        {
+          "ticker": "CAI",
+          "titulo": "Caris Life Sciences Launches 10-Year Disease Research Study Targeting One Million Participants",
+          "resumen": "Caris Life Sciences (NASDAQ:CAI) announced the launch of AFFECTai, a prospective observational study designed to enrol one million adults aged 45 and older across the United States and monitor their health over a 10-year period. The study will combine molecular profiling, longitudinal clinical data ",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 11:53 UTC",
+          "url": "https://finnhub.io/api/news?id=02e48ef37aadfd8662adca3ea3a739b2dd8c18b46f71fbea2b31fa252ada9fdc",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "CAI",
           "titulo": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalize",
@@ -383,7 +466,7 @@
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 4
     },
     "GPCR": {
       "nombre": "GPCR",
@@ -413,6 +496,30 @@
     "VERA": {
       "nombre": "VERA",
       "noticias": [
+        {
+          "ticker": "VERA",
+          "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
+          "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
+          "fuente": "SeekingAlpha",
+          "fecha": "08 Dec 2026 17:45 UTC",
+          "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VERA",
+          "titulo": "Why Vera Therapeutics Stock Slumped Today",
+          "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 17:14 UTC",
+          "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "VERA",
           "titulo": "Vera Therapeutics Shares Likely to Remain Range-Bound, BofA Says",
@@ -451,7 +558,7 @@
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 5
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -474,6 +581,18 @@
     "INSM": {
       "nombre": "INSM",
       "noticias": [
+        {
+          "ticker": "INSM",
+          "titulo": "Evercore ISI Group Downgrades Insmed to In-Line, Raises Price Target to $175",
+          "resumen": "Evercore ISI Group  analyst Josh Schimmer   downgrades Insmed (NASDAQ:INSM) from Outperform to In-Line and raises the price target from $170 to $175.",
+          "fuente": "Benzinga",
+          "fecha": "08 Dec 2026 12:09 UTC",
+          "url": "https://finnhub.io/api/news?id=67097f5fd198f3eebb8ab51151fea80da10b7fd8b9037601421a6315a35a9a49",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "INSM",
           "titulo": "ValuEngine Weekly Market Commentary",
@@ -500,28 +619,16 @@
         }
       ],
       "nivel": "azul",
-      "total": 2
+      "total": 3
     }
   },
   "resumen": {
-    "total_noticias": 32,
-    "tickers_con_noticias": 12,
+    "total_noticias": 42,
+    "tickers_con_noticias": 11,
     "alertas_urgentes": 10,
-    "sin_noticias": 5
+    "sin_noticias": 6
   },
   "todas_noticias": [
-    {
-      "ticker": "DYN",
-      "titulo": "Dyne Therapeutics (DYN) Stock Looks Reasonable Following Its 66% Three Year Run",
-      "resumen": "Dyne Therapeutics has given long term holders a bumpy ride, with the stock rising strongly over several years but slipping over the past 12 months. With that backdrop, the question is whether the current share price can be explained by the cash flows the business is expected to generate. Over the la",
-      "fuente": "Yahoo",
-      "fecha": "05 Dec 2026 22:08 UTC",
-      "url": "https://finnhub.io/api/news?id=8a521f73ae2f4130996b54642ce192da781a5ad74f9526f21538ec53e63e1461",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "BEAM",
       "titulo": "Prime Medicine: Paying For Hope Before The Liver Data",
@@ -547,18 +654,6 @@
       "badge": "🔴"
     },
     {
-      "ticker": "DNLI",
-      "titulo": "Denali Therapeutics Plans 2027 FDA Filing for Rare Genetic Disease Drug",
-      "resumen": "Denali Therapeutics (DNLI) posts positive pivotal data for zafinofusp alfa in Sanfilippo syndrome type A. Shares rise 2%.",
-      "fuente": "Benzinga",
-      "fecha": "07 Dec 2026 12:29 UTC",
-      "url": "https://finnhub.io/api/news?id=fb9c9c7042adbec1a9119eb6ea1076f16f0f2e3e358c190f718d12b6163ef2e9",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
       "ticker": "VKTX",
       "titulo": "Owning Viking Stock Means Owning Its Trial Risk",
       "resumen": "If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers, Eli Lilly and Novo Nordisk. Over the past three years, Lilly's d",
@@ -577,18 +672,6 @@
       "fuente": "Yahoo",
       "fecha": "07 Dec 2026 13:00 UTC",
       "url": "https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Brokers Suggest Investing in Vertex (VRTX): Read This Before Placing a Bet",
-      "resumen": "The average brokerage recommendation (ABR) for Vertex (VRTX) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 13:30 UTC",
-      "url": "https://finnhub.io/api/news?id=5e8500950fe055cefc3ef8dea4c38be866ccb36930f1664e52c64f4db31c8250",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -631,24 +714,36 @@
       "badge": "🔴"
     },
     {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix Receives FDA Fast Track Designation For AXPAXLI For The Treatment Of Wet Age-Related Macular Degeneration; Has Initiated Its New Drug Application Submission Process",
-      "resumen": "Fast Track designation underscores AXPAXLI’s potential to address a significant unmet medical need in wet AMD despite the availability of numerous approved bolus therapiesDesignation and initiation of NDA submission",
-      "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 08:05 UTC",
-      "url": "https://finnhub.io/api/news?id=679eba52b15a8e5d99be21ace4bbfd090a0665509a29892687cf0b173e856281",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
       "ticker": "ABVX",
       "titulo": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
       "resumen": "Government bond yields have climbed across major economies in 2026, which has pushed up borrowing costs and forced many highly indebted businesses to rethink expansion plans. That kind of pressure can make financially healthier, faster growing companies look more attractive. This article breaks down",
       "fuente": "Yahoo",
       "fecha": "08 Dec 2026 09:10 UTC",
       "url": "https://finnhub.io/api/news?id=24b2c802af69d1761d0b817f1737c4523f572aa5466b6ed054bb7660a5d4d23a",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "OCUL",
+      "titulo": "Ocular Therapeutix Shares Volatile on FDA Fast Track Nod for AXPAXLI, NDA Filing Underway",
+      "resumen": "Ocular Therapeutix shares are volatile Tuesday after the FDA granted Fast Track status to AXPAXLI and the company began its NDA submission.",
+      "fuente": "Benzinga",
+      "fecha": "08 Dec 2026 11:05 UTC",
+      "url": "https://finnhub.io/api/news?id=f81d0c5808a2f61fe613d140997789a0b409d65a7b1b2a9c032de167199af574",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/08/fed-chart-ai.png?width=2048&height=1536",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Caris Life Sciences Launches 10-Year Disease Research Study Targeting One Million Participants",
+      "resumen": "Caris Life Sciences (NASDAQ:CAI) announced the launch of AFFECTai, a prospective observational study designed to enrol one million adults aged 45 and older across the United States and monitor their health over a 10-year period. The study will combine molecular profiling, longitudinal clinical data ",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 11:53 UTC",
+      "url": "https://finnhub.io/api/news?id=02e48ef37aadfd8662adca3ea3a739b2dd8c18b46f71fbea2b31fa252ada9fdc",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -679,28 +774,112 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year",
-      "resumen": "These biotechs’ 2027 catalysts could spark a rebound.",
+      "ticker": "OCUL",
+      "titulo": "Ocular Therapeutix stock rises after FDA grants fast track to wet AMD drug",
+      "resumen": "Investing.com -- Ocular Therapeutix Inc (NASDAQ:OCUL) stock rose 8% in premarket trading Tuesday after the U.S. Food and Drug Administration granted Fast Track designation to the company's investigational wet age-related macular degeneration (wet AMD) drug, AXPAXLI, and the company initiated its New",
       "fuente": "Yahoo",
-      "fecha": "06 Dec 2026 21:50 UTC",
-      "url": "https://finnhub.io/api/news?id=eb4b8e66a6b542e1bedc84a9dde4439402439ad7e02147d425ee9dc16457850a",
+      "fecha": "08 Dec 2026 14:15 UTC",
+      "url": "https://finnhub.io/api/news?id=8126122db9a3b361d8c0c60b9794b4b734cc7c83918dcefae37cdf858c2eaf2f",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "Alnylam's Royalty Savings May Not Be Enough To Justify Its Valuation",
-      "resumen": "Alnylam's 340B pricing concerns may be overdone, but new physician adoption and Medicare Advantage restrictions remain important risks.",
+      "ticker": "ARGX",
+      "titulo": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
+      "resumen": "Halozyme inks an ENHANZE licensing deal with AbbVie for immunology therapies, with upfront, milestone and royalty payments in the agreement.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 14:55 UTC",
+      "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "OCUL",
+      "titulo": "OCUL Stock Rises After Ocular’s Wet AMD Therapy Gets FDA Fast Track Designation",
+      "resumen": "Ocular has initiated the New Drug Application submission process for Axpaxli to treat wet age-related macular degeneration",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 15:04 UTC",
+      "url": "https://finnhub.io/api/news?id=8240287dfdf44ee96e2e9d9adf4401dad472a0c844fe9f70f8c063eee3075b70",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "DNLI",
+      "titulo": "DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study",
+      "resumen": "Denali's positive zafinofusp alfa data for Sanfilippo syndrome type A set the stage for a planned FDA filing in 2027.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 16:42 UTC",
+      "url": "https://finnhub.io/api/news?id=3e7ae45adedb0c51322338aa336fbba4d07ef7f6695633b9c6ed4e88af72e77f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
+      "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
       "fuente": "SeekingAlpha",
-      "fecha": "07 Dec 2026 02:13 UTC",
-      "url": "https://finnhub.io/api/news?id=0061cdeaafcf144b646eef805510459513b6e090af5380d2bd2f5996e9231875",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2235820338/image_2235820338.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "fecha": "08 Dec 2026 17:45 UTC",
+      "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VERA",
+      "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
+      "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
+      "fuente": "SeekingAlpha",
+      "fecha": "08 Dec 2026 17:45 UTC",
+      "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "OCUL",
+      "titulo": "Ocular Therapeutix’s Fast Track Designation For Axpaxli A Positive, Says William Blair: Rolling NDA Makes Sense But Adds Timing Uncertainty",
+      "resumen": "William Blair, which rates the stock 'Outperform', noted that the shift to a rolling new drug application (NDA) for the drug was somewhat of a surprise.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 20:17 UTC",
+      "url": "https://finnhub.io/api/news?id=8da64879efb578b204a080600dc5a8c53db37b2bd86b0a56fabaf3299915ff98",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Is Extended FDA Review Altering The Investment Case For Vertex Stock?",
+      "resumen": "Vertex Pharmaceuticals reported that the FDA extended the PDUFA target action date for its povetacicept BLA in IgA nephropathy from November 30, 2026 to no later than February 28, 2027, after classifying newly submitted information as a major amendment. The delay keeps povetacicept under review for ",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 13:14 UTC",
+      "url": "https://finnhub.io/api/news?id=39518f9ea6eb6536c94009182f652b3d3373d61ef5b8d535580eb1892ff57be0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Dianthus Therapeutics: MMN Data Sets Up (Another?) Battle Royale With argenx",
+      "resumen": "Dianthus Therapeutics is rated Buy, on potential upside valued at approximately $5.2 billion, if claseprubart can win share across three autoimmune indications.",
+      "fuente": "SeekingAlpha",
+      "fecha": "09 Dec 2026 15:21 UTC",
+      "url": "https://finnhub.io/api/news?id=f97a640a25c59ecf58919cd4e1377c833051c62300aaf1b3cf25b8387dbdd4fd",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/146780753/image_146780753.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ALNY",
@@ -733,30 +912,6 @@
       "fuente": "Benzinga",
       "fecha": "07 Dec 2026 07:39 UTC",
       "url": "https://finnhub.io/api/news?id=39b317785a95fd0976785270e840243296071bee97f127600f7480db4965310c",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "5 Big Funds Bought Vertex Pharmaceuticals Last Quarter, While 6 Sold. Who’s Right?",
-      "resumen": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the third quarter, 5 bought Vertex Pharmaceuticals and 6 sold. Edgewood Management’s sale of about $275 million of stock was the biggest move.",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 08:02 UTC",
-      "url": "https://finnhub.io/api/news?id=d9d538531a0c8b7881fc085a3c1600779d67d509f1ebb38bae92178a87ae2c83",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "DNLI",
-      "titulo": "Denali Reports Phase 1/2 Zafinofusp Alfa Study Met Primary Endpoint In Sanfilippo Syndrome Type A, Achieving >90% Reduction In CSF Heparan Sulfate Levels",
-      "resumen": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial",
-      "fuente": "Benzinga",
-      "fecha": "07 Dec 2026 09:01 UTC",
-      "url": "https://finnhub.io/api/news?id=7f7956ca3d9c6b171654fa50d651082e184d88b6d211856657cd853972dec80e",
       "imagen": "",
       "urgente": false,
       "nivel": "azul",
@@ -859,25 +1014,37 @@
       "badge": "🔵"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "Vertex Pharmaceuticals Incorporated (VRTX) is Attracting Investor Attention: Here is What You Should Know",
-      "resumen": "Vertex (VRTX) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 13:00 UTC",
-      "url": "https://finnhub.io/api/news?id=21e2957f768938ba5856e24c90a78590d132c1ec73e7bffb0b2a0d5a24e496bb",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "ticker": "DNLI",
+      "titulo": "Wells Fargo Maintains Overweight on Denali Therapeutics, Raises Price Target to $36",
+      "resumen": "Wells Fargo  analyst Benjamin Burnett   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $35 to $36.",
+      "fuente": "Benzinga",
+      "fecha": "08 Dec 2026 11:46 UTC",
+      "url": "https://finnhub.io/api/news?id=af55d01fd77a5d5e753f47231bb2b341ac127c286af8c7ff6ac9517fdfc29fd7",
+      "imagen": "",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "How Far Could Vertex Stock Move By Late 2027?",
-      "resumen": "For questions about this article or underlying research, email help@trefis.com.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 14:32 UTC",
-      "url": "https://finnhub.io/api/news?id=ac1df9189a1940484bc5357c060f0684f6408ad2af388e9860d5bbfb5ad4fd9f",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "ticker": "INSM",
+      "titulo": "Evercore ISI Group Downgrades Insmed to In-Line, Raises Price Target to $175",
+      "resumen": "Evercore ISI Group  analyst Josh Schimmer   downgrades Insmed (NASDAQ:INSM) from Outperform to In-Line and raises the price target from $170 to $175.",
+      "fuente": "Benzinga",
+      "fecha": "08 Dec 2026 12:09 UTC",
+      "url": "https://finnhub.io/api/news?id=67097f5fd198f3eebb8ab51151fea80da10b7fd8b9037601421a6315a35a9a49",
+      "imagen": "",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "DNLI",
+      "titulo": "JP Morgan Maintains Overweight on Denali Therapeutics, Raises Price Target to $34",
+      "resumen": "JP Morgan  analyst Jessica Fye   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $29 to $34.",
+      "fuente": "Benzinga",
+      "fecha": "08 Dec 2026 13:14 UTC",
+      "url": "https://finnhub.io/api/news?id=ae055ce90c03b28ffc0ae3fe604b18060490ae7cce5741e2f451c2e2c1623660",
+      "imagen": "",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -889,6 +1056,78 @@
       "fuente": "Yahoo",
       "fecha": "08 Dec 2026 17:14 UTC",
       "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VERA",
+      "titulo": "Why Vera Therapeutics Stock Slumped Today",
+      "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 17:14 UTC",
+      "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+      "resumen": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 20:21 UTC",
+      "url": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
+      "resumen": "Alisha Alaima will be tasked with turning around slower-than-expected growth for the company’s TTR franchise.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 21:01 UTC",
+      "url": "https://finnhub.io/api/news?id=1d9259da97b06cdbee46ef3bb30bd5593be8f6c60bb3c2bef31aba7c39051bfe",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
+      "resumen": "The bear case on Wave Life Sciences: $207.1 million in operating cash burn leaves about 2.1 years of runway, despite WVE-007 and WVE-006 progress.",
+      "fuente": "SeekingAlpha",
+      "fecha": "09 Dec 2026 09:29 UTC",
+      "url": "https://finnhub.io/api/news?id=d8e0a6dd6643df24dd99389ac412f4fe61abdf8b3378d0dc1221c431073bbe91",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1372801108/image_1372801108.jpg?io=getty-c-og",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
+      "resumen": "The bear case on Wave Life Sciences: $207.1 million in operating cash burn leaves about 2.1 years of runway, despite WVE-007 and WVE-006 progress.",
+      "fuente": "SeekingAlpha",
+      "fecha": "09 Dec 2026 09:29 UTC",
+      "url": "https://finnhub.io/api/news?id=d8e0a6dd6643df24dd99389ac412f4fe61abdf8b3378d0dc1221c431073bbe91",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1372801108/image_1372801108.jpg?io=getty-c-og",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Is Vertex Stock Increasing Your Market Risk?",
+      "resumen": "If you own Vertex Pharmaceuticals or are thinking about it, the shares likely sit beside money that already tracks the market. A stock that falls with the market makes your bad days worse, while one that goes its own way can soften them. So does Vertex add to your risk, and have you been paid for ho",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 12:18 UTC",
+      "url": "https://finnhub.io/api/news?id=047c6f96aaf0e01a1cb002a38b82044dde8403965f869341b363e86bf0138b90",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",

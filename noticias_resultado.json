@@ -1,8 +1,8 @@
 {
-  "generado": "09/12/2026 22:21 UTC",
+  "generado": "11/12/2026 00:00 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-06",
-  "hasta": "2026-12-09",
+  "desde": "2026-12-08",
+  "hasta": "2026-12-11",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -13,6 +13,30 @@
     "ARGX": {
       "nombre": "ARGX",
       "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+          "resumen": "Dianthus Therapeutics stock skyrocketed Wednesday, reversing a seven-day losing spree, on promising results in neuropathy.",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 21:22 UTC",
+          "url": "https://finnhub.io/api/news?id=4b63d5556fceabf3b6a970cbf892981b57a07aaf8aca9a56a969a5c0ff9e0dd3",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results “Exceeded Our Most Optimistic Projections”",
+          "resumen": "Key TakeawaysDianthus Therapeutics shares jumped 17% after claseprubart beat placebo in a Phase 2 trial in multifocal motor neuropathy. The results look strong, and a self-injection every two weeks is a convenience edge.",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 18:03 UTC",
+          "url": "https://finnhub.io/api/news?id=1045cdbcc381d289f3efb066f17f3a1b178d074c699b99d8c7f8365927892b29",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ARGX",
           "titulo": "Dianthus Therapeutics: MMN Data Sets Up (Another?) Battle Royale With argenx",
@@ -39,19 +63,19 @@
         },
         {
           "ticker": "ARGX",
-          "titulo": "ValuEngine Weekly Market Commentary",
-          "resumen": "US equities were mixed this week, with modest gains across several sectors, while broader benchmarks showed limited movement. The NASDAQ 100 ETF rose 0.54%, while S&P 500 ETF was down 0.05%.",
-          "fuente": "SeekingAlpha",
-          "fecha": "08 Dec 2026 09:20 UTC",
-          "url": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1186776389/image_1186776389.jpg?io=getty-c-og",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
+          "titulo": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
+          "resumen": "During the Nasdaq's AI-led sell-off, lawmakers sold 33 AI stocks versus 17 buys, with disclosures showing mixed results from purchases of Lam Research, Broadcom, Microsoft, and ServiceNow.",
+          "fuente": "Yahoo",
+          "fecha": "08 Dec 2026 13:10 UTC",
+          "url": "https://finnhub.io/api/news?id=343181bea248a25f1f738c712891a8de70afe2d93447936e81c66014967c52ea",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 5
     },
     "DYN": {
       "nombre": "DYN",
@@ -109,14 +133,69 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 4
+    },
+    "VKTX": {
+      "nombre": "VKTX",
+      "noticias": [
+        {
+          "ticker": "VKTX",
+          "titulo": "Viking Therapeutics: Don't Chase Buyout Rumors",
+          "resumen": "Viking Therapeutics stock jumped again on buyout rumors, but the rumors should fade, offering a potential entry point.",
+          "fuente": "SeekingAlpha",
+          "fecha": "10 Dec 2026 17:10 UTC",
+          "url": "https://finnhub.io/api/news?id=4a0e8e0dd0fdd4f3a600635ba39807a00ee9c014041c5fd015b51d4ccba9719a",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1156627925/image_1156627925.jpg?io=getty-c-og",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         },
         {
-          "ticker": "DNLI",
-          "titulo": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
-          "resumen": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial reductions were also observed in a biomarker of neuronal damage (serum neurofilament lig",
+          "ticker": "VKTX",
+          "titulo": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+          "resumen": "Viking Therapeutics jumps on AbbVie buyout rumors, but jet visits fueling speculation have a plausible alternative explanation.",
           "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 13:00 UTC",
-          "url": "https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c",
+          "fecha": "10 Dec 2026 12:41 UTC",
+          "url": "https://finnhub.io/api/news?id=0e71819b7d33b92b0f858a6c902c4bd7c821a3863d67b343b904eb83a7727897",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 03:55 UTC",
+          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
+          "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks Shining in a Lackluster Market. Viking Therapeutics snapped a four-day losing streak on Wednesday, surging 13.07 percent to close at $34.95 apiece, as investors reacted to renewed speculation of a looming takeover of the company by AbbVi",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 00:34 UTC",
+          "url": "https://finnhub.io/api/news?id=ae173ac5b6faea4b7947444541926d7b1894c55772b6bf9209d410b01c5046f4",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
+          "resumen": "According to a report from Seeking Alpha, citing flight tracking data, the AbbVie corporate jet visited San Diego, Viking’s headquarters, three times in the last 30 days.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 00:08 UTC",
+          "url": "https://finnhub.io/api/news?id=fb24b946bb595c331f738177d0655c25cec9eccac05f5764925af7d9b4d1d262",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -125,37 +204,6 @@
       ],
       "nivel": "rojo",
       "total": 5
-    },
-    "VKTX": {
-      "nombre": "VKTX",
-      "noticias": [
-        {
-          "ticker": "VKTX",
-          "titulo": "NVO Down 19% Year to Date: How Should Investors Approach the Stock?",
-          "resumen": "Novo's 19% year-to-date slide underscores mounting pricing and competitive pressures despite encouraging Wegovy pill uptake and pipeline progress.",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 13:43 UTC",
-          "url": "https://finnhub.io/api/news?id=3c04fbedbf42b21afee5393c878ca6c4c239f44ccac2ac7d1fccf8bdff995558",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Owning Viking Stock Means Owning Its Trial Risk",
-          "resumen": "If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers, Eli Lilly and Novo Nordisk. Over the past three years, Lilly's d",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 12:40 UTC",
-          "url": "https://finnhub.io/api/news?id=1bbc9db9ed3ab48bcdbaab648c8a2131fa5c394caff8da5eb81362bb34c69580",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 2
     },
     "VRTX": {
       "nombre": "VRTX",
@@ -229,6 +277,18 @@
       "noticias": [
         {
           "ticker": "ALNY",
+          "titulo": "Why Alnylam Stock Isn't As Cheap As It Looks",
+          "resumen": "Alnylam Pharmaceuticals has turned into a business that makes money. It lost money on its operations every year from 2012 through 2024, yet in the four quarters through September it earned close to $1 billion from them. That changes how you should judge the stock, which closed at about $180 on Wedne",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 17:30 UTC",
+          "url": "https://finnhub.io/api/news?id=41b823f7445d363b3c78ea2723cdbd3e120a9ce8bf1c82caefa282106a7eaae9",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ALNY",
           "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
           "resumen": "The bear case on Wave Life Sciences: $207.1 million in operating cash burn leaves about 2.1 years of runway, despite WVE-007 and WVE-006 progress.",
           "fuente": "SeekingAlpha",
@@ -250,50 +310,26 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Cell and Gene Therapy Market Forecast to Grow from $15.99 Billion (2025) to $43.95 Billion by 2030, Profiling Novartis, Gilead Sciences, Biogen, Alnylam & 22 Other Key Players",
-          "resumen": "Advances in CAR-T, genome editing and stem cell therapies, expanding clinical trials and government support for rare disease research are driving growth, with North America the largest region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Cell and Gene Therapy Market Global Report 2026\" has been added t",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 15:12 UTC",
-          "url": "https://finnhub.io/api/news?id=c0e9e9d63607e69739ad83bd3e5f76016e8f37c00292b3226d895c1fbd4b6392",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam Pharmaceuticals Plans Amvuttra Discounts as Medicare Reimbursement Changes Loom",
-          "resumen": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is preparing to offer hospitals additional discounts on Amvuttra as a federal reimbursement change threatens to reduce the economics of providing the drug through the 340B program, Chief Financial Officer Jeff Poulton said. The company expects to provide its fi",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 06:12 UTC",
-          "url": "https://finnhub.io/api/news?id=ce32a92b548b7f77f29fd3b8f21df4143c5cd85ec990c7e246d95dd2c9875b08",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
-          "resumen": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is evaluating ways to protect access to its AMVUTTRA treatment as a change to the 340B drug discount program alters reimbursement for some health care providers, executives said at Citi’s 2026 Global Healthcare Conference. The company plans to provide 2027 guid",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 03:12 UTC",
-          "url": "https://finnhub.io/api/news?id=52347a73198c77cdae88b68c3987b157822e165e76098a2beaef6267572b5c28",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
-      "total": 5
+      "nivel": "azul",
+      "total": 3
     },
     "BEAM": {
       "nombre": "BEAM",
       "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+          "resumen": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 06:50 UTC",
+          "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "BEAM",
           "titulo": "Wave Life Sciences: The Pipeline Premium Isn't Being Earned Back",
@@ -305,46 +341,10 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "BEAM",
-          "titulo": "Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight",
-          "resumen": "Recently published Glycogen Storage Disease Market Insights report includes a comprehensive understanding of current treatment practices, glycogen storage disease emerging drugs, market share of individual therapies, and current and forecasted market size from 2022 to 2036, segmented into leading ma",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 15:31 UTC",
-          "url": "https://finnhub.io/api/news?id=20bee821a4b8d189042ee85134e76226697e0267c8b0c0ab76573099f4ee7c3b",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "BEAM",
-          "titulo": "CRISPR-Based Gene Editing Therapeutics Market Forecast to Grow from $0.15 Billion (2025) to $0.36 Billion by 2030, Profiling CRISPR Therapeutics, Beam Therapeutics, Intellia, Editas & 14 Other Key Pla",
-          "resumen": "Regulatory approvals including CASGEVY for sickle cell disease and beta thalassemia, rising clinical trial activity and advances in in vivo delivery are driving growth, with Asia-Pacific the fastest-growing region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Clustered Regularly Interspaced Short Palin",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 15:14 UTC",
-          "url": "https://finnhub.io/api/news?id=8a01e3ca447f4356ebbcd0f9a8c903875c381741900889b9d452fa78d13f9cdb",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "BEAM",
-          "titulo": "Prime Medicine: Paying For Hope Before The Liver Data",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "07 Dec 2026 00:07 UTC",
-          "url": "https://finnhub.io/api/news?id=b7d5f27700a19e1a676110484aa84b31526093ba9521d7f756b3174a1ba46f07",
-          "imagen": "",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
-      "nivel": "rojo",
-      "total": 4
+      "nivel": "azul",
+      "total": 2
     },
     "OCUL": {
       "nombre": "OCUL",
@@ -418,6 +418,30 @@
       "noticias": [
         {
           "ticker": "CAI",
+          "titulo": "AI in Biomarker Discovery Market Forecast to Grow from $1.9 Billion (2025) to $7.40 Billion by 2031, Profiling ArteraAI, Caris Life Sciences, ConcertAI & 17 Other Key Players",
+          "resumen": "Precision oncology and multi-omics data drive demand, with genomics holding 35.12% of 2025 revenue and Asia-Pacific set to grow fastest at a 30.08% CAGR through 2031.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI In Biomarker Discovery - Market Share Analysis, Industry Trends & Statistics, Growth For",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 15:51 UTC",
+          "url": "https://finnhub.io/api/news?id=b4bcb3a0200b3f5b769e1c7fa5d81700165a2297bd174134f52fd7dd2d5ab8bc",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "CAI",
+          "titulo": "Wells Fargo Initiates Coverage On Caris Life Sciences with Equal-Weight Rating, Announces Price Target of $18",
+          "resumen": "Wells Fargo  analyst Patrick Donnelly   initiates coverage on Caris Life Sciences (NASDAQ:CAI) with a Equal-Weight rating and announces Price Target of $18.",
+          "fuente": "Benzinga",
+          "fecha": "09 Dec 2026 11:08 UTC",
+          "url": "https://finnhub.io/api/news?id=73bb045ea796b46549c01007842c467a18a5fc428f62ffb30b4d7e77cbc637e9",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
           "titulo": "Caris Life Sciences Launches 10-Year Disease Research Study Targeting One Million Participants",
           "resumen": "Caris Life Sciences (NASDAQ:CAI) announced the launch of AFFECTai, a prospective observational study designed to enrol one million adults aged 45 and older across the United States and monitor their health over a 10-year period. The study will combine molecular profiling, longitudinal clinical data ",
           "fuente": "Yahoo",
@@ -451,22 +475,10 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "3 Great Founder Led Stocks With Earnings Growth Over 24%",
-          "resumen": "Government bond yields have climbed across advanced economies in 2026, and higher borrowing costs are forcing investors to think harder about who is really aligned with them. When money is no longer cheap, founders with real skin in the game can look more attractive than hired managers. This article",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 03:19 UTC",
-          "url": "https://finnhub.io/api/news?id=a2e2f785ff86689f5ccb002365caeb1089385e4a4acabb6c17c67206aa00db92",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 4
+      "total": 5
     },
     "GPCR": {
       "nombre": "GPCR",
@@ -477,6 +489,18 @@
     "ABVX": {
       "nombre": "ABVX",
       "noticias": [
+        {
+          "ticker": "ABVX",
+          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 03:55 UTC",
+          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ABVX",
           "titulo": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
@@ -491,11 +515,35 @@
         }
       ],
       "nivel": "rojo",
-      "total": 1
+      "total": 2
     },
     "VERA": {
       "nombre": "VERA",
       "noticias": [
+        {
+          "ticker": "VERA",
+          "titulo": "BofA spots trouble ahead for Vera Therapeutics",
+          "resumen": "Kidney doctors surveyed by Bank of America expect Vera’s new drug to face tough competition.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 00:17 UTC",
+          "url": "https://finnhub.io/api/news?id=761f6871777c7d0b80c5cc96eb1948bee8e7e8d3acdec3790c450061cee7d216",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VERA",
+          "titulo": "Xenon Pharmaceuticals (XENE) Down 2.6% Since Last Earnings Report: Can It Rebound?",
+          "resumen": "Xenon Pharmaceuticals (XENE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 15:30 UTC",
+          "url": "https://finnhub.io/api/news?id=608c1ed85d40ff79b865ef3e6c57a638e285961efee64678d4b088cb808d126e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "VERA",
           "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
@@ -519,52 +567,77 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
+        }
+      ],
+      "nivel": "rojo",
+      "total": 4
+    },
+    "ACRV": {
+      "nombre": "ACRV",
+      "noticias": [
         {
-          "ticker": "VERA",
-          "titulo": "Vera Therapeutics Shares Likely to Remain Range-Bound, BofA Says",
-          "resumen": "Vera Therapeutics (VERA) shares are likely to remain range-bound as a more measured launch of Trutak",
-          "fuente": "Yahoo",
-          "fecha": "07 Dec 2026 15:51 UTC",
-          "url": "https://finnhub.io/api/news?id=84bf73f127a9b33f79ec9f5b9ad8c10aa7714cdd2b30d83c5f52e96fcc20a37c",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "ticker": "ACRV",
+          "titulo": "Top US Stock Gainers and Losers in Today's Session",
+          "resumen": "Today's US session top movers: OLOX, TOPP, PDC, JZ and AURE led gainers; MEI, ACRV, HUBC and JAC- led losers, with prices and percentage changes as supplied.",
+          "fuente": "ChartMill",
+          "fecha": "10 Dec 2026 20:00 UTC",
+          "url": "https://finnhub.io/api/news?id=d7632f39ea05e44331689d4237b241eff3694beb3b898653d2509e2588172ac7",
+          "imagen": "https://www.chartmill.com/images/uploads/CM_Top_Movers_Small_free_2b4ff2fc22.webp",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         },
         {
-          "ticker": "VERA",
-          "titulo": "This Micron Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-          "resumen": "Analysts downgraded Micron, Motorola Solutions, IDEXX, Carter’s and Vera Therapeutics, with mixed price-target changes.",
-          "fuente": "Benzinga",
-          "fecha": "07 Dec 2026 08:59 UTC",
-          "url": "https://finnhub.io/api/news?id=5122321ab71abfefe9b71004a1f95c425bb081531fc6491a2663dae6c6815d34",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Konskie--Poland---November-21--2024-Micr.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
+          "ticker": "ACRV",
+          "titulo": "US Session Top Stock Movers: Gainers and Losers",
+          "resumen": "Today's US session top movers: OLOX gained 136.0% among gainers, while XHG fell 60.86% among decliners. Review the session's biggest percentage moves.",
+          "fuente": "ChartMill",
+          "fecha": "10 Dec 2026 17:30 UTC",
+          "url": "https://finnhub.io/api/news?id=fa4bb87bdcb7c804d4986826d530cde9db9d34f669b7dc4386d37c862c0af1fc",
+          "imagen": "https://www.chartmill.com/images/uploads/CM_Top_Movers_Small_free_2b4ff2fc22.webp",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         },
         {
-          "ticker": "VERA",
-          "titulo": "B of A Securities Downgrades Vera Therapeutics to Neutral, Lowers Price Target to $40",
-          "resumen": "B of A Securities  analyst Dina Ramadane   downgrades Vera Therapeutics (NASDAQ:VERA) from Buy to Neutral and lowers the price target from $60 to $40.",
+          "ticker": "ACRV",
+          "titulo": "Gap-Up and Gap-Down Stocks in Today's Session",
+          "resumen": "Today's gap list includes stocks that opened sharply from the prior close, with double-digit and triple-digit percentage moves both up and down.",
+          "fuente": "ChartMill",
+          "fecha": "10 Dec 2026 15:30 UTC",
+          "url": "https://finnhub.io/api/news?id=264b5ba17ba8b8baa6ab221caa5b84dcd3fd82a9fb5b96e979e5b4d828b5c44f",
+          "imagen": "https://www.chartmill.com/images/uploads/CM_Gap_Stocks_Small_free_ad767b11cf.webp",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ACRV",
+          "titulo": "Premarket movers for Dec. 10, 2026: CNEY tops gainers, ACRV tops losers",
+          "resumen": "Premarket trading on Dec. 10, 2026 showed sharp moves, with CNEY up 142.0% and TOPP up 90.53%, while ACRV fell 41.95% and LOVE dropped 34.47%.",
+          "fuente": "ChartMill",
+          "fecha": "10 Dec 2026 13:30 UTC",
+          "url": "https://finnhub.io/api/news?id=49843286c58d453ad1c5db67adca9b2017403ea4811e4af7379c5f86e43617e9",
+          "imagen": "https://www.chartmill.com/images/uploads/CM_Premarket_Movers_Small_free_90289f6b81.webp",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ACRV",
+          "titulo": "Citizens Downgrades Acrivon Therapeutics to Market Perform",
+          "resumen": "Citizens  analyst Silvan Turkcan   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Market Outperform to Market Perform.",
           "fuente": "Benzinga",
-          "fecha": "07 Dec 2026 07:39 UTC",
-          "url": "https://finnhub.io/api/news?id=39b317785a95fd0976785270e840243296071bee97f127600f7480db4965310c",
+          "fecha": "10 Dec 2026 09:28 UTC",
+          "url": "https://finnhub.io/api/news?id=83f8efa22045ce1645da29914d495852435171a07f1ce3a81a28579d258224b5",
           "imagen": "",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
+      "nivel": "azul",
       "total": 5
-    },
-    "ACRV": {
-      "nombre": "ACRV",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
     },
     "TARA": {
       "nombre": "TARA",
@@ -583,136 +656,76 @@
       "noticias": [
         {
           "ticker": "INSM",
-          "titulo": "Evercore ISI Group Downgrades Insmed to In-Line, Raises Price Target to $175",
-          "resumen": "Evercore ISI Group  analyst Josh Schimmer   downgrades Insmed (NASDAQ:INSM) from Outperform to In-Line and raises the price target from $170 to $175.",
-          "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 12:09 UTC",
-          "url": "https://finnhub.io/api/news?id=67097f5fd198f3eebb8ab51151fea80da10b7fd8b9037601421a6315a35a9a49",
-          "imagen": "",
+          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 03:55 UTC",
+          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Sanofi Slashes A Fifth Of Its Pipeline In Surprise Overhaul Post Insmed Tie-Up",
+          "resumen": "Sanofi slashed a fifth of its R&D pipeline on Wednesday as new CEO Belen Garijo continues making her mark on the French pharma giant.",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 21:21 UTC",
+          "url": "https://finnhub.io/api/news?id=e3c4218f3001a15932d473f10c042fee281747b34ae9a10eee532f93a91cd60d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         },
         {
           "ticker": "INSM",
-          "titulo": "ValuEngine Weekly Market Commentary",
-          "resumen": "US equities were mixed this week, with modest gains across several sectors, while broader benchmarks showed limited movement. The NASDAQ 100 ETF rose 0.54%, while S&P 500 ETF was down 0.05%.",
-          "fuente": "SeekingAlpha",
-          "fecha": "08 Dec 2026 09:20 UTC",
-          "url": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1186776389/image_1186776389.jpg?io=getty-c-og",
+          "titulo": "Sanofi cuts 16 pipeline assets as it narrows therapeutic foci",
+          "resumen": "The pipeline trim means that therapeutic areas such as non-rare oncology and neuroscience have been sidelined.",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 15:57 UTC",
+          "url": "https://finnhub.io/api/news?id=8f644624faa27c7b5638fcbdc6e2fcefe51031490abd6aab59e501998999d415",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         },
         {
           "ticker": "INSM",
-          "titulo": "Top 3 Health Care Stocks That May Fall Off A Cliff This Quarter",
-          "resumen": "Three healthcare stocks—XERS, LKFT and INSM—show overbought momentum signals as of Dec. 7, 2026, with RSIs above 70.",
+          "titulo": "What Needs To Be True To Buy Insmed Stock?",
+          "resumen": "Sanofi agreed on November 24 to buy Insmed for $175 a share in cash, and Insmed stock closed at about $171 on Tuesday. A buyer today is paying nearly what Sanofi has agreed to pay. So the real questions are how much is left to gain if the deal closes, and what Insmed is worth on its own if it does n",
+          "fuente": "Yahoo",
+          "fecha": "09 Dec 2026 11:38 UTC",
+          "url": "https://finnhub.io/api/news?id=5e614629fc1a68d74cb37f3e7ddd227bb67f6db2fbf2ee6c994b465d4921340a",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "Sanofi Shrinks Drug Pipeline, Bets on AI and Insmed to Power Next Growth Era",
+          "resumen": "Sanofi unveils long-term growth strategy in immunology, rare diseases and vaccines as Nurix regains full STAT6 program rights.",
           "fuente": "Benzinga",
-          "fecha": "07 Dec 2026 09:44 UTC",
-          "url": "https://finnhub.io/api/news?id=481254b0a4da9a0692aa4ba628ccc4eaa00e49311f83c2ef6066b5f96402cb1a",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Healthcare-stocks.jpg?width=2048&height=1536",
+          "fecha": "09 Dec 2026 10:30 UTC",
+          "url": "https://finnhub.io/api/news?id=85b41132648f4f02ef9d4fcbf41f3dd94ee04faa7d6981d5f6672c6611f3022c",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/09/Washington--United-States---Sep-30--2021.jpg?width=2048&height=1536",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         }
       ],
-      "nivel": "azul",
-      "total": 3
+      "nivel": "rojo",
+      "total": 5
     }
   },
   "resumen": {
-    "total_noticias": 42,
-    "tickers_con_noticias": 11,
-    "alertas_urgentes": 10,
-    "sin_noticias": 6
+    "total_noticias": 50,
+    "tickers_con_noticias": 12,
+    "alertas_urgentes": 9,
+    "sin_noticias": 5
   },
   "todas_noticias": [
-    {
-      "ticker": "BEAM",
-      "titulo": "Prime Medicine: Paying For Hope Before The Liver Data",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "07 Dec 2026 00:07 UTC",
-      "url": "https://finnhub.io/api/news?id=b7d5f27700a19e1a676110484aa84b31526093ba9521d7f756b3174a1ba46f07",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VERA",
-      "titulo": "This Micron Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-      "resumen": "Analysts downgraded Micron, Motorola Solutions, IDEXX, Carter’s and Vera Therapeutics, with mixed price-target changes.",
-      "fuente": "Benzinga",
-      "fecha": "07 Dec 2026 08:59 UTC",
-      "url": "https://finnhub.io/api/news?id=5122321ab71abfefe9b71004a1f95c425bb081531fc6491a2663dae6c6815d34",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Konskie--Poland---November-21--2024-Micr.jpg?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "Owning Viking Stock Means Owning Its Trial Risk",
-      "resumen": "If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers, Eli Lilly and Novo Nordisk. Over the past three years, Lilly's d",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 12:40 UTC",
-      "url": "https://finnhub.io/api/news?id=1bbc9db9ed3ab48bcdbaab648c8a2131fa5c394caff8da5eb81362bb34c69580",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "DNLI",
-      "titulo": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
-      "resumen": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial reductions were also observed in a biomarker of neuronal damage (serum neurofilament lig",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 13:00 UTC",
-      "url": "https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "ALNY",
-      "titulo": "Cell and Gene Therapy Market Forecast to Grow from $15.99 Billion (2025) to $43.95 Billion by 2030, Profiling Novartis, Gilead Sciences, Biogen, Alnylam & 22 Other Key Players",
-      "resumen": "Advances in CAR-T, genome editing and stem cell therapies, expanding clinical trials and government support for rare disease research are driving growth, with North America the largest region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Cell and Gene Therapy Market Global Report 2026\" has been added t",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 15:12 UTC",
-      "url": "https://finnhub.io/api/news?id=c0e9e9d63607e69739ad83bd3e5f76016e8f37c00292b3226d895c1fbd4b6392",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "BEAM",
-      "titulo": "CRISPR-Based Gene Editing Therapeutics Market Forecast to Grow from $0.15 Billion (2025) to $0.36 Billion by 2030, Profiling CRISPR Therapeutics, Beam Therapeutics, Intellia, Editas & 14 Other Key Pla",
-      "resumen": "Regulatory approvals including CASGEVY for sickle cell disease and beta thalassemia, rising clinical trial activity and advances in in vivo delivery are driving growth, with Asia-Pacific the fastest-growing region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Clustered Regularly Interspaced Short Palin",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 15:14 UTC",
-      "url": "https://finnhub.io/api/news?id=8a01e3ca447f4356ebbcd0f9a8c903875c381741900889b9d452fa78d13f9cdb",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "CAI",
-      "titulo": "3 Great Founder Led Stocks With Earnings Growth Over 24%",
-      "resumen": "Government bond yields have climbed across advanced economies in 2026, and higher borrowing costs are forcing investors to think harder about who is really aligned with them. When money is no longer cheap, founders with real skin in the game can look more attractive than hired managers. This article",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 03:19 UTC",
-      "url": "https://finnhub.io/api/news?id=a2e2f785ff86689f5ccb002365caeb1089385e4a4acabb6c17c67206aa00db92",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "ABVX",
       "titulo": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
@@ -768,6 +781,18 @@
       "fuente": "Yahoo",
       "fecha": "08 Dec 2026 12:26 UTC",
       "url": "https://finnhub.io/api/news?id=abccc388472f850a14422874a25b42786eb62b134596a7c34b1de82f3695dfaf",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
+      "resumen": "During the Nasdaq's AI-led sell-off, lawmakers sold 33 AI stocks versus 17 buys, with disclosures showing mixed results from purchases of Lam Research, Broadcom, Microsoft, and ServiceNow.",
+      "fuente": "Yahoo",
+      "fecha": "08 Dec 2026 13:10 UTC",
+      "url": "https://finnhub.io/api/news?id=343181bea248a25f1f738c712891a8de70afe2d93447936e81c66014967c52ea",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -858,6 +883,18 @@
       "badge": "🔴"
     },
     {
+      "ticker": "INSM",
+      "titulo": "What Needs To Be True To Buy Insmed Stock?",
+      "resumen": "Sanofi agreed on November 24 to buy Insmed for $175 a share in cash, and Insmed stock closed at about $171 on Tuesday. A buyer today is paying nearly what Sanofi has agreed to pay. So the real questions are how much is left to gain if the deal closes, and what Insmed is worth on its own if it does n",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 11:38 UTC",
+      "url": "https://finnhub.io/api/news?id=5e614629fc1a68d74cb37f3e7ddd227bb67f6db2fbf2ee6c994b465d4921340a",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
       "ticker": "VRTX",
       "titulo": "Is Extended FDA Review Altering The Investment Case For Vertex Stock?",
       "resumen": "Vertex Pharmaceuticals reported that the FDA extended the PDUFA target action date for its povetacicept BLA in IgA nephropathy from November 30, 2026 to no later than February 28, 2027, after classifying newly submitted information as a major amendment. The delay keeps povetacicept under review for ",
@@ -882,88 +919,100 @@
       "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
-      "resumen": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is evaluating ways to protect access to its AMVUTTRA treatment as a change to the 340B drug discount program alters reimbursement for some health care providers, executives said at Citi’s 2026 Global Healthcare Conference. The company plans to provide 2027 guid",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 03:12 UTC",
-      "url": "https://finnhub.io/api/news?id=52347a73198c77cdae88b68c3987b157822e165e76098a2beaef6267572b5c28",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ALNY",
-      "titulo": "Alnylam Pharmaceuticals Plans Amvuttra Discounts as Medicare Reimbursement Changes Loom",
-      "resumen": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is preparing to offer hospitals additional discounts on Amvuttra as a federal reimbursement change threatens to reduce the economics of providing the drug through the 340B program, Chief Financial Officer Jeff Poulton said. The company expects to provide its fi",
-      "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 06:12 UTC",
-      "url": "https://finnhub.io/api/news?id=ce32a92b548b7f77f29fd3b8f21df4143c5cd85ec990c7e246d95dd2c9875b08",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
       "ticker": "VERA",
-      "titulo": "B of A Securities Downgrades Vera Therapeutics to Neutral, Lowers Price Target to $40",
-      "resumen": "B of A Securities  analyst Dina Ramadane   downgrades Vera Therapeutics (NASDAQ:VERA) from Buy to Neutral and lowers the price target from $60 to $40.",
-      "fuente": "Benzinga",
-      "fecha": "07 Dec 2026 07:39 UTC",
-      "url": "https://finnhub.io/api/news?id=39b317785a95fd0976785270e840243296071bee97f127600f7480db4965310c",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "titulo": "Xenon Pharmaceuticals (XENE) Down 2.6% Since Last Earnings Report: Can It Rebound?",
+      "resumen": "Xenon Pharmaceuticals (XENE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 15:30 UTC",
+      "url": "https://finnhub.io/api/news?id=608c1ed85d40ff79b865ef3e6c57a638e285961efee64678d4b088cb808d126e",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "INSM",
-      "titulo": "Top 3 Health Care Stocks That May Fall Off A Cliff This Quarter",
-      "resumen": "Three healthcare stocks—XERS, LKFT and INSM—show overbought momentum signals as of Dec. 7, 2026, with RSIs above 70.",
-      "fuente": "Benzinga",
-      "fecha": "07 Dec 2026 09:44 UTC",
-      "url": "https://finnhub.io/api/news?id=481254b0a4da9a0692aa4ba628ccc4eaa00e49311f83c2ef6066b5f96402cb1a",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/07/Healthcare-stocks.jpg?width=2048&height=1536",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "CAI",
+      "titulo": "AI in Biomarker Discovery Market Forecast to Grow from $1.9 Billion (2025) to $7.40 Billion by 2031, Profiling ArteraAI, Caris Life Sciences, ConcertAI & 17 Other Key Players",
+      "resumen": "Precision oncology and multi-omics data drive demand, with genomics holding 35.12% of 2025 revenue and Asia-Pacific set to grow fastest at a 30.08% CAGR through 2031.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI In Biomarker Discovery - Market Share Analysis, Industry Trends & Statistics, Growth For",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 15:51 UTC",
+      "url": "https://finnhub.io/api/news?id=b4bcb3a0200b3f5b769e1c7fa5d81700165a2297bd174134f52fd7dd2d5ab8bc",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results “Exceeded Our Most Optimistic Projections”",
+      "resumen": "Key TakeawaysDianthus Therapeutics shares jumped 17% after claseprubart beat placebo in a Phase 2 trial in multifocal motor neuropathy. The results look strong, and a self-injection every two weeks is a convenience edge.",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 18:03 UTC",
+      "url": "https://finnhub.io/api/news?id=1045cdbcc381d289f3efb066f17f3a1b178d074c699b99d8c7f8365927892b29",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+      "resumen": "Dianthus Therapeutics stock skyrocketed Wednesday, reversing a seven-day losing spree, on promising results in neuropathy.",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 21:22 UTC",
+      "url": "https://finnhub.io/api/news?id=4b63d5556fceabf3b6a970cbf892981b57a07aaf8aca9a56a969a5c0ff9e0dd3",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VKTX",
-      "titulo": "NVO Down 19% Year to Date: How Should Investors Approach the Stock?",
-      "resumen": "Novo's 19% year-to-date slide underscores mounting pricing and competitive pressures despite encouraging Wegovy pill uptake and pipeline progress.",
+      "titulo": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
+      "resumen": "According to a report from Seeking Alpha, citing flight tracking data, the AbbVie corporate jet visited San Diego, Viking’s headquarters, three times in the last 30 days.",
       "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 13:43 UTC",
-      "url": "https://finnhub.io/api/news?id=3c04fbedbf42b21afee5393c878ca6c4c239f44ccac2ac7d1fccf8bdff995558",
+      "fecha": "10 Dec 2026 00:08 UTC",
+      "url": "https://finnhub.io/api/news?id=fb24b946bb595c331f738177d0655c25cec9eccac05f5764925af7d9b4d1d262",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "BEAM",
-      "titulo": "Glycogen Storage Disease Market to Expand During the Forecast Period (2026-2036) on the Back of Novel Therapeutic Developments | DelveInsight",
-      "resumen": "Recently published Glycogen Storage Disease Market Insights report includes a comprehensive understanding of current treatment practices, glycogen storage disease emerging drugs, market share of individual therapies, and current and forecasted market size from 2022 to 2036, segmented into leading ma",
+      "ticker": "VKTX",
+      "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+      "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
       "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 15:31 UTC",
-      "url": "https://finnhub.io/api/news?id=20bee821a4b8d189042ee85134e76226697e0267c8b0c0ab76573099f4ee7c3b",
+      "fecha": "10 Dec 2026 03:55 UTC",
+      "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "VERA",
-      "titulo": "Vera Therapeutics Shares Likely to Remain Range-Bound, BofA Says",
-      "resumen": "Vera Therapeutics (VERA) shares are likely to remain range-bound as a more measured launch of Trutak",
+      "ticker": "ABVX",
+      "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+      "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
       "fuente": "Yahoo",
-      "fecha": "07 Dec 2026 15:51 UTC",
-      "url": "https://finnhub.io/api/news?id=84bf73f127a9b33f79ec9f5b9ad8c10aa7714cdd2b30d83c5f52e96fcc20a37c",
+      "fecha": "10 Dec 2026 03:55 UTC",
+      "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+      "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 03:55 UTC",
+      "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "CAI",
@@ -973,30 +1022,6 @@
       "fecha": "08 Dec 2026 07:03 UTC",
       "url": "https://finnhub.io/api/news?id=20b2bfe67626954515d6d85b85af2157cfaeb6b6568efc686e38b506683f67b3",
       "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ARGX",
-      "titulo": "ValuEngine Weekly Market Commentary",
-      "resumen": "US equities were mixed this week, with modest gains across several sectors, while broader benchmarks showed limited movement. The NASDAQ 100 ETF rose 0.54%, while S&P 500 ETF was down 0.05%.",
-      "fuente": "SeekingAlpha",
-      "fecha": "08 Dec 2026 09:20 UTC",
-      "url": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1186776389/image_1186776389.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "ValuEngine Weekly Market Commentary",
-      "resumen": "US equities were mixed this week, with modest gains across several sectors, while broader benchmarks showed limited movement. The NASDAQ 100 ETF rose 0.54%, while S&P 500 ETF was down 0.05%.",
-      "fuente": "SeekingAlpha",
-      "fecha": "08 Dec 2026 09:20 UTC",
-      "url": "https://finnhub.io/api/news?id=4d489763f201a50659afc04e9d2893cd07a3d678edf2ea3ef4ee9fe42653db00",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1186776389/image_1186776389.jpg?io=getty-c-og",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -1020,18 +1045,6 @@
       "fuente": "Benzinga",
       "fecha": "08 Dec 2026 11:46 UTC",
       "url": "https://finnhub.io/api/news?id=af55d01fd77a5d5e753f47231bb2b341ac127c286af8c7ff6ac9517fdfc29fd7",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Evercore ISI Group Downgrades Insmed to In-Line, Raises Price Target to $175",
-      "resumen": "Evercore ISI Group  analyst Josh Schimmer   downgrades Insmed (NASDAQ:INSM) from Outperform to In-Line and raises the price target from $170 to $175.",
-      "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 12:09 UTC",
-      "url": "https://finnhub.io/api/news?id=67097f5fd198f3eebb8ab51151fea80da10b7fd8b9037601421a6315a35a9a49",
       "imagen": "",
       "urgente": false,
       "nivel": "azul",
@@ -1122,6 +1135,30 @@
       "badge": "🔵"
     },
     {
+      "ticker": "INSM",
+      "titulo": "Sanofi Shrinks Drug Pipeline, Bets on AI and Insmed to Power Next Growth Era",
+      "resumen": "Sanofi unveils long-term growth strategy in immunology, rare diseases and vaccines as Nurix regains full STAT6 program rights.",
+      "fuente": "Benzinga",
+      "fecha": "09 Dec 2026 10:30 UTC",
+      "url": "https://finnhub.io/api/news?id=85b41132648f4f02ef9d4fcbf41f3dd94ee04faa7d6981d5f6672c6611f3022c",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/09/Washington--United-States---Sep-30--2021.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Wells Fargo Initiates Coverage On Caris Life Sciences with Equal-Weight Rating, Announces Price Target of $18",
+      "resumen": "Wells Fargo  analyst Patrick Donnelly   initiates coverage on Caris Life Sciences (NASDAQ:CAI) with a Equal-Weight rating and announces Price Target of $18.",
+      "fuente": "Benzinga",
+      "fecha": "09 Dec 2026 11:08 UTC",
+      "url": "https://finnhub.io/api/news?id=73bb045ea796b46549c01007842c467a18a5fc428f62ffb30b4d7e77cbc637e9",
+      "imagen": "",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
       "ticker": "VRTX",
       "titulo": "Is Vertex Stock Increasing Your Market Risk?",
       "resumen": "If you own Vertex Pharmaceuticals or are thinking about it, the shares likely sit beside money that already tracks the market. A stock that falls with the market makes your bad days worse, while one that goes its own way can soften them. So does Vertex add to your risk, and have you been paid for ho",
@@ -1129,6 +1166,162 @@
       "fecha": "09 Dec 2026 12:18 UTC",
       "url": "https://finnhub.io/api/news?id=047c6f96aaf0e01a1cb002a38b82044dde8403965f869341b363e86bf0138b90",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Sanofi cuts 16 pipeline assets as it narrows therapeutic foci",
+      "resumen": "The pipeline trim means that therapeutic areas such as non-rare oncology and neuroscience have been sidelined.",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 15:57 UTC",
+      "url": "https://finnhub.io/api/news?id=8f644624faa27c7b5638fcbdc6e2fcefe51031490abd6aab59e501998999d415",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Sanofi Slashes A Fifth Of Its Pipeline In Surprise Overhaul Post Insmed Tie-Up",
+      "resumen": "Sanofi slashed a fifth of its R&D pipeline on Wednesday as new CEO Belen Garijo continues making her mark on the French pharma giant.",
+      "fuente": "Yahoo",
+      "fecha": "09 Dec 2026 21:21 UTC",
+      "url": "https://finnhub.io/api/news?id=e3c4218f3001a15932d473f10c042fee281747b34ae9a10eee532f93a91cd60d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VERA",
+      "titulo": "BofA spots trouble ahead for Vera Therapeutics",
+      "resumen": "Kidney doctors surveyed by Bank of America expect Vera’s new drug to face tough competition.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 00:17 UTC",
+      "url": "https://finnhub.io/api/news?id=761f6871777c7d0b80c5cc96eb1948bee8e7e8d3acdec3790c450061cee7d216",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
+      "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks Shining in a Lackluster Market. Viking Therapeutics snapped a four-day losing streak on Wednesday, surging 13.07 percent to close at $34.95 apiece, as investors reacted to renewed speculation of a looming takeover of the company by AbbVi",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 00:34 UTC",
+      "url": "https://finnhub.io/api/news?id=ae173ac5b6faea4b7947444541926d7b1894c55772b6bf9209d410b01c5046f4",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+      "resumen": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 06:50 UTC",
+      "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "Citizens Downgrades Acrivon Therapeutics to Market Perform",
+      "resumen": "Citizens  analyst Silvan Turkcan   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Market Outperform to Market Perform.",
+      "fuente": "Benzinga",
+      "fecha": "10 Dec 2026 09:28 UTC",
+      "url": "https://finnhub.io/api/news?id=83f8efa22045ce1645da29914d495852435171a07f1ce3a81a28579d258224b5",
+      "imagen": "",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+      "resumen": "Viking Therapeutics jumps on AbbVie buyout rumors, but jet visits fueling speculation have a plausible alternative explanation.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 12:41 UTC",
+      "url": "https://finnhub.io/api/news?id=0e71819b7d33b92b0f858a6c902c4bd7c821a3863d67b343b904eb83a7727897",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "Premarket movers for Dec. 10, 2026: CNEY tops gainers, ACRV tops losers",
+      "resumen": "Premarket trading on Dec. 10, 2026 showed sharp moves, with CNEY up 142.0% and TOPP up 90.53%, while ACRV fell 41.95% and LOVE dropped 34.47%.",
+      "fuente": "ChartMill",
+      "fecha": "10 Dec 2026 13:30 UTC",
+      "url": "https://finnhub.io/api/news?id=49843286c58d453ad1c5db67adca9b2017403ea4811e4af7379c5f86e43617e9",
+      "imagen": "https://www.chartmill.com/images/uploads/CM_Premarket_Movers_Small_free_90289f6b81.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "Gap-Up and Gap-Down Stocks in Today's Session",
+      "resumen": "Today's gap list includes stocks that opened sharply from the prior close, with double-digit and triple-digit percentage moves both up and down.",
+      "fuente": "ChartMill",
+      "fecha": "10 Dec 2026 15:30 UTC",
+      "url": "https://finnhub.io/api/news?id=264b5ba17ba8b8baa6ab221caa5b84dcd3fd82a9fb5b96e979e5b4d828b5c44f",
+      "imagen": "https://www.chartmill.com/images/uploads/CM_Gap_Stocks_Small_free_ad767b11cf.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics: Don't Chase Buyout Rumors",
+      "resumen": "Viking Therapeutics stock jumped again on buyout rumors, but the rumors should fade, offering a potential entry point.",
+      "fuente": "SeekingAlpha",
+      "fecha": "10 Dec 2026 17:10 UTC",
+      "url": "https://finnhub.io/api/news?id=4a0e8e0dd0fdd4f3a600635ba39807a00ee9c014041c5fd015b51d4ccba9719a",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1156627925/image_1156627925.jpg?io=getty-c-og",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "Why Alnylam Stock Isn't As Cheap As It Looks",
+      "resumen": "Alnylam Pharmaceuticals has turned into a business that makes money. It lost money on its operations every year from 2012 through 2024, yet in the four quarters through September it earned close to $1 billion from them. That changes how you should judge the stock, which closed at about $180 on Wedne",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 17:30 UTC",
+      "url": "https://finnhub.io/api/news?id=41b823f7445d363b3c78ea2723cdbd3e120a9ce8bf1c82caefa282106a7eaae9",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "US Session Top Stock Movers: Gainers and Losers",
+      "resumen": "Today's US session top movers: OLOX gained 136.0% among gainers, while XHG fell 60.86% among decliners. Review the session's biggest percentage moves.",
+      "fuente": "ChartMill",
+      "fecha": "10 Dec 2026 17:30 UTC",
+      "url": "https://finnhub.io/api/news?id=fa4bb87bdcb7c804d4986826d530cde9db9d34f669b7dc4386d37c862c0af1fc",
+      "imagen": "https://www.chartmill.com/images/uploads/CM_Top_Movers_Small_free_2b4ff2fc22.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "Top US Stock Gainers and Losers in Today's Session",
+      "resumen": "Today's US session top movers: OLOX, TOPP, PDC, JZ and AURE led gainers; MEI, ACRV, HUBC and JAC- led losers, with prices and percentage changes as supplied.",
+      "fuente": "ChartMill",
+      "fecha": "10 Dec 2026 20:00 UTC",
+      "url": "https://finnhub.io/api/news?id=d7632f39ea05e44331689d4237b241eff3694beb3b898653d2509e2588172ac7",
+      "imagen": "https://www.chartmill.com/images/uploads/CM_Top_Movers_Small_free_2b4ff2fc22.webp",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

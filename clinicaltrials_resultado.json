@@ -1,7 +1,7 @@
 {
   "version": "v9.3",
-  "generado": "09/12/2026 23:36",
-  "fecha": "2026-12-09",
+  "generado": "11/12/2026 01:47",
+  "fecha": "2026-12-11",
   "resumen": {
     "total_ensayos": 34,
     "prioridad_alta": 25,
@@ -11,8 +11,8 @@
     "validacion_error": 0,
     "alertas_rojas": 0,
     "alertas_verdes": 5,
-    "alertas_amarillas": 1,
-    "alertas_azules": 28,
+    "alertas_amarillas": 0,
+    "alertas_azules": 29,
     "errores": 0
   },
   "empresas": {
@@ -403,14 +403,7 @@
           "ventana": "2026-2027",
           "monitorizar": true,
           "peso_importancia": 9,
-          "cambios": [
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-08-24 → 2026-12-09"
-            }
-          ],
+          "cambios": [],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1147,7 +1140,7 @@
           "study_completion_date": "2027-11-30",
           "study_completion_type": "ESTIMATED",
           "start_date": "2022-08-29",
-          "last_update_posted": "2026-08-21",
+          "last_update_posted": "2026-12-10",
           "conditions": [
             "Endometrial Adenocarcinoma"
           ],
@@ -1187,7 +1180,14 @@
           "ventana": "2027",
           "monitorizar": true,
           "peso_importancia": 8,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-08-21 → 2026-12-10"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1584,22 +1584,9 @@
           "ventana": "2026-2027",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [
-            {
-              "tipo": "primary_completion_date",
-              "nivel": "amarillo",
-              "badge": "🟡",
-              "mensaje": "Primary completion: 2026-09 → 2026-10-22"
-            },
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-09-22 → 2026-12-09"
-            }
-          ],
-          "nivel": "amarillo",
-          "badge": "🟡",
+          "cambios": [],
+          "nivel": "azul",
+          "badge": "🔵",
           "error": null
         },
         {
@@ -1660,21 +1647,14 @@
           "ventana": "2027-2030",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-11-16 → 2026-12-09"
-            }
-          ],
+          "cambios": [],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
         }
       ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "nivel": "azul",
+      "badge": "🔵",
       "score_relevancia": 37
     },
     "DNLI": {
@@ -1768,7 +1748,7 @@
           "study_completion_date": "2030-09-23",
           "study_completion_type": "ESTIMATED",
           "start_date": "2025-09-06",
-          "last_update_posted": "2026-11-12",
+          "last_update_posted": "2026-12-10",
           "conditions": [
             "High Risk Cardiovascular Disease",
             "Hypertension",
@@ -1806,7 +1786,14 @@
           "ventana": "2030",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-11-12 → 2026-12-10"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -2374,14 +2361,7 @@
       "peso_importancia": 9,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-08-24 → 2026-12-09"
-        }
-      ],
+      "cambios": [],
       "url": "https://clinicaltrials.gov/study/NCT05951179"
     },
     {
@@ -2601,7 +2581,14 @@
       "peso_importancia": 8,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-08-21 → 2026-12-10"
+        }
+      ],
       "url": "https://clinicaltrials.gov/study/NCT05548296"
     },
     {
@@ -2685,66 +2672,6 @@
       "url": "https://clinicaltrials.gov/study/NCT06298552"
     },
     {
-      "ticker": "ARGX",
-      "nct": "NCT06742190",
-      "nombre": "EMPASSION Ph3 — empasiprubart vs IVIg — MMN",
-      "nivel": "amarillo",
-      "badge": "🟡",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "primary_completion_date": "2026-10-22",
-      "mensaje": "Activo, sin reclutamiento",
-      "prioridad": "media",
-      "estrellas": "⭐⭐",
-      "tipo": "pivotal",
-      "catalizador": "datos Phase 3",
-      "ventana": "2026-2027",
-      "peso_importancia": 7,
-      "validacion_ok": true,
-      "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "primary_completion_date",
-          "nivel": "amarillo",
-          "badge": "🟡",
-          "mensaje": "Primary completion: 2026-09 → 2026-10-22"
-        },
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-09-22 → 2026-12-09"
-        }
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06742190"
-    },
-    {
-      "ticker": "ARGX",
-      "nct": "NCT06920004",
-      "nombre": "emvigorate Ph3 — empasiprubart vs IVIg — CIDP head-to-head",
-      "nivel": "azul",
-      "badge": "🔵",
-      "status": "RECRUITING",
-      "primary_completion_date": "2027-09",
-      "mensaje": "Reclutando",
-      "prioridad": "media",
-      "estrellas": "⭐⭐",
-      "tipo": "pivotal",
-      "catalizador": "datos Phase 3",
-      "ventana": "2027-2030",
-      "peso_importancia": 7,
-      "validacion_ok": true,
-      "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-11-16 → 2026-12-09"
-        }
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06920004"
-    },
-    {
       "ticker": "DNLI",
       "nct": "NCT05371613",
       "nombre": "COMPASS Ph2/3 — tividenofusp alfa (DNL310) — Hunter MPS II",
@@ -2763,6 +2690,33 @@
       "errores_validacion": [],
       "cambios": [],
       "url": "https://clinicaltrials.gov/study/NCT05371613"
+    },
+    {
+      "ticker": "ALNY",
+      "nct": "NCT07181109",
+      "nombre": "ZENITH Ph3 CVOT — zilebesiran — hipertensión",
+      "nivel": "azul",
+      "badge": "🔵",
+      "status": "RECRUITING",
+      "primary_completion_date": "2030-09-23",
+      "mensaje": "Reclutando",
+      "prioridad": "media",
+      "estrellas": "⭐⭐",
+      "tipo": "cvot",
+      "catalizador": "CVOT / MACE endpoint",
+      "ventana": "2030",
+      "peso_importancia": 7,
+      "validacion_ok": true,
+      "errores_validacion": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-11-12 → 2026-12-10"
+        }
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07181109"
     },
     {
       "ticker": "ALNY",

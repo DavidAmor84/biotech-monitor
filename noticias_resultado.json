@@ -1,18 +1,55 @@
 {
-  "generado": "11/12/2026 00:00 UTC",
+  "generado": "12/12/2026 00:25 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-08",
-  "hasta": "2026-12-11",
+  "desde": "2026-12-09",
+  "hasta": "2026-12-12",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "SNDX",
+          "titulo": "Syndax Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+          "resumen": "Extending therapy duration and moving into earlier treatment lines may position Revuforj for multibillion-dollar peak revenue potential.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 20:17 UTC",
+          "url": "https://finnhub.io/api/news?id=a907c0f36732f6d41992ca2653d4af9350b2d21f87389e0fb9c5632237a218ac",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "ARGX": {
       "nombre": "ARGX",
       "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares",
+          "resumen": "Dianthus unveiled its best clinical data yet, then asked the market for fresh cash within hours. Does the timing signal confidence or caution, and what does a rival's head start mean for shareholders watching the pricing?",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 20:52 UTC",
+          "url": "https://finnhub.io/api/news?id=460806e45c4c147ccc468e8cf75af398fc02b501995d3af3d44c97456c3a845b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "ARGX",
+          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "resumen": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 13:52 UTC",
+          "url": "https://finnhub.io/api/news?id=ce42f1557e9ca33cea4ccc2f3a6b6e21d8744309e281f5bddb7d5fbbfde5c3c9",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ARGX",
           "titulo": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
@@ -48,30 +85,6 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "ARGX",
-          "titulo": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-          "resumen": "Halozyme inks an ENHANZE licensing deal with AbbVie for immunology therapies, with upfront, milestone and royalty payments in the agreement.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 14:55 UTC",
-          "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "ARGX",
-          "titulo": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
-          "resumen": "During the Nasdaq's AI-led sell-off, lawmakers sold 33 AI stocks versus 17 buys, with disclosures showing mixed results from purchases of Lam Research, Broadcom, Microsoft, and ServiceNow.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 13:10 UTC",
-          "url": "https://finnhub.io/api/news?id=343181bea248a25f1f738c712891a8de70afe2d93447936e81c66014967c52ea",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
@@ -88,59 +101,47 @@
       "noticias": [
         {
           "ticker": "DNLI",
-          "titulo": "DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study",
-          "resumen": "Denali's positive zafinofusp alfa data for Sanfilippo syndrome type A set the stage for a planned FDA filing in 2027.",
+          "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "resumen": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
           "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 16:42 UTC",
-          "url": "https://finnhub.io/api/news?id=3e7ae45adedb0c51322338aa336fbba4d07ef7f6695633b9c6ed4e88af72e77f",
+          "fecha": "10 Dec 2026 13:52 UTC",
+          "url": "https://finnhub.io/api/news?id=ce42f1557e9ca33cea4ccc2f3a6b6e21d8744309e281f5bddb7d5fbbfde5c3c9",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "DNLI",
-          "titulo": "JP Morgan Maintains Overweight on Denali Therapeutics, Raises Price Target to $34",
-          "resumen": "JP Morgan  analyst Jessica Fye   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $29 to $34.",
-          "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 13:14 UTC",
-          "url": "https://finnhub.io/api/news?id=ae055ce90c03b28ffc0ae3fe604b18060490ae7cce5741e2f451c2e2c1623660",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "DNLI",
-          "titulo": "Denali Therapeutics to file for approval of rare disease drug on Phase I/II data",
-          "resumen": "Denali will be seeking accelerated approval of zafinofusp alfa in MPS IIIA based on the Phase I/II trial.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 12:26 UTC",
-          "url": "https://finnhub.io/api/news?id=abccc388472f850a14422874a25b42786eb62b134596a7c34b1de82f3695dfaf",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "DNLI",
-          "titulo": "Wells Fargo Maintains Overweight on Denali Therapeutics, Raises Price Target to $36",
-          "resumen": "Wells Fargo  analyst Benjamin Burnett   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $35 to $36.",
-          "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 11:46 UTC",
-          "url": "https://finnhub.io/api/news?id=af55d01fd77a5d5e753f47231bb2b341ac127c286af8c7ff6ac9517fdfc29fd7",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 4
+      "total": 1
     },
     "VKTX": {
       "nombre": "VKTX",
       "noticias": [
+        {
+          "ticker": "VKTX",
+          "titulo": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
+          "resumen": "Retail bulls largely shrugged off the proposed sale after he adopted the trading plan on Sept. 4, 97 days before the filing.",
+          "fuente": "Yahoo",
+          "fecha": "11 Dec 2026 01:26 UTC",
+          "url": "https://finnhub.io/api/news?id=bc333752383d1a3574a671d0bef4b096ea27ed8d007dd86f2190b0fa6fa4e241",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Undercovered Dozen: Cloudflare, Innovative Industrial Properties, Viking Therapeutics, And More",
+          "resumen": "",
+          "fuente": "SeekingAlpha",
+          "fecha": "10 Dec 2026 23:52 UTC",
+          "url": "https://finnhub.io/api/news?id=de10a579bacde2547cc0d380dd36bcc39e07556dc37e4a618a90f94ec8d44582",
+          "imagen": "",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "VKTX",
           "titulo": "Viking Therapeutics: Don't Chase Buyout Rumors",
@@ -155,11 +156,11 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
-          "resumen": "Viking Therapeutics jumps on AbbVie buyout rumors, but jet visits fueling speculation have a plausible alternative explanation.",
+          "titulo": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+          "resumen": "Next year may be an important one for Viking.",
           "fuente": "Yahoo",
-          "fecha": "10 Dec 2026 12:41 UTC",
-          "url": "https://finnhub.io/api/news?id=0e71819b7d33b92b0f858a6c902c4bd7c821a3863d67b343b904eb83a7727897",
+          "fecha": "10 Dec 2026 16:08 UTC",
+          "url": "https://finnhub.io/api/news?id=f73e11e45bfb0e34c8ce6ac5ab09d231d22073f1e5660d7b5c8bc4baecafd6b0",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -167,35 +168,11 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
-          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
+          "titulo": "What Sent Viking Therapeutics Stock Higher?",
+          "resumen": "Viking Therapeutics stock rose about 13% on Wednesday, December 9, a day the S&P 500 finished flat. Viking had no earnings report on the calendar and no S&P index change from December 6 to December 9, and most biotech stocks rose far less. If you own the shares, what does a day like this tell you.",
           "fuente": "Yahoo",
-          "fecha": "10 Dec 2026 03:55 UTC",
-          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
-          "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks Shining in a Lackluster Market. Viking Therapeutics snapped a four-day losing streak on Wednesday, surging 13.07 percent to close at $34.95 apiece, as investors reacted to renewed speculation of a looming takeover of the company by AbbVi",
-          "fuente": "Yahoo",
-          "fecha": "10 Dec 2026 00:34 UTC",
-          "url": "https://finnhub.io/api/news?id=ae173ac5b6faea4b7947444541926d7b1894c55772b6bf9209d410b01c5046f4",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
-          "resumen": "According to a report from Seeking Alpha, citing flight tracking data, the AbbVie corporate jet visited San Diego, Viking’s headquarters, three times in the last 30 days.",
-          "fuente": "Yahoo",
-          "fecha": "10 Dec 2026 00:08 UTC",
-          "url": "https://finnhub.io/api/news?id=fb24b946bb595c331f738177d0655c25cec9eccac05f5764925af7d9b4d1d262",
+          "fecha": "10 Dec 2026 15:03 UTC",
+          "url": "https://finnhub.io/api/news?id=f2798b43e7c36668c4da6589d42fbcdade9570b5a272823befa4842106616f60",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -208,6 +185,42 @@
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
+        {
+          "ticker": "VRTX",
+          "titulo": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
+          "resumen": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
+          "fuente": "SeekingAlpha",
+          "fecha": "11 Dec 2026 16:20 UTC",
+          "url": "https://finnhub.io/api/news?id=ba46981c7f303358ac350af2eac70cd2e617ee30c0debcab3aca364c15aada96",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2279750572/image_2279750572.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+          "resumen": "Formed by Clive Meanwell’s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
+          "fuente": "Yahoo",
+          "fecha": "11 Dec 2026 11:30 UTC",
+          "url": "https://finnhub.io/api/news?id=50ddd7a2188380d214e5f44e7975009042a3073f5f8835f09ea1f9f9d1b515a1",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+          "resumen": "Moderna Inc. (NASDAQ:MRNA) short sellers pulled back from their positions in the latest report.Short interest fell 8.94% to 29.92 million shares as of the Nov. 30 settlement date, from 32.86 million at the Nov. 13",
+          "fuente": "Benzinga",
+          "fecha": "10 Dec 2026 13:00 UTC",
+          "url": "https://finnhub.io/api/news?id=44e2cfc6972dcb7bca19e24f3bcbf0cf206f28bbf54bf109e40b2c431b3a8b96",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/10/Charts-Of-Financial-Instruments-With-Var.jpg?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "VRTX",
           "titulo": "Is Extended FDA Review Altering The Investment Case For Vertex Stock?",
@@ -231,42 +244,6 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-          "resumen": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 20:21 UTC",
-          "url": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
-          "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
-          "fuente": "SeekingAlpha",
-          "fecha": "08 Dec 2026 17:45 UTC",
-          "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Why Vera Therapeutics Stock Slumped Today",
-          "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 17:14 UTC",
-          "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
@@ -275,6 +252,18 @@
     "ALNY": {
       "nombre": "ALNY",
       "noticias": [
+        {
+          "ticker": "ALNY",
+          "titulo": "Alnylam's $1.9 Billion Tax Gain Makes It Look Cheap",
+          "resumen": "Alnylam Pharmaceuticals has turned into a business that makes money. It lost money on its operations every year from 2012 through 2024, yet in the four quarters through September it earned close to $1 billion from them. That changes how you should judge the stock, which closed at about $174 on Dec 1",
+          "fuente": "Yahoo",
+          "fecha": "11 Dec 2026 11:09 UTC",
+          "url": "https://finnhub.io/api/news?id=a84d6506f90b12daed3b215f77687d2d16cfc5903c6e4951192a83d5ccf32600",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "ALNY",
           "titulo": "Why Alnylam Stock Isn't As Cheap As It Looks",
@@ -298,18 +287,6 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
-          "resumen": "Alisha Alaima will be tasked with turning around slower-than-expected growth for the company’s TTR franchise.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 21:01 UTC",
-          "url": "https://finnhub.io/api/news?id=1d9259da97b06cdbee46ef3bb30bd5593be8f6c60bb3c2bef31aba7c39051bfe",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "azul",
@@ -318,6 +295,42 @@
     "BEAM": {
       "nombre": "BEAM",
       "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
+          "resumen": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
+          "fuente": "SeekingAlpha",
+          "fecha": "11 Dec 2026 16:20 UTC",
+          "url": "https://finnhub.io/api/news?id=ba46981c7f303358ac350af2eac70cd2e617ee30c0debcab3aca364c15aada96",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2279750572/image_2279750572.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "BEAM",
+          "titulo": "Cathie Wood Goes Nuclear, Loads Up on CRISPR and Defense Stocks for Third Straight Day",
+          "resumen": "Cathie Wood’s ARK ETFs extend a three-day buying spree in X-Energy, CRISPR Therapeutics, and defense stocks, while making some key sales.",
+          "fuente": "Benzinga",
+          "fecha": "11 Dec 2026 09:00 UTC",
+          "url": "https://finnhub.io/api/news?id=dac3c2e10433abfd75e190abbcb55f35fda02cc9b5d52a8d38784ce72559331c",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/11/ARK-Invest-Photo-Cathie-Wood-3.png?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "BEAM",
+          "titulo": "Cathie Wood’s ARK Invest Buys XE, BEAM, CRSP, KTOS Stocks For A Third Straight Day — Here’s What It Sold",
+          "resumen": "Through its ARK Innovation ETF, Cathie Wood’s asset management bought 351,691 X-Energy shares worth roughly $2.7 million.",
+          "fuente": "Yahoo",
+          "fecha": "11 Dec 2026 03:39 UTC",
+          "url": "https://finnhub.io/api/news?id=776be3d544a82adc84d7db2f6e6a75aba4c19e183db4b9cf8ea8ff2f041f9f0e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "BEAM",
           "titulo": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
@@ -343,79 +356,43 @@
           "badge": "🔵"
         }
       ],
-      "nivel": "azul",
-      "total": 2
+      "nivel": "rojo",
+      "total": 5
     },
     "OCUL": {
       "nombre": "OCUL",
       "noticias": [
         {
           "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix’s Fast Track Designation For Axpaxli A Positive, Says William Blair: Rolling NDA Makes Sense But Adds Timing Uncertainty",
-          "resumen": "William Blair, which rates the stock 'Outperform', noted that the shift to a rolling new drug application (NDA) for the drug was somewhat of a surprise.",
+          "titulo": "Ocular Therapeutix™ Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+          "resumen": "BEDFORD, Mass., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Ocular Therapeutix, Inc. (NASDAQ: OCUL, “Ocular” or the “Company”), an integrated biopharmaceutical company committed to redefining the retina experience, today announced that it has granted inducement equity awards to twelve newly hired non-executiv",
           "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 20:17 UTC",
-          "url": "https://finnhub.io/api/news?id=8da64879efb578b204a080600dc5a8c53db37b2bd86b0a56fabaf3299915ff98",
+          "fecha": "11 Dec 2026 12:00 UTC",
+          "url": "https://finnhub.io/api/news?id=b7a3a540e329a45895dc319c7df2999e75f5c77b06b14ad6d02331b5f4807581",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "OCUL Stock Rises After Ocular’s Wet AMD Therapy Gets FDA Fast Track Designation",
-          "resumen": "Ocular has initiated the New Drug Application submission process for Axpaxli to treat wet age-related macular degeneration",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 15:04 UTC",
-          "url": "https://finnhub.io/api/news?id=8240287dfdf44ee96e2e9d9adf4401dad472a0c844fe9f70f8c063eee3075b70",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix stock rises after FDA grants fast track to wet AMD drug",
-          "resumen": "Investing.com -- Ocular Therapeutix Inc (NASDAQ:OCUL) stock rose 8% in premarket trading Tuesday after the U.S. Food and Drug Administration granted Fast Track designation to the company's investigational wet age-related macular degeneration (wet AMD) drug, AXPAXLI, and the company initiated its New",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 14:15 UTC",
-          "url": "https://finnhub.io/api/news?id=8126122db9a3b361d8c0c60b9794b4b734cc7c83918dcefae37cdf858c2eaf2f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix™ Announces FDA Fast Track Designation and Initiation of NDA Submission Process for AXPAXLI™ in Wet AMD",
-          "resumen": "Fast Track designation underscores AXPAXLI’s potential to address a significant unmet medical need in wet AMD despite the availability of numerous approved bolus therapies Designation and initiation of NDA submission process follows positive Type C and Pre-NDA meetings earlier this year including al",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 12:00 UTC",
-          "url": "https://finnhub.io/api/news?id=bfbfadb29a043411151f0436416e7821ed67de57c82dd17829ee554ad40ee44f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix Shares Volatile on FDA Fast Track Nod for AXPAXLI, NDA Filing Underway",
-          "resumen": "Ocular Therapeutix shares are volatile Tuesday after the FDA granted Fast Track status to AXPAXLI and the company began its NDA submission.",
-          "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 11:05 UTC",
-          "url": "https://finnhub.io/api/news?id=f81d0c5808a2f61fe613d140997789a0b409d65a7b1b2a9c032de167199af574",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/08/fed-chart-ai.png?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
-      "total": 5
+      "nivel": "azul",
+      "total": 1
     },
     "CAI": {
       "nombre": "CAI",
       "noticias": [
+        {
+          "ticker": "CAI",
+          "titulo": "Caris Life Sciences Expands MI Clarity to Guide Breast Cancer Treatment Decisions at Diagnosis and Years Later",
+          "resumen": "Caris Life Sciences® (Caris), a leading next-generation AI TechBio company, today announced enhancements to Caris MI Clarity™, its AI-powered test for patients with hormone receptor-positive, HER2-negative (HR+/HER2−) early-stage breast cancer, the most common form of the disease. The enhanced MI Cl",
+          "fuente": "Yahoo",
+          "fecha": "11 Dec 2026 13:30 UTC",
+          "url": "https://finnhub.io/api/news?id=d0ecc2795669a689ac85ea00ff9e9f034ed113bc6974dde6cda06de04fe92402",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "CAI",
           "titulo": "AI in Biomarker Discovery Market Forecast to Grow from $1.9 Billion (2025) to $7.40 Billion by 2031, Profiling ArteraAI, Caris Life Sciences, ConcertAI & 17 Other Key Players",
@@ -439,46 +416,10 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences Launches 10-Year Disease Research Study Targeting One Million Participants",
-          "resumen": "Caris Life Sciences (NASDAQ:CAI) announced the launch of AFFECTai, a prospective observational study designed to enrol one million adults aged 45 and older across the United States and monitor their health over a 10-year period. The study will combine molecular profiling, longitudinal clinical data ",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 11:53 UTC",
-          "url": "https://finnhub.io/api/news?id=02e48ef37aadfd8662adca3ea3a739b2dd8c18b46f71fbea2b31fa252ada9fdc",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalize",
-          "resumen": "Caris Life Sciences® (NASDAQ: CAI), next-generation AI TechBio company, today announced AFFECTai, a prospective, observational study with plans to enroll 1 million U.S. adults and follow them over 10 years. The study aims to identify every molecular marker of disease and use artificial intelligence ",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 11:00 UTC",
-          "url": "https://finnhub.io/api/news?id=a0ff2d809f0b0b0898a0ea44d6815275cf7b1c17cb2c54b79d20db81253acc0d",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences Announces AFFECTai Study To Enroll 1 Million U.S. Adults Over 10 Years To Identify Molecular Markers Of Disease And Develop Personalized Vaccines",
-          "resumen": "Caris Life Sciences® (NASDAQ:CAI), next-generation AI TechBio company, today announced AFFECTai, a prospective, observational study with plans to enroll 1 million U.S. adults and follow them over 10 years.  The study",
-          "fuente": "Benzinga",
-          "fecha": "08 Dec 2026 07:03 UTC",
-          "url": "https://finnhub.io/api/news?id=20b2bfe67626954515d6d85b85af2157cfaeb6b6568efc686e38b506683f67b3",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 3
     },
     "GPCR": {
       "nombre": "GPCR",
@@ -491,23 +432,23 @@
       "noticias": [
         {
           "ticker": "ABVX",
-          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
-          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
-          "fuente": "Yahoo",
-          "fecha": "10 Dec 2026 03:55 UTC",
-          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "titulo": "Abivax: A Clean Label And Crohn's Data Could Unlock Material Upside In 2027 (Rating Upgrade)",
+          "resumen": "",
+          "fuente": "SeekingAlpha",
+          "fecha": "11 Dec 2026 15:42 UTC",
+          "url": "https://finnhub.io/api/news?id=0cfb93d66b1cf76bbfcdf363e367eb4c380b8538093433e5c195d7229f03495c",
+          "imagen": "",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
         },
         {
           "ticker": "ABVX",
-          "titulo": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
-          "resumen": "Government bond yields have climbed across major economies in 2026, which has pushed up borrowing costs and forced many highly indebted businesses to rethink expansion plans. That kind of pressure can make financially healthier, faster growing companies look more attractive. This article breaks down",
+          "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+          "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
           "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 09:10 UTC",
-          "url": "https://finnhub.io/api/news?id=24b2c802af69d1761d0b817f1737c4523f572aa5466b6ed054bb7660a5d4d23a",
+          "fecha": "10 Dec 2026 03:55 UTC",
+          "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -543,34 +484,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VERA",
-          "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
-          "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
-          "fuente": "SeekingAlpha",
-          "fecha": "08 Dec 2026 17:45 UTC",
-          "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VERA",
-          "titulo": "Why Vera Therapeutics Stock Slumped Today",
-          "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
-          "fuente": "Yahoo",
-          "fecha": "08 Dec 2026 17:14 UTC",
-          "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 4
+      "total": 2
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -625,18 +542,18 @@
         },
         {
           "ticker": "ACRV",
-          "titulo": "Citizens Downgrades Acrivon Therapeutics to Market Perform",
-          "resumen": "Citizens  analyst Silvan Turkcan   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Market Outperform to Market Perform.",
+          "titulo": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+          "resumen": "U.S. stocks fell about 2% as Ciena plunged on an earnings miss; energy outperformed, while Birkenstock, Acrivon and Methode tumbled.",
           "fuente": "Benzinga",
-          "fecha": "10 Dec 2026 09:28 UTC",
-          "url": "https://finnhub.io/api/news?id=83f8efa22045ce1645da29914d495852435171a07f1ce3a81a28579d258224b5",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
+          "fecha": "10 Dec 2026 13:25 UTC",
+          "url": "https://finnhub.io/api/news?id=b02bceabd75e7568b5e6be3eb7ce76ea5d0c8ada03af2d4133bdb257ecfabbae",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/10/Gold-Bars-And-Coins-On-Grey-Marble-Table.jpg?width=2048&height=1536",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
         }
       ],
-      "nivel": "azul",
+      "nivel": "rojo",
       "total": 5
     },
     "TARA": {
@@ -654,6 +571,18 @@
     "INSM": {
       "nombre": "INSM",
       "noticias": [
+        {
+          "ticker": "INSM",
+          "titulo": "Sanofi Resets R&D Focus to Immunology, Vaccines and Rare Diseases",
+          "resumen": "Sanofi is reshaping its R&D strategy around immunology, vaccines and rare diseases to diversify growth drivers and reduce reliance on Dupixent.",
+          "fuente": "Yahoo",
+          "fecha": "10 Dec 2026 14:29 UTC",
+          "url": "https://finnhub.io/api/news?id=b4eeee7699d0835b0d8e5d33748d77de0f4e2bbf759735eb8403bfde2482b172",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "INSM",
           "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
@@ -701,18 +630,6 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Sanofi Shrinks Drug Pipeline, Bets on AI and Insmed to Power Next Growth Era",
-          "resumen": "Sanofi unveils long-term growth strategy in immunology, rare diseases and vaccines as Nurix regains full STAT6 program rights.",
-          "fuente": "Benzinga",
-          "fecha": "09 Dec 2026 10:30 UTC",
-          "url": "https://finnhub.io/api/news?id=85b41132648f4f02ef9d4fcbf41f3dd94ee04faa7d6981d5f6672c6611f3022c",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/09/Washington--United-States---Sep-30--2021.jpg?width=2048&height=1536",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
@@ -720,168 +637,12 @@
     }
   },
   "resumen": {
-    "total_noticias": 50,
-    "tickers_con_noticias": 12,
-    "alertas_urgentes": 9,
-    "sin_noticias": 5
+    "total_noticias": 43,
+    "tickers_con_noticias": 13,
+    "alertas_urgentes": 11,
+    "sin_noticias": 4
   },
   "todas_noticias": [
-    {
-      "ticker": "ABVX",
-      "titulo": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
-      "resumen": "Government bond yields have climbed across major economies in 2026, which has pushed up borrowing costs and forced many highly indebted businesses to rethink expansion plans. That kind of pressure can make financially healthier, faster growing companies look more attractive. This article breaks down",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 09:10 UTC",
-      "url": "https://finnhub.io/api/news?id=24b2c802af69d1761d0b817f1737c4523f572aa5466b6ed054bb7660a5d4d23a",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix Shares Volatile on FDA Fast Track Nod for AXPAXLI, NDA Filing Underway",
-      "resumen": "Ocular Therapeutix shares are volatile Tuesday after the FDA granted Fast Track status to AXPAXLI and the company began its NDA submission.",
-      "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 11:05 UTC",
-      "url": "https://finnhub.io/api/news?id=f81d0c5808a2f61fe613d140997789a0b409d65a7b1b2a9c032de167199af574",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/08/fed-chart-ai.png?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences Launches 10-Year Disease Research Study Targeting One Million Participants",
-      "resumen": "Caris Life Sciences (NASDAQ:CAI) announced the launch of AFFECTai, a prospective observational study designed to enrol one million adults aged 45 and older across the United States and monitor their health over a 10-year period. The study will combine molecular profiling, longitudinal clinical data ",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 11:53 UTC",
-      "url": "https://finnhub.io/api/news?id=02e48ef37aadfd8662adca3ea3a739b2dd8c18b46f71fbea2b31fa252ada9fdc",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix™ Announces FDA Fast Track Designation and Initiation of NDA Submission Process for AXPAXLI™ in Wet AMD",
-      "resumen": "Fast Track designation underscores AXPAXLI’s potential to address a significant unmet medical need in wet AMD despite the availability of numerous approved bolus therapies Designation and initiation of NDA submission process follows positive Type C and Pre-NDA meetings earlier this year including al",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 12:00 UTC",
-      "url": "https://finnhub.io/api/news?id=bfbfadb29a043411151f0436416e7821ed67de57c82dd17829ee554ad40ee44f",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "DNLI",
-      "titulo": "Denali Therapeutics to file for approval of rare disease drug on Phase I/II data",
-      "resumen": "Denali will be seeking accelerated approval of zafinofusp alfa in MPS IIIA based on the Phase I/II trial.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 12:26 UTC",
-      "url": "https://finnhub.io/api/news?id=abccc388472f850a14422874a25b42786eb62b134596a7c34b1de82f3695dfaf",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "ARGX",
-      "titulo": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
-      "resumen": "During the Nasdaq's AI-led sell-off, lawmakers sold 33 AI stocks versus 17 buys, with disclosures showing mixed results from purchases of Lam Research, Broadcom, Microsoft, and ServiceNow.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 13:10 UTC",
-      "url": "https://finnhub.io/api/news?id=343181bea248a25f1f738c712891a8de70afe2d93447936e81c66014967c52ea",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix stock rises after FDA grants fast track to wet AMD drug",
-      "resumen": "Investing.com -- Ocular Therapeutix Inc (NASDAQ:OCUL) stock rose 8% in premarket trading Tuesday after the U.S. Food and Drug Administration granted Fast Track designation to the company's investigational wet age-related macular degeneration (wet AMD) drug, AXPAXLI, and the company initiated its New",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 14:15 UTC",
-      "url": "https://finnhub.io/api/news?id=8126122db9a3b361d8c0c60b9794b4b734cc7c83918dcefae37cdf858c2eaf2f",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "ARGX",
-      "titulo": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-      "resumen": "Halozyme inks an ENHANZE licensing deal with AbbVie for immunology therapies, with upfront, milestone and royalty payments in the agreement.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 14:55 UTC",
-      "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "OCUL Stock Rises After Ocular’s Wet AMD Therapy Gets FDA Fast Track Designation",
-      "resumen": "Ocular has initiated the New Drug Application submission process for Axpaxli to treat wet age-related macular degeneration",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 15:04 UTC",
-      "url": "https://finnhub.io/api/news?id=8240287dfdf44ee96e2e9d9adf4401dad472a0c844fe9f70f8c063eee3075b70",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "DNLI",
-      "titulo": "DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study",
-      "resumen": "Denali's positive zafinofusp alfa data for Sanfilippo syndrome type A set the stage for a planned FDA filing in 2027.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 16:42 UTC",
-      "url": "https://finnhub.io/api/news?id=3e7ae45adedb0c51322338aa336fbba4d07ef7f6695633b9c6ed4e88af72e77f",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
-      "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
-      "fuente": "SeekingAlpha",
-      "fecha": "08 Dec 2026 17:45 UTC",
-      "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VERA",
-      "titulo": "Vera Therapeutics: Even With Vertex Stumbling, Trutakna Faces An Uphill Battle",
-      "resumen": "Vera Therapeutics remains a Sell, as TRUTAKNAâs challenging launch and funding needs outweigh confirmatory-trial de-risking and a lower share price.",
-      "fuente": "SeekingAlpha",
-      "fecha": "08 Dec 2026 17:45 UTC",
-      "url": "https://finnhub.io/api/news?id=274c4db0699f14ba137923ba0ca96b2c1e5bde2e4afa175029188a7976510003",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1286140964/image_1286140964.jpg?io=getty-c-og",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix’s Fast Track Designation For Axpaxli A Positive, Says William Blair: Rolling NDA Makes Sense But Adds Timing Uncertainty",
-      "resumen": "William Blair, which rates the stock 'Outperform', noted that the shift to a rolling new drug application (NDA) for the drug was somewhat of a surprise.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 20:17 UTC",
-      "url": "https://finnhub.io/api/news?id=8da64879efb578b204a080600dc5a8c53db37b2bd86b0a56fabaf3299915ff98",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "INSM",
       "titulo": "What Needs To Be True To Buy Insmed Stock?",
@@ -967,30 +728,6 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
-      "resumen": "According to a report from Seeking Alpha, citing flight tracking data, the AbbVie corporate jet visited San Diego, Viking’s headquarters, three times in the last 30 days.",
-      "fuente": "Yahoo",
-      "fecha": "10 Dec 2026 00:08 UTC",
-      "url": "https://finnhub.io/api/news?id=fb24b946bb595c331f738177d0655c25cec9eccac05f5764925af7d9b4d1d262",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
-      "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
-      "fuente": "Yahoo",
-      "fecha": "10 Dec 2026 03:55 UTC",
-      "url": "https://finnhub.io/api/news?id=fdebea8ac0c4c3536b8042addab8f99b24132440243561562c77aa0e168b1de2",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
       "ticker": "ABVX",
       "titulo": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
       "resumen": "Biotech deals hit a record $213 billion this year. Seven of nine U.S.-listed biotech targets reviewed by Stocktwits gained after takeover reports, but only four outperformed the broader biotech sector.",
@@ -1015,100 +752,124 @@
       "badge": "🔴"
     },
     {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences Announces AFFECTai Study To Enroll 1 Million U.S. Adults Over 10 Years To Identify Molecular Markers Of Disease And Develop Personalized Vaccines",
-      "resumen": "Caris Life Sciences® (NASDAQ:CAI), next-generation AI TechBio company, today announced AFFECTai, a prospective, observational study with plans to enroll 1 million U.S. adults and follow them over 10 years.  The study",
+      "ticker": "ACRV",
+      "titulo": "Gold Down Over 1%; Ciena Shares Tumble After Q4 Results",
+      "resumen": "U.S. stocks fell about 2% as Ciena plunged on an earnings miss; energy outperformed, while Birkenstock, Acrivon and Methode tumbled.",
       "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 07:03 UTC",
-      "url": "https://finnhub.io/api/news?id=20b2bfe67626954515d6d85b85af2157cfaeb6b6568efc686e38b506683f67b3",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "fecha": "10 Dec 2026 13:25 UTC",
+      "url": "https://finnhub.io/api/news?id=b02bceabd75e7568b5e6be3eb7ce76ea5d0c8ada03af2d4133bdb257ecfabbae",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/10/Gold-Bars-And-Coins-On-Grey-Marble-Table.jpg?width=2048&height=1536",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalize",
-      "resumen": "Caris Life Sciences® (NASDAQ: CAI), next-generation AI TechBio company, today announced AFFECTai, a prospective, observational study with plans to enroll 1 million U.S. adults and follow them over 10 years. The study aims to identify every molecular marker of disease and use artificial intelligence ",
+      "ticker": "ARGX",
+      "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "resumen": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
       "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 11:00 UTC",
-      "url": "https://finnhub.io/api/news?id=a0ff2d809f0b0b0898a0ea44d6815275cf7b1c17cb2c54b79d20db81253acc0d",
+      "fecha": "10 Dec 2026 13:52 UTC",
+      "url": "https://finnhub.io/api/news?id=ce42f1557e9ca33cea4ccc2f3a6b6e21d8744309e281f5bddb7d5fbbfde5c3c9",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "DNLI",
-      "titulo": "Wells Fargo Maintains Overweight on Denali Therapeutics, Raises Price Target to $36",
-      "resumen": "Wells Fargo  analyst Benjamin Burnett   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $35 to $36.",
-      "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 11:46 UTC",
-      "url": "https://finnhub.io/api/news?id=af55d01fd77a5d5e753f47231bb2b341ac127c286af8c7ff6ac9517fdfc29fd7",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "titulo": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+      "resumen": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 13:52 UTC",
+      "url": "https://finnhub.io/api/news?id=ce42f1557e9ca33cea4ccc2f3a6b6e21d8744309e281f5bddb7d5fbbfde5c3c9",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "DNLI",
-      "titulo": "JP Morgan Maintains Overweight on Denali Therapeutics, Raises Price Target to $34",
-      "resumen": "JP Morgan  analyst Jessica Fye   maintains Denali Therapeutics (NASDAQ:DNLI) with a Overweight and raises the price target from $29 to $34.",
-      "fuente": "Benzinga",
-      "fecha": "08 Dec 2026 13:14 UTC",
-      "url": "https://finnhub.io/api/news?id=ae055ce90c03b28ffc0ae3fe604b18060490ae7cce5741e2f451c2e2c1623660",
+      "ticker": "VKTX",
+      "titulo": "What Sent Viking Therapeutics Stock Higher?",
+      "resumen": "Viking Therapeutics stock rose about 13% on Wednesday, December 9, a day the S&P 500 finished flat. Viking had no earnings report on the calendar and no S&P index change from December 6 to December 9, and most biotech stocks rose far less. If you own the shares, what does a day like this tell you.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 15:03 UTC",
+      "url": "https://finnhub.io/api/news?id=f2798b43e7c36668c4da6589d42fbcdade9570b5a272823befa4842106616f60",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "SNDX",
+      "titulo": "Syndax Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+      "resumen": "Extending therapy duration and moving into earlier treatment lines may position Revuforj for multibillion-dollar peak revenue potential.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 20:17 UTC",
+      "url": "https://finnhub.io/api/news?id=a907c0f36732f6d41992ca2653d4af9350b2d21f87389e0fb9c5632237a218ac",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares",
+      "resumen": "Dianthus unveiled its best clinical data yet, then asked the market for fresh cash within hours. Does the timing signal confidence or caution, and what does a rival's head start mean for shareholders watching the pricing?",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 20:52 UTC",
+      "url": "https://finnhub.io/api/news?id=460806e45c4c147ccc468e8cf75af398fc02b501995d3af3d44c97456c3a845b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Undercovered Dozen: Cloudflare, Innovative Industrial Properties, Viking Therapeutics, And More",
+      "resumen": "",
+      "fuente": "SeekingAlpha",
+      "fecha": "10 Dec 2026 23:52 UTC",
+      "url": "https://finnhub.io/api/news?id=de10a579bacde2547cc0d380dd36bcc39e07556dc37e4a618a90f94ec8d44582",
       "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ABVX",
+      "titulo": "Abivax: A Clean Label And Crohn's Data Could Unlock Material Upside In 2027 (Rating Upgrade)",
+      "resumen": "",
+      "fuente": "SeekingAlpha",
+      "fecha": "11 Dec 2026 15:42 UTC",
+      "url": "https://finnhub.io/api/news?id=0cfb93d66b1cf76bbfcdf363e367eb4c380b8538093433e5c195d7229f03495c",
+      "imagen": "",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VRTX",
-      "titulo": "Why Vera Therapeutics Stock Slumped Today",
-      "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 17:14 UTC",
-      "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "titulo": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
+      "resumen": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
+      "fuente": "SeekingAlpha",
+      "fecha": "11 Dec 2026 16:20 UTC",
+      "url": "https://finnhub.io/api/news?id=ba46981c7f303358ac350af2eac70cd2e617ee30c0debcab3aca364c15aada96",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2279750572/image_2279750572.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "VERA",
-      "titulo": "Why Vera Therapeutics Stock Slumped Today",
-      "resumen": "A Wall Street analyst recently downgraded expectations for peak sales of the company's key drug.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 17:14 UTC",
-      "url": "https://finnhub.io/api/news?id=c8a96ab0e71191ea333a26f8c03e4f0c5d702b7125898b2603107326b7abada6",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-      "resumen": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 20:21 UTC",
-      "url": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ALNY",
-      "titulo": "Alnylam taps Biogen alum to navigate payer challenges for Amvuttra",
-      "resumen": "Alisha Alaima will be tasked with turning around slower-than-expected growth for the company’s TTR franchise.",
-      "fuente": "Yahoo",
-      "fecha": "08 Dec 2026 21:01 UTC",
-      "url": "https://finnhub.io/api/news?id=1d9259da97b06cdbee46ef3bb30bd5593be8f6c60bb3c2bef31aba7c39051bfe",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "BEAM",
+      "titulo": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
+      "resumen": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
+      "fuente": "SeekingAlpha",
+      "fecha": "11 Dec 2026 16:20 UTC",
+      "url": "https://finnhub.io/api/news?id=ba46981c7f303358ac350af2eac70cd2e617ee30c0debcab3aca364c15aada96",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2279750572/image_2279750572.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ALNY",
@@ -1130,18 +891,6 @@
       "fecha": "09 Dec 2026 09:29 UTC",
       "url": "https://finnhub.io/api/news?id=d8e0a6dd6643df24dd99389ac412f4fe61abdf8b3378d0dc1221c431073bbe91",
       "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1372801108/image_1372801108.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Sanofi Shrinks Drug Pipeline, Bets on AI and Insmed to Power Next Growth Era",
-      "resumen": "Sanofi unveils long-term growth strategy in immunology, rare diseases and vaccines as Nurix regains full STAT6 program rights.",
-      "fuente": "Benzinga",
-      "fecha": "09 Dec 2026 10:30 UTC",
-      "url": "https://finnhub.io/api/news?id=85b41132648f4f02ef9d4fcbf41f3dd94ee04faa7d6981d5f6672c6611f3022c",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/09/Washington--United-States---Sep-30--2021.jpg?width=2048&height=1536",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -1207,18 +956,6 @@
       "badge": "🔵"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
-      "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks Shining in a Lackluster Market. Viking Therapeutics snapped a four-day losing streak on Wednesday, surging 13.07 percent to close at $34.95 apiece, as investors reacted to renewed speculation of a looming takeover of the company by AbbVi",
-      "fuente": "Yahoo",
-      "fecha": "10 Dec 2026 00:34 UTC",
-      "url": "https://finnhub.io/api/news?id=ae173ac5b6faea4b7947444541926d7b1894c55772b6bf9209d410b01c5046f4",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
       "ticker": "BEAM",
       "titulo": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
       "resumen": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
@@ -1231,25 +968,13 @@
       "badge": "🔵"
     },
     {
-      "ticker": "ACRV",
-      "titulo": "Citizens Downgrades Acrivon Therapeutics to Market Perform",
-      "resumen": "Citizens  analyst Silvan Turkcan   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Market Outperform to Market Perform.",
+      "ticker": "VRTX",
+      "titulo": "Moderna Short Interest Falls As Bears Retreat From October Peak",
+      "resumen": "Moderna Inc. (NASDAQ:MRNA) short sellers pulled back from their positions in the latest report.Short interest fell 8.94% to 29.92 million shares as of the Nov. 30 settlement date, from 32.86 million at the Nov. 13",
       "fuente": "Benzinga",
-      "fecha": "10 Dec 2026 09:28 UTC",
-      "url": "https://finnhub.io/api/news?id=83f8efa22045ce1645da29914d495852435171a07f1ce3a81a28579d258224b5",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
-      "resumen": "Viking Therapeutics jumps on AbbVie buyout rumors, but jet visits fueling speculation have a plausible alternative explanation.",
-      "fuente": "Yahoo",
-      "fecha": "10 Dec 2026 12:41 UTC",
-      "url": "https://finnhub.io/api/news?id=0e71819b7d33b92b0f858a6c902c4bd7c821a3863d67b343b904eb83a7727897",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "fecha": "10 Dec 2026 13:00 UTC",
+      "url": "https://finnhub.io/api/news?id=44e2cfc6972dcb7bca19e24f3bcbf0cf206f28bbf54bf109e40b2c431b3a8b96",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/10/Charts-Of-Financial-Instruments-With-Var.jpg?width=2048&height=1536",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -1267,6 +992,18 @@
       "badge": "🔵"
     },
     {
+      "ticker": "INSM",
+      "titulo": "Sanofi Resets R&D Focus to Immunology, Vaccines and Rare Diseases",
+      "resumen": "Sanofi is reshaping its R&D strategy around immunology, vaccines and rare diseases to diversify growth drivers and reduce reliance on Dupixent.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 14:29 UTC",
+      "url": "https://finnhub.io/api/news?id=b4eeee7699d0835b0d8e5d33748d77de0f4e2bbf759735eb8403bfde2482b172",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
       "ticker": "ACRV",
       "titulo": "Gap-Up and Gap-Down Stocks in Today's Session",
       "resumen": "Today's gap list includes stocks that opened sharply from the prior close, with double-digit and triple-digit percentage moves both up and down.",
@@ -1274,6 +1011,18 @@
       "fecha": "10 Dec 2026 15:30 UTC",
       "url": "https://finnhub.io/api/news?id=264b5ba17ba8b8baa6ab221caa5b84dcd3fd82a9fb5b96e979e5b4d828b5c44f",
       "imagen": "https://www.chartmill.com/images/uploads/CM_Gap_Stocks_Small_free_ad767b11cf.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+      "resumen": "Next year may be an important one for Viking.",
+      "fuente": "Yahoo",
+      "fecha": "10 Dec 2026 16:08 UTC",
+      "url": "https://finnhub.io/api/news?id=f73e11e45bfb0e34c8ce6ac5ab09d231d22073f1e5660d7b5c8bc4baecafd6b0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -1322,6 +1071,90 @@
       "fecha": "10 Dec 2026 20:00 UTC",
       "url": "https://finnhub.io/api/news?id=d7632f39ea05e44331689d4237b241eff3694beb3b898653d2509e2588172ac7",
       "imagen": "https://www.chartmill.com/images/uploads/CM_Top_Movers_Small_free_2b4ff2fc22.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
+      "resumen": "Retail bulls largely shrugged off the proposed sale after he adopted the trading plan on Sept. 4, 97 days before the filing.",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 01:26 UTC",
+      "url": "https://finnhub.io/api/news?id=bc333752383d1a3574a671d0bef4b096ea27ed8d007dd86f2190b0fa6fa4e241",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Cathie Wood’s ARK Invest Buys XE, BEAM, CRSP, KTOS Stocks For A Third Straight Day — Here’s What It Sold",
+      "resumen": "Through its ARK Innovation ETF, Cathie Wood’s asset management bought 351,691 X-Energy shares worth roughly $2.7 million.",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 03:39 UTC",
+      "url": "https://finnhub.io/api/news?id=776be3d544a82adc84d7db2f6e6a75aba4c19e183db4b9cf8ea8ff2f041f9f0e",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Cathie Wood Goes Nuclear, Loads Up on CRISPR and Defense Stocks for Third Straight Day",
+      "resumen": "Cathie Wood’s ARK ETFs extend a three-day buying spree in X-Energy, CRISPR Therapeutics, and defense stocks, while making some key sales.",
+      "fuente": "Benzinga",
+      "fecha": "11 Dec 2026 09:00 UTC",
+      "url": "https://finnhub.io/api/news?id=dac3c2e10433abfd75e190abbcb55f35fda02cc9b5d52a8d38784ce72559331c",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/11/ARK-Invest-Photo-Cathie-Wood-3.png?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "Alnylam's $1.9 Billion Tax Gain Makes It Look Cheap",
+      "resumen": "Alnylam Pharmaceuticals has turned into a business that makes money. It lost money on its operations every year from 2012 through 2024, yet in the four quarters through September it earned close to $1 billion from them. That changes how you should judge the stock, which closed at about $174 on Dec 1",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 11:09 UTC",
+      "url": "https://finnhub.io/api/news?id=a84d6506f90b12daed3b215f77687d2d16cfc5903c6e4951192a83d5ccf32600",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+      "resumen": "Formed by Clive Meanwell’s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 11:30 UTC",
+      "url": "https://finnhub.io/api/news?id=50ddd7a2188380d214e5f44e7975009042a3073f5f8835f09ea1f9f9d1b515a1",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "OCUL",
+      "titulo": "Ocular Therapeutix™ Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "resumen": "BEDFORD, Mass., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Ocular Therapeutix, Inc. (NASDAQ: OCUL, “Ocular” or the “Company”), an integrated biopharmaceutical company committed to redefining the retina experience, today announced that it has granted inducement equity awards to twelve newly hired non-executiv",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 12:00 UTC",
+      "url": "https://finnhub.io/api/news?id=b7a3a540e329a45895dc319c7df2999e75f5c77b06b14ad6d02331b5f4807581",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Caris Life Sciences Expands MI Clarity to Guide Breast Cancer Treatment Decisions at Diagnosis and Years Later",
+      "resumen": "Caris Life Sciences® (Caris), a leading next-generation AI TechBio company, today announced enhancements to Caris MI Clarity™, its AI-powered test for patients with hormone receptor-positive, HER2-negative (HR+/HER2−) early-stage breast cancer, the most common form of the disease. The enhanced MI Cl",
+      "fuente": "Yahoo",
+      "fecha": "11 Dec 2026 13:30 UTC",
+      "url": "https://finnhub.io/api/news?id=d0ecc2795669a689ac85ea00ff9e9f034ed113bc6974dde6cda06de04fe92402",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

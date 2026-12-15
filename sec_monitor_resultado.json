@@ -1,15 +1,15 @@
 {
   "version": "v3",
-  "generado": "12/12/2026 00:12",
+  "generado": "15/12/2026 03:14",
   "periodo_dias": 7,
-  "desde": "2026-12-05",
-  "hasta": "2026-12-12",
+  "desde": "2026-12-08",
+  "hasta": "2026-12-15",
   "resumen": {
-    "total_filings": 8,
+    "total_filings": 6,
     "alertas_rojas": 0,
     "alertas_verdes": 0,
     "alertas_amarillas": 4,
-    "alertas_azules": 4,
+    "alertas_azules": 2,
     "sin_novedad": 13
   },
   "tickers": {
@@ -155,56 +155,6 @@
             "resumen_detail": "Chin Peter Scott (Chief Medical Officer) → Venta 6,792 acciones @ $22.91 | Post: 197,746 | Rutinaria/RSU/impuestos"
           },
           "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "4",
-          "fecha": "2026-12-07",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "Denali Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1714899/000172431026000009/xslF345X06/wk-form4_1796680024.xml",
-          "form4_detail": {
-            "insider_nombre": "Watts Ryan J.",
-            "insider_cargo": "Director / President and CEO",
-            "transaccion_codigo": "M",
-            "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "20369",
-            "transaccion_precio": "5.28",
-            "transaccion_fecha": "2026-12-03",
-            "acciones_post": "317202",
-            "footnotes": "Includes 184,915  Unvested RSUs. The sales reported by the Reporting Person were effected pursuant to a Rule 10b5-1 trading plan adopted on August 10, 2026. The sale price reported in column 4 of Table I represents the weighted average sale price of the shares ranging from $22.00 to $22.24 per share. Upon request by the Commission staff, the Issuer, or a\nsecurity holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price. The shares are held of record by the Watts Family 2015 Trust dated July 7, 2015, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vested monthly thereafter. The shares subject to the option were fully vested and exercisable.",
-            "es_rutinaria": true,
-            "resumen_detail": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-12-07",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "8-K — Sin clasificación específica por Item [Items: 7.01, 9.01]",
-          "detalle": "8-K",
-          "empresa_sec": "Denali Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "7.01",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 7.01 Regulation FD Disclosure. On December 7, 2026, Denali Therapeutics Inc. (the Company ) issued a press release announcing topline results from the Phase 1/2 study evaluating zafinofusp alfa (DNL126) for the treatment of Sanfilippo syndrome type A (mucopolysaccharidosis IIIA, or MPS IIIA). A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8 K and is incorporated herein by reference. The information in this Item 7.01 (including Exhibit 99.1) shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such a filing. Item 9.01 Financial Statements and Exhibits. (d) Exhibits Exhibit No. Description 99.1 Press Release dated December 7, 2026 104 Cover Page Interactive Data File (formatted as Inline XBRL) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. DENALI THERAPEUTICS INC. Date: December 7, 2026 By: /s/ Alexander O. Schuth Alexander O. Schuth, M.D. Chief Operating and Financial Officer",
-            "nivel_ajustado": "azul",
-            "badge_ajustado": "🔵 INFO",
-            "resumen_ajustado": "8-K — Sin clasificación específica por Item"
-          },
           "10q_detail": null,
           "prospecto_detail": null
         }
@@ -585,60 +535,6 @@
       "8k_detail": null,
       "10q_detail": null,
       "prospecto_detail": null
-    },
-    {
-      "ticker": "DNLI",
-      "nombre": "Denali Therapeutics Inc.",
-      "form": "4",
-      "fecha": "2026-12-07",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "Denali Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1714899/000172431026000009/xslF345X06/wk-form4_1796680024.xml",
-      "form4_detail": {
-        "insider_nombre": "Watts Ryan J.",
-        "insider_cargo": "Director / President and CEO",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "20369",
-        "transaccion_precio": "5.28",
-        "transaccion_fecha": "2026-12-03",
-        "acciones_post": "317202",
-        "footnotes": "Includes 184,915  Unvested RSUs. The sales reported by the Reporting Person were effected pursuant to a Rule 10b5-1 trading plan adopted on August 10, 2026. The sale price reported in column 4 of Table I represents the weighted average sale price of the shares ranging from $22.00 to $22.24 per share. Upon request by the Commission staff, the Issuer, or a\nsecurity holder of the Issuer, the Reporting Person will provide full information regarding the number of shares sold at each separate price. The shares are held of record by the Watts Family 2015 Trust dated July 7, 2015, for which the Reporting Person serves as trustee. 25% of the shares subject to the option vested on March 8, 2018 and an additional 1/48 of the shares vested monthly thereafter. The shares subject to the option were fully vested and exercisable.",
-        "es_rutinaria": true,
-        "resumen_detail": "Watts Ryan J. (Director / President and CEO) → Ejercicio opción 20,369 acciones @ $5.28 | Post: 317,202 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "DNLI",
-      "nombre": "Denali Therapeutics Inc.",
-      "form": "8-K",
-      "fecha": "2026-12-07",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "8-K — Sin clasificación específica por Item [Items: 7.01, 9.01]",
-      "detalle": "8-K",
-      "empresa_sec": "Denali Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/dnli-20261207.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "7.01",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 7.01 Regulation FD Disclosure. On December 7, 2026, Denali Therapeutics Inc. (the Company ) issued a press release announcing topline results from the Phase 1/2 study evaluating zafinofusp alfa (DNL126) for the treatment of Sanfilippo syndrome type A (mucopolysaccharidosis IIIA, or MPS IIIA). A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8 K and is incorporated herein by reference. The information in this Item 7.01 (including Exhibit 99.1) shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such a filing. Item 9.01 Financial Statements and Exhibits. (d) Exhibits Exhibit No. Description 99.1 Press Release dated December 7, 2026 104 Cover Page Interactive Data File (formatted as Inline XBRL) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. DENALI THERAPEUTICS INC. Date: December 7, 2026 By: /s/ Alexander O. Schuth Alexander O. Schuth, M.D. Chief Operating and Financial Officer",
-        "nivel_ajustado": "azul",
-        "badge_ajustado": "🔵 INFO",
-        "resumen_ajustado": "8-K — Sin clasificación específica por Item"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
     }
   ],
   "clinicaltrials": {
@@ -873,12 +769,12 @@
         "nct": "NCT05548296",
         "nombre": "Ph1b/2 (ACR-368 OncoSignature ovario/endometrio)",
         "titulo": "A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma",
-        "status": "RECRUITING",
-        "status_desc": "Reclutando activamente",
-        "nivel": "verde",
-        "badge": "🟢",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "status_desc": "Activo — sin reclutamiento",
+        "nivel": "azul",
+        "badge": "🔵",
         "enrollment": 350,
-        "ultima_actualizacion": "2026-12-10",
+        "ultima_actualizacion": "2026-12-14",
         "fecha_completion_primaria": "2027-05-30",
         "changed": true,
         "url": "https://clinicaltrials.gov/study/NCT05548296"

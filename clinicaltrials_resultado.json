@@ -1,6 +1,6 @@
 {
   "version": "v9.3",
-  "generado": "16/12/2026 03:50",
+  "generado": "16/12/2026 19:02",
   "fecha": "2026-12-16",
   "resumen": {
     "total_ensayos": 34,
@@ -11,8 +11,8 @@
     "validacion_error": 0,
     "alertas_rojas": 0,
     "alertas_verdes": 5,
-    "alertas_amarillas": 0,
-    "alertas_azules": 29,
+    "alertas_amarillas": 1,
+    "alertas_azules": 28,
     "errores": 0
   },
   "empresas": {
@@ -1350,7 +1350,7 @@
           "study_completion_date": "2027-12",
           "study_completion_type": "ESTIMATED",
           "start_date": "2024-09-18",
-          "last_update_posted": "2026-07-02",
+          "last_update_posted": "2026-12-16",
           "conditions": [
             "Myasthenia Gravis, Ocular"
           ],
@@ -1389,7 +1389,14 @@
           "ventana": "2026",
           "monitorizar": true,
           "peso_importancia": 8,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-07-02 → 2026-12-16"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1600,7 +1607,7 @@
           "study_completion_date": "2030-09",
           "study_completion_type": "ESTIMATED",
           "start_date": "2025-08-22",
-          "last_update_posted": "2026-12-09",
+          "last_update_posted": "2026-12-16",
           "conditions": [
             "Chronic Inflammatory Demyelinating Polyneuropathy",
             "CIDP",
@@ -1640,7 +1647,14 @@
           "ventana": "2027-2030",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-12-09 → 2026-12-16"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1802,7 +1816,7 @@
           "study_completion_date": "2032-11-30",
           "study_completion_type": "ESTIMATED",
           "start_date": "2025-07-02",
-          "last_update_posted": "2026-11-17",
+          "last_update_posted": "2026-12-16",
           "conditions": [
             "Transthyretin Amyloidosis With Cardiomyopathy"
           ],
@@ -1840,7 +1854,14 @@
           "ventana": "2030",
           "monitorizar": true,
           "peso_importancia": 8,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-11-17 → 2026-12-16"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1852,18 +1873,18 @@
           "titulo_oficial": "TRITON-PN: A Phase 3, Global, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of Nucresiran in Patients With Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy (hATTR-PN)",
           "sponsor": "Alnylam Pharmaceuticals",
           "collaborators": [],
-          "status": "RECRUITING",
-          "status_desc": "Reclutando",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "status_desc": "Activo, sin reclutamiento",
           "nivel_base": "azul",
           "badge_base": "🔵",
           "phase": "PHASE3",
-          "enrollment": 125,
+          "enrollment": 149,
           "primary_completion_date": "2027-12-27",
           "primary_completion_type": "ESTIMATED",
           "study_completion_date": "2031-06-12",
           "study_completion_type": "ESTIMATED",
           "start_date": "2026-02-03",
-          "last_update_posted": "2026-11-18",
+          "last_update_posted": "2026-12-16",
           "conditions": [
             "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy",
             "hATTR-PN"
@@ -1902,9 +1923,28 @@
           "ventana": "2027-2031",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [],
-          "nivel": "azul",
-          "badge": "🔵",
+          "cambios": [
+            {
+              "tipo": "status",
+              "nivel": "amarillo",
+              "badge": "🟡",
+              "mensaje": "Estado: RECRUITING → ACTIVE_NOT_RECRUITING"
+            },
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-11-18 → 2026-12-16"
+            },
+            {
+              "tipo": "enrollment",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Enrollment: 125 → 149"
+            }
+          ],
+          "nivel": "amarillo",
+          "badge": "🟡",
           "error": null
         },
         {
@@ -1969,8 +2009,8 @@
           "error": null
         }
       ],
-      "nivel": "azul",
-      "badge": "🔵",
+      "nivel": "amarillo",
+      "badge": "🟡",
       "score_relevancia": 28
     },
     "VRTX": {
@@ -2627,7 +2667,14 @@
       "peso_importancia": 8,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-07-02 → 2026-12-16"
+        }
+      ],
       "url": "https://clinicaltrials.gov/study/NCT06558279"
     },
     {
@@ -2649,6 +2696,33 @@
       "errores_validacion": [],
       "cambios": [],
       "url": "https://clinicaltrials.gov/study/NCT06298552"
+    },
+    {
+      "ticker": "ARGX",
+      "nct": "NCT06920004",
+      "nombre": "emvigorate Ph3 — empasiprubart vs IVIg — CIDP head-to-head",
+      "nivel": "azul",
+      "badge": "🔵",
+      "status": "RECRUITING",
+      "primary_completion_date": "2027-09",
+      "mensaje": "Reclutando",
+      "prioridad": "media",
+      "estrellas": "⭐⭐",
+      "tipo": "pivotal",
+      "catalizador": "datos Phase 3",
+      "ventana": "2027-2030",
+      "peso_importancia": 7,
+      "validacion_ok": true,
+      "errores_validacion": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-12-09 → 2026-12-16"
+        }
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT06920004"
     },
     {
       "ticker": "DNLI",
@@ -2687,8 +2761,54 @@
       "peso_importancia": 8,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-11-17 → 2026-12-16"
+        }
+      ],
       "url": "https://clinicaltrials.gov/study/NCT07052903"
+    },
+    {
+      "ticker": "ALNY",
+      "nct": "NCT07223203",
+      "nombre": "TRITON-PN Ph3 — nucresiran — hATTR-PN",
+      "nivel": "amarillo",
+      "badge": "🟡",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "primary_completion_date": "2027-12-27",
+      "mensaje": "Activo, sin reclutamiento",
+      "prioridad": "media",
+      "estrellas": "⭐⭐",
+      "tipo": "pivotal",
+      "catalizador": "hATTR-PN Phase 3",
+      "ventana": "2027-2031",
+      "peso_importancia": 7,
+      "validacion_ok": true,
+      "errores_validacion": [],
+      "cambios": [
+        {
+          "tipo": "status",
+          "nivel": "amarillo",
+          "badge": "🟡",
+          "mensaje": "Estado: RECRUITING → ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-11-18 → 2026-12-16"
+        },
+        {
+          "tipo": "enrollment",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Enrollment: 125 → 149"
+        }
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07223203"
     },
     {
       "ticker": "VRTX",

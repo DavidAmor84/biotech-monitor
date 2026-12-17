@@ -1,8 +1,8 @@
 {
-  "generado": "16/12/2026 17:54 UTC",
+  "generado": "17/12/2026 14:16 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-13",
-  "hasta": "2026-12-16",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-17",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -54,26 +54,26 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "SNDX",
-          "titulo": "Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026",
-          "resumen": "– Ph 1/2 frontline trials show deep and durable remissions with revumenib-based combinations in NPM1m or KMT2Ar AML, including 2-yr OS of 67% among older NPM1m pts in Beat AML at RP2D – – First trial evaluating a menin inhibitor for MRD persistence or relapse shows favorable tolerability and robust ",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 12:00 UTC",
-          "url": "https://finnhub.io/api/news?id=ce7b12bdfb0726ad9e9eae788f010c21cea7594b4edde90b49a58d69e2956e57",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 4
     },
     "ARGX": {
       "nombre": "ARGX",
       "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "argenx Completes Acquisition of Unnatural Products, Inc.",
+          "resumen": "Pairs Unnatural Products’ (UNP) macrocyclic peptide expertise with argenx's antibody engineering, expanding ways to target novel biologyExtends argenx’s immunology innovation to more patients, with the potential for oral and long-acting medicines UNP to operate as an argenx company and argenx’s hub ",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 21:00 UTC",
+          "url": "https://finnhub.io/api/news?id=d25ca881c12afdc32a0fb405d871c737c8c3b92eae15056baff1d6bcc944b812",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ARGX",
           "titulo": "Morgan Stanley Maintains Overweight on argenx, Lowers Price Target to $1140",
@@ -85,21 +85,9 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ARGX",
-          "titulo": "Stifel Maintains Buy on argenx, Raises Price Target to $1338",
-          "resumen": "Stifel  analyst Alex Thompson   maintains argenx (NASDAQ:ARGX) with a Buy and raises the price target from $1200 to $1338.",
-          "fuente": "Benzinga",
-          "fecha": "14 Dec 2026 12:59 UTC",
-          "url": "https://finnhub.io/api/news?id=0f16d8d2c9313fcc705ef6de119289b8fea35e03c2ef0b888266991e67cc9b25",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
-      "nivel": "azul",
+      "nivel": "rojo",
       "total": 2
     },
     "DYN": {
@@ -107,18 +95,18 @@
       "noticias": [
         {
           "ticker": "DYN",
-          "titulo": "Dyne Therapeutics: The Market Is Charging It For Novartis' Miss",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "14 Dec 2026 06:56 UTC",
-          "url": "https://finnhub.io/api/news?id=df16060a680f2c74ef97250252176287ffa1b6c81fa2430b2a788cf5c10b87c9",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
+          "titulo": "Dyne Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+          "resumen": "WALTHAM, Mass., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Dyne Therapeutics, Inc. (Nasdaq: DYN), a clinical-stage company focused on delivering functional improvement for people living with genetically driven neuromuscular diseases, today announced that it has granted inducement equity awards to 17 newly hi",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 21:05 UTC",
+          "url": "https://finnhub.io/api/news?id=772c3182f595c38ef060fc889d5f623076fde63c50e42c4030513637479cc0f1",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
         }
       ],
-      "nivel": "azul",
+      "nivel": "rojo",
       "total": 1
     },
     "DNLI": {
@@ -153,46 +141,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
-          "resumen": "LLY wins FDA nod for Foundayo to treat adults with type II diabetes, expanding the drug's use beyond chronic weight management in obesity.",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 14:07 UTC",
-          "url": "https://finnhub.io/api/news?id=23c828879b5fc0508cceb477c07373c78dc9570e0eb3bf7fb0cfe9b357504e86",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Viking Therapeutics Looks Pricey Without An AbbVie Buyout",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "14 Dec 2026 07:30 UTC",
-          "url": "https://finnhub.io/api/news?id=212bfa76e914073d5ca083c58ae016b9028c55bfddd2c31930851ebdf69a0526",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-          "resumen": "U.S. benchmark indexes ended last week lower amid market pressures including a tech selloff and a hike in benchmark interest rates.",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 03:24 UTC",
-          "url": "https://finnhub.io/api/news?id=e587c2ee6404de2ea70d638a110f824949fddf8e2ee57df1c7f9d96cc660d1a1",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 2
     },
     "VRTX": {
       "nombre": "VRTX",
@@ -299,38 +251,26 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Stifel Maintains Hold on Alnylam Pharmaceuticals, Lowers Price Target to $220",
-          "resumen": "Stifel  analyst Paul Matteis   maintains Alnylam Pharmaceuticals (NASDAQ:ALNY) with a Hold and lowers the price target from $225 to $220.",
-          "fuente": "Benzinga",
-          "fecha": "14 Dec 2026 12:57 UTC",
-          "url": "https://finnhub.io/api/news?id=f8fc37d804884b48807019675e374ebd4d37a05b255ed21818125f663dee39c1",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
-          "resumen": "CoreWeave will be removed from Nasdaq-100 next week.",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 05:40 UTC",
-          "url": "https://finnhub.io/api/news?id=b26edf076a2905437f425b5cd1a211888f119baafd2b572576b6d8f5cca207df",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 3
     },
     "BEAM": {
       "nombre": "BEAM",
       "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Editas Medicine Announces Beam Therapeutics’ Exercise of Cas9 Patent Option",
+          "resumen": "Beam exercises $30 million option to license certain Cas9 patent rights for development and commercialization Option exercise fee reinforces strategic value of Editas’ CRISPR/Cas9 intellectual property and further supports cash runway into the second half of 2028 CAMBRIDGE, Mass., Dec. 16, 2026 (GLO",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 22:14 UTC",
+          "url": "https://finnhub.io/api/news?id=53f366ac1792497b2d340592a505c319d0b71e8cedce7dfc8aeaa8123f588ff9",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "BEAM",
           "titulo": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
@@ -339,18 +279,6 @@
           "fecha": "15 Dec 2026 01:49 UTC",
           "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "BEAM",
-          "titulo": "Reported Saturday, Beam Says Risto-Cel BLA On Track For Submission As Early As Year-End 2026; ASH Data In 49 SCD Patients Show Anemia Resolution, No Investigator-Reported Severe VOCs, HbF Above 60%",
-          "resumen": "Updated Data from 49 Adult and Adolescent Patients Show Resolution of Anemia and No Investigator-reported sVOCs Observed Post-Engraftment, with Sustained Increases in Mean Fetal Hemoglobin (HbF) &gt;60% and Reductions",
-          "fuente": "Benzinga",
-          "fecha": "14 Dec 2026 02:37 UTC",
-          "url": "https://finnhub.io/api/news?id=868b2a5312d5adac2d6a6cd29b0eb8c0be21671f88d2ccfa35884a97eb41c2cb",
-          "imagen": "",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
@@ -416,41 +344,16 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences And 2 Other AI Stocks To Watch",
-          "resumen": "Fresh attention on AI spending after Oracle and Micron put data center demand and memory needs under the microscope has reminded investors that artificial intelligence is not just a story about mega caps. Smaller US companies building the tools, software, and infrastructure behind this trend offer f",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 04:23 UTC",
-          "url": "https://finnhub.io/api/news?id=0584fd1eb04f2cbc981d6c2998b739fe510a8082c074e3e214e41459e5f6aeb2",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 2
-    },
-    "GPCR": {
-      "nombre": "GPCR",
-      "noticias": [
-        {
-          "ticker": "GPCR",
-          "titulo": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
-          "resumen": "LLY wins FDA nod for Foundayo to treat adults with type II diabetes, expanding the drug's use beyond chronic weight management in obesity.",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 14:07 UTC",
-          "url": "https://finnhub.io/api/news?id=23c828879b5fc0508cceb477c07373c78dc9570e0eb3bf7fb0cfe9b357504e86",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
       "total": 1
+    },
+    "GPCR": {
+      "nombre": "GPCR",
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "ABVX": {
       "nombre": "ABVX",
@@ -521,9 +424,22 @@
     },
     "VERA": {
       "nombre": "VERA",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "VERA",
+          "titulo": "Is Vera Therapeutics (VERA) Fully Priced On Its Book Value?",
+          "resumen": "Vera Therapeutics has delivered a large 3 year gain, yet the share price is still anchored to a business that is early in its commercial journey. That raises a straightforward question for anyone looking at the chart today: Is the current valuation supported by what sits on its balance sheet and the",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 02:11 UTC",
+          "url": "https://finnhub.io/api/news?id=3f113e7cff68f646fd9651889a346ae56e671b9cd2a0bcb5bead2c37da097154",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -533,9 +449,70 @@
     },
     "TARA": {
       "nombre": "TARA",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Announces Pricing of $75 Million Public Offering",
+          "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced the pricing of its underwritten public offering of 27,00",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 04:22 UTC",
+          "url": "https://finnhub.io/api/news?id=d4dea15afcc345f1cd01aa9e97f75829cc593d4ad2a51d7f4a91d09666f1b3ea",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Therapeutics stock drops on public offering announcement",
+          "resumen": "Investing.com -- Protara Therapeutics Inc (NASDAQ:TARA) stock fell nearly 17% in after-hours trading Wednesday after the clinical-stage biotechnology company announced the launch of an underwritten public offering of shares of its common stock and accompanying common warrants.",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 22:56 UTC",
+          "url": "https://finnhub.io/api/news?id=17660c8f0295b565a284730929f4a0effcd3d07c0446179129aef9c04f42642f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
+          "resumen": "ZNB led after-hours gainers, rising 43.64%, while DRMA led losers, falling 79.05%, among US stocks with the largest postmarket moves.",
+          "fuente": "ChartMill",
+          "fecha": "16 Dec 2026 22:00 UTC",
+          "url": "https://finnhub.io/api/news?id=15ca20c0894a6b9fa0cfd13671e11f9b800b1eda90349d7967cd6df62e91cd93",
+          "imagen": "https://www.chartmill.com/images/uploads/CM_Aftermarket_Movers_Small_free_e077945a19.webp",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Announces Proposed Public Offering",
+          "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced that it has commenced an underwritten public offering of",
+          "fuente": "Yahoo",
+          "fecha": "16 Dec 2026 21:01 UTC",
+          "url": "https://finnhub.io/api/news?id=a4248f241539f801f40342cd832dd1445a5c2591840a6baff4cbdedf1a6a747b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
+          "resumen": "Gainers\n\nMira Pharmaceuticals (NASDAQ:MIRA) shares increased by 17.4% to $0.12 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $5.5 million. \nCosmos Health (NASDAQ:COSM)",
+          "fuente": "Benzinga",
+          "fecha": "16 Dec 2026 17:05 UTC",
+          "url": "https://finnhub.io/api/news?id=8a76c2e5bf3db3a417c89e7bf7c846a0a81148959e0e32d81c226ff6324484ff",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_4.jpg?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 5
     },
     "SENS": {
       "nombre": "SENS",
@@ -548,24 +525,24 @@
       "noticias": [
         {
           "ticker": "INSM",
-          "titulo": "Tracking Baker Brothers Portfolio - Q3 2026 Update",
-          "resumen": "Baker Brothers' 13F portfolio rose to $21.04B in Q3 2026, with Incyte and BeOne Medicines at approximately 18% and 15% of assets.",
-          "fuente": "SeekingAlpha",
-          "fecha": "14 Dec 2026 19:53 UTC",
-          "url": "https://finnhub.io/api/news?id=185a1e84c0e63f5f154916a313dcf398c666a3da251764da8819f80658506d27",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1160060870/image_1160060870.jpg?io=getty-c-og",
+          "titulo": "Top 3 Health Care Stocks That Are Ticking Portfolio Bombs",
+          "resumen": "Alkermes, Xenon and Insmed show overbought RSI readings of 89, 88.6 and 78.8 after strong gains and major healthcare news.",
+          "fuente": "Benzinga",
+          "fecha": "17 Dec 2026 09:47 UTC",
+          "url": "https://finnhub.io/api/news?id=7139e1b034dc6aa6e35fb8c89c5900660fffeed90876d8b0ff1915961a296a79",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/17/Healthcare-stocks.jpg?width=2048&height=1536",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         },
         {
           "ticker": "INSM",
-          "titulo": "Is Insmed Stock Increasing Your Market Risk?",
-          "resumen": "If you own Insmed, the lung-disease drugmaker that Sanofi agreed to buy on November 24, it most likely sits beside funds that already rise and fall with the market. How much risk a single stock adds to the rest of your money depends on whether it moves with the market or on its own. So when the mark",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 11:45 UTC",
-          "url": "https://finnhub.io/api/news?id=070ed1d93953ef6ed7be1b4f8bd23df7919e1af16403d0c5d5c16e9ac603c848",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "titulo": "Tracking Baker Brothers Portfolio - Q3 2026 Update",
+          "resumen": "Baker Brothers' 13F portfolio rose to $21.04B in Q3 2026, with Incyte and BeOne Medicines at approximately 18% and 15% of assets.",
+          "fuente": "SeekingAlpha",
+          "fecha": "14 Dec 2026 19:53 UTC",
+          "url": "https://finnhub.io/api/news?id=185a1e84c0e63f5f154916a313dcf398c666a3da251764da8819f80658506d27",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1160060870/image_1160060870.jpg?io=getty-c-og",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
@@ -576,84 +553,12 @@
     }
   },
   "resumen": {
-    "total_noticias": 38,
-    "tickers_con_noticias": 12,
-    "alertas_urgentes": 9,
-    "sin_noticias": 5
+    "total_noticias": 36,
+    "tickers_con_noticias": 13,
+    "alertas_urgentes": 11,
+    "sin_noticias": 4
   },
   "todas_noticias": [
-    {
-      "ticker": "BEAM",
-      "titulo": "Reported Saturday, Beam Says Risto-Cel BLA On Track For Submission As Early As Year-End 2026; ASH Data In 49 SCD Patients Show Anemia Resolution, No Investigator-Reported Severe VOCs, HbF Above 60%",
-      "resumen": "Updated Data from 49 Adult and Adolescent Patients Show Resolution of Anemia and No Investigator-reported sVOCs Observed Post-Engraftment, with Sustained Increases in Mean Fetal Hemoglobin (HbF) &gt;60% and Reductions",
-      "fuente": "Benzinga",
-      "fecha": "14 Dec 2026 02:37 UTC",
-      "url": "https://finnhub.io/api/news?id=868b2a5312d5adac2d6a6cd29b0eb8c0be21671f88d2ccfa35884a97eb41c2cb",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-      "resumen": "U.S. benchmark indexes ended last week lower amid market pressures including a tech selloff and a hike in benchmark interest rates.",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 03:24 UTC",
-      "url": "https://finnhub.io/api/news?id=e587c2ee6404de2ea70d638a110f824949fddf8e2ee57df1c7f9d96cc660d1a1",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences And 2 Other AI Stocks To Watch",
-      "resumen": "Fresh attention on AI spending after Oracle and Micron put data center demand and memory needs under the microscope has reminded investors that artificial intelligence is not just a story about mega caps. Smaller US companies building the tools, software, and infrastructure behind this trend offer f",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 04:23 UTC",
-      "url": "https://finnhub.io/api/news?id=0584fd1eb04f2cbc981d6c2998b739fe510a8082c074e3e214e41459e5f6aeb2",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Syndax Showcases Breadth and Depth of Revuforj® (revumenib) Clinical and Real-World Data Across the Acute Leukemia Treatment Continuum at ASH 2026",
-      "resumen": "– Ph 1/2 frontline trials show deep and durable remissions with revumenib-based combinations in NPM1m or KMT2Ar AML, including 2-yr OS of 67% among older NPM1m pts in Beat AML at RP2D – – First trial evaluating a menin inhibitor for MRD persistence or relapse shows favorable tolerability and robust ",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 12:00 UTC",
-      "url": "https://finnhub.io/api/news?id=ce7b12bdfb0726ad9e9eae788f010c21cea7594b4edde90b49a58d69e2956e57",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
-      "resumen": "LLY wins FDA nod for Foundayo to treat adults with type II diabetes, expanding the drug's use beyond chronic weight management in obesity.",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 14:07 UTC",
-      "url": "https://finnhub.io/api/news?id=23c828879b5fc0508cceb477c07373c78dc9570e0eb3bf7fb0cfe9b357504e86",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "GPCR",
-      "titulo": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
-      "resumen": "LLY wins FDA nod for Foundayo to treat adults with type II diabetes, expanding the drug's use beyond chronic weight management in obesity.",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 14:07 UTC",
-      "url": "https://finnhub.io/api/news?id=23c828879b5fc0508cceb477c07373c78dc9570e0eb3bf7fb0cfe9b357504e86",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "VKTX",
       "titulo": "Viking Therapeutics Stock Nears 52-Week High After Sharp Rebound From Lows: What's Going On?",
@@ -847,76 +752,64 @@
       "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
-      "resumen": "CoreWeave will be removed from Nasdaq-100 next week.",
+      "ticker": "ARGX",
+      "titulo": "argenx Completes Acquisition of Unnatural Products, Inc.",
+      "resumen": "Pairs Unnatural Products’ (UNP) macrocyclic peptide expertise with argenx's antibody engineering, expanding ways to target novel biologyExtends argenx’s immunology innovation to more patients, with the potential for oral and long-acting medicines UNP to operate as an argenx company and argenx’s hub ",
       "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 05:40 UTC",
-      "url": "https://finnhub.io/api/news?id=b26edf076a2905437f425b5cd1a211888f119baafd2b572576b6d8f5cca207df",
+      "fecha": "16 Dec 2026 21:00 UTC",
+      "url": "https://finnhub.io/api/news?id=d25ca881c12afdc32a0fb405d871c737c8c3b92eae15056baff1d6bcc944b812",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "Protara Announces Proposed Public Offering",
+      "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced that it has commenced an underwritten public offering of",
+      "fuente": "Yahoo",
+      "fecha": "16 Dec 2026 21:01 UTC",
+      "url": "https://finnhub.io/api/news?id=a4248f241539f801f40342cd832dd1445a5c2591840a6baff4cbdedf1a6a747b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "DYN",
-      "titulo": "Dyne Therapeutics: The Market Is Charging It For Novartis' Miss",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "14 Dec 2026 06:56 UTC",
-      "url": "https://finnhub.io/api/news?id=df16060a680f2c74ef97250252176287ffa1b6c81fa2430b2a788cf5c10b87c9",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "Viking Therapeutics Looks Pricey Without An AbbVie Buyout",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "14 Dec 2026 07:30 UTC",
-      "url": "https://finnhub.io/api/news?id=212bfa76e914073d5ca083c58ae016b9028c55bfddd2c31930851ebdf69a0526",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Is Insmed Stock Increasing Your Market Risk?",
-      "resumen": "If you own Insmed, the lung-disease drugmaker that Sanofi agreed to buy on November 24, it most likely sits beside funds that already rise and fall with the market. How much risk a single stock adds to the rest of your money depends on whether it moves with the market or on its own. So when the mark",
+      "titulo": "Dyne Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "resumen": "WALTHAM, Mass., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Dyne Therapeutics, Inc. (Nasdaq: DYN), a clinical-stage company focused on delivering functional improvement for people living with genetically driven neuromuscular diseases, today announced that it has granted inducement equity awards to 17 newly hi",
       "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 11:45 UTC",
-      "url": "https://finnhub.io/api/news?id=070ed1d93953ef6ed7be1b4f8bd23df7919e1af16403d0c5d5c16e9ac603c848",
+      "fecha": "16 Dec 2026 21:05 UTC",
+      "url": "https://finnhub.io/api/news?id=772c3182f595c38ef060fc889d5f623076fde63c50e42c4030513637479cc0f1",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "Stifel Maintains Hold on Alnylam Pharmaceuticals, Lowers Price Target to $220",
-      "resumen": "Stifel  analyst Paul Matteis   maintains Alnylam Pharmaceuticals (NASDAQ:ALNY) with a Hold and lowers the price target from $225 to $220.",
-      "fuente": "Benzinga",
-      "fecha": "14 Dec 2026 12:57 UTC",
-      "url": "https://finnhub.io/api/news?id=f8fc37d804884b48807019675e374ebd4d37a05b255ed21818125f663dee39c1",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "TARA",
+      "titulo": "Protara Therapeutics stock drops on public offering announcement",
+      "resumen": "Investing.com -- Protara Therapeutics Inc (NASDAQ:TARA) stock fell nearly 17% in after-hours trading Wednesday after the clinical-stage biotechnology company announced the launch of an underwritten public offering of shares of its common stock and accompanying common warrants.",
+      "fuente": "Yahoo",
+      "fecha": "16 Dec 2026 22:56 UTC",
+      "url": "https://finnhub.io/api/news?id=17660c8f0295b565a284730929f4a0effcd3d07c0446179129aef9c04f42642f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "ARGX",
-      "titulo": "Stifel Maintains Buy on argenx, Raises Price Target to $1338",
-      "resumen": "Stifel  analyst Alex Thompson   maintains argenx (NASDAQ:ARGX) with a Buy and raises the price target from $1200 to $1338.",
-      "fuente": "Benzinga",
-      "fecha": "14 Dec 2026 12:59 UTC",
-      "url": "https://finnhub.io/api/news?id=0f16d8d2c9313fcc705ef6de119289b8fea35e03c2ef0b888266991e67cc9b25",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "TARA",
+      "titulo": "Protara Announces Pricing of $75 Million Public Offering",
+      "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced the pricing of its underwritten public offering of 27,00",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 04:22 UTC",
+      "url": "https://finnhub.io/api/news?id=d4dea15afcc345f1cd01aa9e97f75829cc593d4ad2a51d7f4a91d09666f1b3ea",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ALNY",
@@ -1015,6 +908,18 @@
       "badge": "🔵"
     },
     {
+      "ticker": "VERA",
+      "titulo": "Is Vera Therapeutics (VERA) Fully Priced On Its Book Value?",
+      "resumen": "Vera Therapeutics has delivered a large 3 year gain, yet the share price is still anchored to a business that is early in its commercial journey. That raises a straightforward question for anyone looking at the chart today: Is the current valuation supported by what sits on its balance sheet and the",
+      "fuente": "Yahoo",
+      "fecha": "16 Dec 2026 02:11 UTC",
+      "url": "https://finnhub.io/api/news?id=3f113e7cff68f646fd9651889a346ae56e671b9cd2a0bcb5bead2c37da097154",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
       "ticker": "VRTX",
       "titulo": "Intellia Wants To Be A Major Player In Gene Editing. Why The Biotech's CEO Is Optimistic.",
       "resumen": "Intellia Therapeutics is on the cusp of a first-ever in gene editing. Will Intellia stock return to its 2021 heyday?",
@@ -1034,6 +939,54 @@
       "fecha": "16 Dec 2026 15:20 UTC",
       "url": "https://finnhub.io/api/news?id=544827aa981a5badbc94c987c41f3b59e77515a485fe3d11c34e4a97c0ed65d6",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
+      "resumen": "Gainers\n\nMira Pharmaceuticals (NASDAQ:MIRA) shares increased by 17.4% to $0.12 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $5.5 million. \nCosmos Health (NASDAQ:COSM)",
+      "fuente": "Benzinga",
+      "fecha": "16 Dec 2026 17:05 UTC",
+      "url": "https://finnhub.io/api/news?id=8a76c2e5bf3db3a417c89e7bf7c846a0a81148959e0e32d81c226ff6324484ff",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_4.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
+      "resumen": "ZNB led after-hours gainers, rising 43.64%, while DRMA led losers, falling 79.05%, among US stocks with the largest postmarket moves.",
+      "fuente": "ChartMill",
+      "fecha": "16 Dec 2026 22:00 UTC",
+      "url": "https://finnhub.io/api/news?id=15ca20c0894a6b9fa0cfd13671e11f9b800b1eda90349d7967cd6df62e91cd93",
+      "imagen": "https://www.chartmill.com/images/uploads/CM_Aftermarket_Movers_Small_free_e077945a19.webp",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Editas Medicine Announces Beam Therapeutics’ Exercise of Cas9 Patent Option",
+      "resumen": "Beam exercises $30 million option to license certain Cas9 patent rights for development and commercialization Option exercise fee reinforces strategic value of Editas’ CRISPR/Cas9 intellectual property and further supports cash runway into the second half of 2028 CAMBRIDGE, Mass., Dec. 16, 2026 (GLO",
+      "fuente": "Yahoo",
+      "fecha": "16 Dec 2026 22:14 UTC",
+      "url": "https://finnhub.io/api/news?id=53f366ac1792497b2d340592a505c319d0b71e8cedce7dfc8aeaa8123f588ff9",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Top 3 Health Care Stocks That Are Ticking Portfolio Bombs",
+      "resumen": "Alkermes, Xenon and Insmed show overbought RSI readings of 89, 88.6 and 78.8 after strong gains and major healthcare news.",
+      "fuente": "Benzinga",
+      "fecha": "17 Dec 2026 09:47 UTC",
+      "url": "https://finnhub.io/api/news?id=7139e1b034dc6aa6e35fb8c89c5900660fffeed90876d8b0ff1915961a296a79",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/17/Healthcare-stocks.jpg?width=2048&height=1536",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

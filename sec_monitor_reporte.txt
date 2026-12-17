@@ -1,10 +1,25 @@
 ══════════════════════════════════════════════════════════════
 SEC EDGAR MONITOR v3 · Modelo Biotech v3.0
-Generado: 16/12/2026 17:47 | Período: últimos 7 días
-Desde: 2026-12-09 → Hasta: 2026-12-16
+Generado: 17/12/2026 13:59 | Período: últimos 7 días
+Desde: 2026-12-10 → Hasta: 2026-12-17
 ══════════════════════════════════════════════════════════════
 
-RESUMEN: 2 filings | 🔴 0 | 🟢 0 | 🟡 0 | 🔵 2 | ✅ 15 sin novedad
+RESUMEN: 3 filings | 🔴 1 | 🟢 1 | 🟡 0 | 🔵 1 | ✅ 14 sin novedad
+
+──────────────────────────────────────────────────
+🚨 ALERTAS CRÍTICAS (2)
+──────────────────────────────────────────────────
+
+  [BEAM] Beam Therapeutics Inc.
+  🟢 ALTA 8-K | 2026-12-16
+  8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]
+  → https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm
+
+  [TARA] Protara Therapeutics, Inc.
+  🔴 ALTA 424B5 | 2026-12-16
+  ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
+  Oferta: ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
+  → https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm
 
 ──────────────────────────────────────────────────
 DETALLE POR TICKER — SEC EDGAR
@@ -20,17 +35,21 @@ DETALLE POR TICKER — SEC EDGAR
      → https://www.sec.gov/Archives/edgar/data/1607678/000119312526494812/xslF345X06/ownership.xml
   ✅ [VRTX] Sin novedades
   ✅ [ALNY] Sin novedades
-  ✅ [BEAM] Sin novedades
+
+  🟢 [BEAM] Beam Therapeutics Inc. — 1 filing(s)
+     🟢 ALTA 8-K | 2026-12-16 | 8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]
+     → https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm
   ✅ [OCUL] Sin novedades
   ✅ [CAI] Sin novedades
   ✅ [GPCR] Sin novedades
   ✅ [ABVX] Sin novedades
   ✅ [VERA] Sin novedades
+  ✅ [ACRV] Sin novedades
 
-  🔵 [ACRV] Acrivon Therapeutics, Inc. — 1 filing(s)
-     🔵 INFO 8-K | 2026-12-09 | Item 8.01: Otros eventos — revisar [Items: 7.01, 8.01, 9.01]
-     → https://www.sec.gov/Archives/edgar/data/1781174/000119312526492133/acrv-20261209.htm
-  ✅ [TARA] Sin novedades
+  🔴 [TARA] Protara Therapeutics, Inc. — 1 filing(s)
+     🔴 ALTA 424B5 | 2026-12-16 | ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
+     Oferta: ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
+     → https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm
   ✅ [SENS] Sin novedades
   ✅ [INSM] Sin novedades
   ⚪ [NWL] Sin CIK SEC

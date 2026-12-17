@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "16/12/2026 17:47",
+  "generado": "17/12/2026 13:59",
   "periodo_dias": 7,
-  "desde": "2026-12-09",
-  "hasta": "2026-12-16",
+  "desde": "2026-12-10",
+  "hasta": "2026-12-17",
   "resumen": {
-    "total_filings": 2,
-    "alertas_rojas": 0,
-    "alertas_verdes": 0,
+    "total_filings": 3,
+    "alertas_rojas": 1,
+    "alertas_verdes": 1,
     "alertas_amarillas": 0,
-    "alertas_azules": 2,
-    "sin_novedad": 15
+    "alertas_azules": 1,
+    "sin_novedad": 14
   },
   "tickers": {
     "SNDX": {
@@ -123,9 +123,33 @@
       "cik": "0001745999",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "8-K",
+          "fecha": "2026-12-16",
+          "nivel": "verde",
+          "badge": "🟢 ALTA",
+          "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
+          "detalle": "8-K",
+          "empresa_sec": "Beam Therapeutics Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
+          "form4_detail": null,
+          "8k_detail": {
+            "items_detectados": [
+              "3.02"
+            ],
+            "clasificacion_item": null,
+            "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
+            "nivel_ajustado": "verde",
+            "badge_ajustado": "🟢 ALTA",
+            "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
+          },
+          "10q_detail": null,
+          "prospecto_detail": null
+        }
+      ],
+      "nivel": "verde",
+      "badge": "🟢",
       "error": null
     },
     "OCUL": {
@@ -189,35 +213,9 @@
       "cik": "0001781174",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "8-K",
-          "fecha": "2026-12-09",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Item 8.01: Otros eventos — revisar [Items: 7.01, 8.01, 9.01]",
-          "detalle": "8-K",
-          "empresa_sec": "Acrivon Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526492133/acrv-20261209.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "7.01",
-              "8.01",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 7.01 Regulation FD Disclosure. On December 9, 2026, Acrivon Therapeutics, Inc. (the Company ) issued a press release announcing the matters described in Item 8.01 below. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K. The information in this Item 7.01, including Exhibit 99.1 furnished herewith, shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act except as expressly set forth by specific reference in such filing. Item 8.01 Other Events. On December 9, 2026, the Company announced that the ACR-368 Phase 2 study of subjects with serous endometrial cancer treated without OncoSignature patient responder selection did not meet the clinical requirement for advancement in the prespecified interim analysis. Company intends to disclose data mid-2027 for ACR-2316, a differentiated potential first-in-class WEE1/PKMYT1 inhibitor in Phase 2 dose expansion in solid tumors. Company will also potentially advance ACR-525, a Phase 2-ready, highly selective JAK1 inhibitor, in eosinophilic esophagitis. Item 9.01 Financial Statements and Exhibits. Exhibit Number Description 99.1 Press Release, dated December 9, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has d",
-            "nivel_ajustado": "azul",
-            "badge_ajustado": "🔵 INFO",
-            "resumen_ajustado": "Item 8.01: Otros eventos — revisar"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "azul",
-      "badge": "🔵",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "TARA": {
@@ -226,9 +224,29 @@
       "cik": "0001359931",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "424B5",
+          "fecha": "2026-12-16",
+          "nivel": "rojo",
+          "badge": "🔴 ALTA",
+          "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+          "detalle": "PROSPECTUS SUPPLEMENT",
+          "empresa_sec": "Protara Therapeutics, Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
+          "form4_detail": null,
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": {
+            "importe_mm": 300000000.0,
+            "tipo_oferta": "ATM (At-The-Market)",
+            "riesgo_dilucion": "🔴 ALTO",
+            "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+          }
+        }
+      ],
+      "nivel": "rojo",
+      "badge": "🔴",
       "error": null
     },
     "SENS": {
@@ -261,8 +279,101 @@
       "error": "Sin CIK SEC"
     }
   },
-  "alertas_criticas": [],
+  "alertas_criticas": [
+    {
+      "ticker": "BEAM",
+      "nombre": "Beam Therapeutics Inc.",
+      "form": "8-K",
+      "fecha": "2026-12-16",
+      "nivel": "verde",
+      "badge": "🟢 ALTA",
+      "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
+      "detalle": "8-K",
+      "empresa_sec": "Beam Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "3.02"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
+        "nivel_ajustado": "verde",
+        "badge_ajustado": "🟢 ALTA",
+        "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "424B5",
+      "fecha": "2026-12-16",
+      "nivel": "rojo",
+      "badge": "🔴 ALTA",
+      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+      "detalle": "PROSPECTUS SUPPLEMENT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
+      "form4_detail": null,
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": {
+        "importe_mm": 300000000.0,
+        "tipo_oferta": "ATM (At-The-Market)",
+        "riesgo_dilucion": "🔴 ALTO",
+        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+      }
+    }
+  ],
   "todos_filings": [
+    {
+      "ticker": "BEAM",
+      "nombre": "Beam Therapeutics Inc.",
+      "form": "8-K",
+      "fecha": "2026-12-16",
+      "nivel": "verde",
+      "badge": "🟢 ALTA",
+      "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
+      "detalle": "8-K",
+      "empresa_sec": "Beam Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "3.02"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
+        "nivel_ajustado": "verde",
+        "badge_ajustado": "🟢 ALTA",
+        "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "424B5",
+      "fecha": "2026-12-16",
+      "nivel": "rojo",
+      "badge": "🔴 ALTA",
+      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+      "detalle": "PROSPECTUS SUPPLEMENT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
+      "form4_detail": null,
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": {
+        "importe_mm": 300000000.0,
+        "tipo_oferta": "ATM (At-The-Market)",
+        "riesgo_dilucion": "🔴 ALTO",
+        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+      }
+    },
     {
       "ticker": "VKTX",
       "nombre": "Viking Therapeutics, Inc.",
@@ -288,33 +399,6 @@
         "resumen_detail": "Rowland Charles A Jr → Ejercicio opción 22,000 acciones @ $8.32 | Post: 55,150 | Rutinaria/RSU/impuestos"
       },
       "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "ACRV",
-      "nombre": "Acrivon Therapeutics, Inc.",
-      "form": "8-K",
-      "fecha": "2026-12-09",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Item 8.01: Otros eventos — revisar [Items: 7.01, 8.01, 9.01]",
-      "detalle": "8-K",
-      "empresa_sec": "Acrivon Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1781174/000119312526492133/acrv-20261209.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "7.01",
-          "8.01",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 7.01 Regulation FD Disclosure. On December 9, 2026, Acrivon Therapeutics, Inc. (the Company ) issued a press release announcing the matters described in Item 8.01 below. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K. The information in this Item 7.01, including Exhibit 99.1 furnished herewith, shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the Exchange Act ), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act except as expressly set forth by specific reference in such filing. Item 8.01 Other Events. On December 9, 2026, the Company announced that the ACR-368 Phase 2 study of subjects with serous endometrial cancer treated without OncoSignature patient responder selection did not meet the clinical requirement for advancement in the prespecified interim analysis. Company intends to disclose data mid-2027 for ACR-2316, a differentiated potential first-in-class WEE1/PKMYT1 inhibitor in Phase 2 dose expansion in solid tumors. Company will also potentially advance ACR-525, a Phase 2-ready, highly selective JAK1 inhibitor, in eosinophilic esophagitis. Item 9.01 Financial Statements and Exhibits. Exhibit Number Description 99.1 Press Release, dated December 9, 2026 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has d",
-        "nivel_ajustado": "azul",
-        "badge_ajustado": "🔵 INFO",
-        "resumen_ajustado": "Item 8.01: Otros eventos — revisar"
-      },
       "10q_detail": null,
       "prospecto_detail": null
     }

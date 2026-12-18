@@ -1,7 +1,7 @@
 {
   "version": "v9.3",
-  "generado": "17/12/2026 15:16",
-  "fecha": "2026-12-17",
+  "generado": "18/12/2026 15:11",
+  "fecha": "2026-12-18",
   "resumen": {
     "total_ensayos": 34,
     "prioridad_alta": 25,
@@ -1140,7 +1140,7 @@
           "study_completion_date": "2027-11-30",
           "study_completion_type": "ESTIMATED",
           "start_date": "2022-08-29",
-          "last_update_posted": "2026-12-14",
+          "last_update_posted": "2026-12-18",
           "conditions": [
             "Endometrial Adenocarcinoma"
           ],
@@ -1180,7 +1180,14 @@
           "ventana": "2027",
           "monitorizar": true,
           "peso_importancia": 8,
-          "cambios": [],
+          "cambios": [
+            {
+              "tipo": "last_update_posted",
+              "nivel": "azul",
+              "badge": "🔵",
+              "mensaje": "Última actualización: 2026-12-14 → 2026-12-18"
+            }
+          ],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -2567,7 +2574,14 @@
       "peso_importancia": 8,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [],
+      "cambios": [
+        {
+          "tipo": "last_update_posted",
+          "nivel": "azul",
+          "badge": "🔵",
+          "mensaje": "Última actualización: 2026-12-14 → 2026-12-18"
+        }
+      ],
       "url": "https://clinicaltrials.gov/study/NCT05548296"
     },
     {

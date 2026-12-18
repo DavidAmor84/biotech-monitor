@@ -1,63 +1,14 @@
 {
-  "generado": "17/12/2026 14:16 UTC",
+  "generado": "18/12/2026 13:47 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-14",
-  "hasta": "2026-12-17",
+  "desde": "2026-12-15",
+  "hasta": "2026-12-18",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
-      "noticias": [
-        {
-          "ticker": "SNDX",
-          "titulo": "Jefferies Downgrades Syndax Pharmaceuticals to Hold, Lowers Price Target to $10",
-          "resumen": "Jefferies  analyst Faisal Khurshid   downgrades Syndax Pharmaceuticals (NASDAQ:SNDX) from Buy to Hold and lowers the price target from $17 to $10.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 09:23 UTC",
-          "url": "https://finnhub.io/api/news?id=31398924176f303ca07831b09fe7518ef91fe40b1132cefc15ab6cc15c5e75a7",
-          "imagen": "",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "SNDX",
-          "titulo": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
-          "resumen": "U.S. futures rose, while Kestra Medical fell 14% after earnings; Mangoceuticals and several financial, tech and biotech stocks also declined premarket.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 09:02 UTC",
-          "url": "https://finnhub.io/api/news?id=41f13fc16e68bb609477f31fe26737bc1a45ad1a76ef2d295bf7f7973fec8e27",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/15/Section-Of-A-Financial-Newspaper-Titled-.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "SNDX",
-          "titulo": "Syndax Pharmaceuticals, Inc. (SNDX) ASH Investor Event: AML and GVHD Pipeline Progress - Slideshow",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "15 Dec 2026 00:02 UTC",
-          "url": "https://finnhub.io/api/news?id=217f016e415ceadcac0149003c74cf51544b5d5a22774fbb5a6568796df4da38",
-          "imagen": "",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "SNDX",
-          "titulo": "Syndax Pharmaceuticals, Inc. (SNDX) ASH Investor Event: AML and GVHD Pipeline Progress Transcript",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "14 Dec 2026 18:44 UTC",
-          "url": "https://finnhub.io/api/news?id=ca840766fc00f90971e0f5ba68f6f07fe961d1dd971f0269b17d149e1615e425",
-          "imagen": "",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 4
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "ARGX": {
       "nombre": "ARGX",
@@ -73,22 +24,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "ARGX",
-          "titulo": "Morgan Stanley Maintains Overweight on argenx, Lowers Price Target to $1140",
-          "resumen": "Morgan Stanley  analyst Sean Laaman   maintains argenx (NASDAQ:ARGX) with a Overweight and lowers the price target from $1250 to $1140.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 06:54 UTC",
-          "url": "https://finnhub.io/api/news?id=e75987a944b6f761976a454edbc1cb076da60d5d8baaeda05490ee310ac8ca46",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 1
     },
     "DYN": {
       "nombre": "DYN",
@@ -120,11 +59,11 @@
       "noticias": [
         {
           "ticker": "VKTX",
-          "titulo": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching",
-          "resumen": "Levin Capital estimated a 10% takeover probability and outlined conditions that could double those odds to 20%.",
+          "titulo": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+          "resumen": "Amgen and Viking Therapeutics might break the Eli Lilly and Novo Nordisk duopoly.",
           "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 01:58 UTC",
-          "url": "https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925",
+          "fecha": "17 Dec 2026 22:03 UTC",
+          "url": "https://finnhub.io/api/news?id=effcf01134ee8e9bbc749c280700f627e5b79851de56eb238d146ed6399d5990",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -132,23 +71,35 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "Viking Therapeutics Stock Nears 52-Week High After Sharp Rebound From Lows: What's Going On?",
-          "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) shares are climbing Monday, extending a rebound that has lifted the obesity drug developer about 70% off its 52-week low and pushed it within about 7% of its 52-week high.",
-          "fuente": "Benzinga",
-          "fecha": "14 Dec 2026 15:39 UTC",
-          "url": "https://finnhub.io/api/news?id=f6ce67dfa01687ce60482cc4ee97ceeecda7299dc464a04b25f2dced44bf330e",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/14/Viking-Therapeutics.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
+          "titulo": "Here's Why Viking Therapeutics, Inc. (VKTX) Gained But Lagged the Market Today",
+          "resumen": "In the most recent trading session, Viking Therapeutics, Inc. (VKTX) closed at $39.84, indicating a +1.76% shift from the previous trading day.",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 21:45 UTC",
+          "url": "https://finnhub.io/api/news?id=4d35ce51012884bb1f505baf77ec3f1673714d25856207a82ed6690d7d201760",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
+      "nivel": "azul",
       "total": 2
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
+        {
+          "ticker": "VRTX",
+          "titulo": "Editas to Receive $30M in BEAM Shares for Certain Cas9 Patent Rights",
+          "resumen": "EDIT is set to receive $30M in Beam shares for Cas9 patent rights, adding financial flexibility as its EDIT-401 program approaches clinical milestones.",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 14:48 UTC",
+          "url": "https://finnhub.io/api/news?id=05d62a272f12bc048a99eed11b596682f04d8aa4482fc280627f817074b67e49",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "VRTX",
           "titulo": "Bristol Myers Squibb vs. Vertex Pharmaceuticals: Which Healthcare Stock Is a Better Buy for 2027?",
@@ -172,93 +123,69 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "4 Profitable Biotech Stocks Worth Watching as 2027 Approaches",
-          "resumen": "VRTX, REGN, AMGN and ALNY stand out as 2027 approaches, supported by growing revenues, profitable operations and promising drug pipelines.",
-          "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 13:07 UTC",
-          "url": "https://finnhub.io/api/news?id=73683075e7f493db8b9c48d1b0ab3c513883ed949e01598ccf4b2ff9290a41a4",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Cathie Wood Just Bought $13 Million of CRISPR Therapeutics",
-          "resumen": "Key TakeawaysCathie Wood’s ARK Invest bought 333,808 shares of CRISPR Therapeutics on Dec. 14, worth about $13 million at that day’s close, all in its ARK Innovation ETF.",
-          "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 12:36 UTC",
-          "url": "https://finnhub.io/api/news?id=31fef8b2d9ae48e99b797ec88b97880543318291e61c5ba633fc9e8ef2a09b0f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Morgan Stanley Maintains Overweight on Vertex Pharmaceuticals, Raises Price Target to $664",
-          "resumen": "Morgan Stanley  analyst Terence Flynn   maintains Vertex Pharmaceuticals (NASDAQ:VRTX) with a Overweight and raises the price target from $660 to $664.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 12:03 UTC",
-          "url": "https://finnhub.io/api/news?id=130624f8f36f200b40356be11c944e9db4c855d12f6fdf0f3009777843b79597",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 3
     },
     "ALNY": {
       "nombre": "ALNY",
       "noticias": [
         {
           "ticker": "ALNY",
-          "titulo": "4 Profitable Biotech Stocks Worth Watching as 2027 Approaches",
-          "resumen": "VRTX, REGN, AMGN and ALNY stand out as 2027 approaches, supported by growing revenues, profitable operations and promising drug pipelines.",
+          "titulo": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+          "resumen": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
           "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 13:07 UTC",
-          "url": "https://finnhub.io/api/news?id=73683075e7f493db8b9c48d1b0ab3c513883ed949e01598ccf4b2ff9290a41a4",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam Reports Positive Phase 1 Results for Pexamsiran (ALN-6400) Supporting Development in Bleeding Disorders",
-          "resumen": "CAMBRIDGE, Mass., December 14, 2026--Alnylam Pharmaceuticals, Inc. (Nasdaq: ALNY), the leading RNAi therapeutics company, today presented positive Phase 1 results for ALN-6400, an investigational RNAi therapeutic designed to reduce hepatic plasminogen (PLG) production and thereby reduce fibrinolysis",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 20:45 UTC",
-          "url": "https://finnhub.io/api/news?id=1b8801ca0a1105d2df43211faf19f74320b07fda35a4158b38ee6c5d2658496f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-          "resumen": "Anthropic is set to join the Nasdaq-100 next week as part of a group that includes General Motors and Hilton, while CoreWeave is among the stocks being removed.",
-          "fuente": "Yahoo",
-          "fecha": "14 Dec 2026 17:07 UTC",
-          "url": "https://finnhub.io/api/news?id=7bd711ced6c00f9fa174770ee0fe9246e8aeeae2044496e0e669c482df4f16cd",
+          "fecha": "17 Dec 2026 21:16 UTC",
+          "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
-      "total": 3
+      "nivel": "azul",
+      "total": 1
     },
     "BEAM": {
       "nombre": "BEAM",
       "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
+          "resumen": "One of these stocks looks a lot less risky than the other.",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 22:35 UTC",
+          "url": "https://finnhub.io/api/news?id=43724aab1cf9053d2a44ca16964c10a54c655aed4b31e8ce65608be9d6a358dc",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "BEAM",
+          "titulo": "Editas to Receive $30M in BEAM Shares for Certain Cas9 Patent Rights",
+          "resumen": "EDIT is set to receive $30M in Beam shares for Cas9 patent rights, adding financial flexibility as its EDIT-401 program approaches clinical milestones.",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 14:48 UTC",
+          "url": "https://finnhub.io/api/news?id=05d62a272f12bc048a99eed11b596682f04d8aa4482fc280627f817074b67e49",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "BEAM",
+          "titulo": "Beam Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
+          "resumen": "CAMBRIDGE, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Beam Therapeutics Inc. (Nasdaq: BEAM), a biotechnology company developing precision genetic medicines through base editing, today announced that John Evans, chief executive officer of Beam, will present at the 45th Annual J.P. Morgan Healthcare Con",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 12:00 UTC",
+          "url": "https://finnhub.io/api/news?id=5d521074cfb95592d3bf2e3da4aebf1713869bd9d370e10d58be8c1d557ccc8c",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "BEAM",
           "titulo": "Editas Medicine Announces Beam Therapeutics’ Exercise of Cas9 Patent Option",
@@ -270,76 +197,21 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "BEAM",
-          "titulo": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
-          "resumen": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors disposed of positions amid broader market pessimism and the lac",
-          "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 01:49 UTC",
-          "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 4
     },
     "OCUL": {
       "nombre": "OCUL",
       "noticias": [
         {
           "ticker": "OCUL",
-          "titulo": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
-          "resumen": "U.S. stocks mixed; Cloudflare jumped on an $8.6B AI deal and raised guidance. Relay, Oracle and other stocks also posted strong gains.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 11:20 UTC",
-          "url": "https://finnhub.io/api/news?id=e52032d0f0ff1e6dfe2aec1ea0912fd7261212ecf72cb9f68c17a960f1d323a7",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/15/Display-Of-Stock-Market-Quotes.jpg?width=2048&height=1536",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "Stifel Initiates Coverage On Ocular Therapeutix with Buy Rating, Announces Price Target of $31",
-          "resumen": "Stifel  analyst Colleen Kusy   initiates coverage on Ocular Therapeutix (NASDAQ:OCUL) with a Buy rating and announces Price Target of $31.",
-          "fuente": "Benzinga",
-          "fecha": "15 Dec 2026 05:43 UTC",
-          "url": "https://finnhub.io/api/news?id=7e7a3ecc4b13c0607771d24a94aa8a6717fc5c0552b1dfd9883a1adc5e839241",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "OCUL",
-          "titulo": "Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track Designation",
-          "resumen": "Ocular Therapeutix (NASDAQ:OCUL) has begun a rolling submission of its application for AXPAXLI in wet macular degeneration, with Chief Executive Pravin U. Dugel saying the company’s discussions with the Food and Drug Administration have put it on an efficient path toward a potential approval. Speak",
+          "titulo": "Ocular Therapeutix Stock In Focus After Fast Track Nod For Wet AMD Drug",
+          "resumen": "Ocular Therapeutix reported that the FDA granted Fast Track status to AXPAXLI for wet AMD and that the firm has started a rolling New Drug Application submission relying on Phase 3 SOL-1 superiority data and a 505(b)(2) pathway. This Fast Track nod spotlights how central AXPAXLI has become to Ocular",
           "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 02:12 UTC",
-          "url": "https://finnhub.io/api/news?id=98316d80dda0c51b13eb3654963f276f64ac5158fdf0977a341ce794edf74c61",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 3
-    },
-    "CAI": {
-      "nombre": "CAI",
-      "noticias": [
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer",
-          "resumen": "Caris Life Sciences® (Caris), a leading next-generation AI TechBio company, today announced that the U.S. Food and Drug Administration (FDA) has approved an additional companion diagnostic (CDx) indication for MI Cancer Seek® to detect defined ALK fusion transcripts in non-small cell lung cancer (NS",
-          "fuente": "Yahoo",
-          "fecha": "15 Dec 2026 13:30 UTC",
-          "url": "https://finnhub.io/api/news?id=5152086039697d8566dd57e20c3f504aa0936f70e3d1d2f512c89658bc95d058",
+          "fecha": "18 Dec 2026 06:14 UTC",
+          "url": "https://finnhub.io/api/news?id=175f02f36ba673b3bf7ba8db5cf4c55891d8e66d9338686af8b51d648d8694d9",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -348,6 +220,49 @@
       ],
       "nivel": "rojo",
       "total": 1
+    },
+    "CAI": {
+      "nombre": "CAI",
+      "noticias": [
+        {
+          "ticker": "CAI",
+          "titulo": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+          "resumen": "Healthcare stocks rose late Thursday afternoon with the NYSE Healthcare Index climbing 0.5% and the",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 20:46 UTC",
+          "url": "https://finnhub.io/api/news?id=3f1bf0e5fca91970586b83297d67b410aad58dc2e98bc8be103d3b63890baff5",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
+          "titulo": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+          "resumen": "Healthcare stocks rose Thursday afternoon, with the NYSE Healthcare Index up 0.3% and the State Stre",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 18:44 UTC",
+          "url": "https://finnhub.io/api/news?id=a66750fd74edbcae26f660fd6fe7ca7903e8b4d8f2ebb131c889461e0e784242",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
+          "titulo": "Caris GPSai Identifies 70 Misdiagnosed Tumors in Study of Triple-Negative Breast Cancer Cases",
+          "resumen": "Caris Life Sciences® (NASDAQ: CAI), a leading TechBio company, today announced the publication of a study in npj Breast Cancer demonstrating that Caris GPSai®, the company's proprietary AI-powered tissue-of-origin prediction platform, helped identify non-breast origins among tumors initially diagnos",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 13:30 UTC",
+          "url": "https://finnhub.io/api/news?id=62c7f47a982f3630a63d7071b18b2835634a6ed744eaa63643376d616420d6b0",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 3
     },
     "GPCR": {
       "nombre": "GPCR",
@@ -443,13 +358,38 @@
     },
     "ACRV": {
       "nombre": "ACRV",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "ACRV",
+          "titulo": "Maxim Group Downgrades Acrivon Therapeutics to Hold",
+          "resumen": "Maxim Group  analyst Michael Okunewitch   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Buy to Hold.",
+          "fuente": "Benzinga",
+          "fecha": "16 Dec 2026 10:42 UTC",
+          "url": "https://finnhub.io/api/news?id=323ca3afe98abf78436eef091ca58d75374e2f8ca2624302261f58a91dd4cf8e",
+          "imagen": "",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "TARA": {
       "nombre": "TARA",
       "noticias": [
+        {
+          "ticker": "TARA",
+          "titulo": "12 Health Care Stocks Moving In Thursday's Pre-Market Session",
+          "resumen": "Gainers\n\nAutonomix Medical (NASDAQ:AMIX) stock moved upwards by 28.2% to $1.34 during Thursday&#39;s pre-market session. The company&#39;s market cap stands at $2.1 million. \nModerna (NASDAQ:MRNA) stock rose 28.1% to",
+          "fuente": "Benzinga",
+          "fecha": "17 Dec 2026 08:05 UTC",
+          "url": "https://finnhub.io/api/news?id=15e64eee03ea80afa18858201892715424ba93ba5d4245dc45e480fc476e985e",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_2.jpg?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "TARA",
           "titulo": "Protara Announces Pricing of $75 Million Public Offering",
@@ -461,6 +401,18 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
+        },
+        {
+          "ticker": "TARA",
+          "titulo": "Protara Therapeutics (TARA) Stock Slides 20% Overnight: What You Should Know",
+          "resumen": "Protara Therapeutics stock plunges overnight, drawing attention to TARA shares, biotechnology markets, and investor trading activity.",
+          "fuente": "Benzinga",
+          "fecha": "17 Dec 2026 02:42 UTC",
+          "url": "https://finnhub.io/api/news?id=67ab8a0cee2190d626f21265aa300e4e117d8d425b8814f3e4ff96fbd729cba0",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/17/Red-Glowing-Candlestick-Chart-On-Dark-Ba.jpg?width=2048&height=1536",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
         },
         {
           "ticker": "TARA",
@@ -485,30 +437,6 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "TARA",
-          "titulo": "Protara Announces Proposed Public Offering",
-          "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced that it has commenced an underwritten public offering of",
-          "fuente": "Yahoo",
-          "fecha": "16 Dec 2026 21:01 UTC",
-          "url": "https://finnhub.io/api/news?id=a4248f241539f801f40342cd832dd1445a5c2591840a6baff4cbdedf1a6a747b",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "TARA",
-          "titulo": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
-          "resumen": "Gainers\n\nMira Pharmaceuticals (NASDAQ:MIRA) shares increased by 17.4% to $0.12 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $5.5 million. \nCosmos Health (NASDAQ:COSM)",
-          "fuente": "Benzinga",
-          "fecha": "16 Dec 2026 17:05 UTC",
-          "url": "https://finnhub.io/api/news?id=8a76c2e5bf3db3a417c89e7bf7c846a0a81148959e0e32d81c226ff6324484ff",
-          "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_4.jpg?width=2048&height=1536",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
@@ -516,9 +444,22 @@
     },
     "SENS": {
       "nombre": "SENS",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "SENS",
+          "titulo": "Senseonics Holdings, Inc. to Participate in the J.P. Morgan 2027 Healthcare Conference",
+          "resumen": "GERMANTOWN, Md., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Senseonics Holdings, Inc. (NASDAQ: SENS), a diabetes company redefining continuous glucose monitoring (CGM) with long-term implantable sensing technology, today announced that management will present at the J.P. Morgan 2027 Healthcare Conference in ",
+          "fuente": "Yahoo",
+          "fecha": "17 Dec 2026 21:05 UTC",
+          "url": "https://finnhub.io/api/news?id=fabb76e6a7620601e2c179851f69e08728b0d2c13c20e1c5cfc2f73c2404338a",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "INSM": {
       "nombre": "INSM",
@@ -534,175 +475,19 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "INSM",
-          "titulo": "Tracking Baker Brothers Portfolio - Q3 2026 Update",
-          "resumen": "Baker Brothers' 13F portfolio rose to $21.04B in Q3 2026, with Incyte and BeOne Medicines at approximately 18% and 15% of assets.",
-          "fuente": "SeekingAlpha",
-          "fecha": "14 Dec 2026 19:53 UTC",
-          "url": "https://finnhub.io/api/news?id=185a1e84c0e63f5f154916a313dcf398c666a3da251764da8819f80658506d27",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1160060870/image_1160060870.jpg?io=getty-c-og",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "azul",
-      "total": 2
+      "total": 1
     }
   },
   "resumen": {
-    "total_noticias": 36,
-    "tickers_con_noticias": 13,
-    "alertas_urgentes": 11,
-    "sin_noticias": 4
+    "total_noticias": 30,
+    "tickers_con_noticias": 14,
+    "alertas_urgentes": 7,
+    "sin_noticias": 3
   },
   "todas_noticias": [
-    {
-      "ticker": "VKTX",
-      "titulo": "Viking Therapeutics Stock Nears 52-Week High After Sharp Rebound From Lows: What's Going On?",
-      "resumen": "Viking Therapeutics Inc. (NASDAQ:VKTX) shares are climbing Monday, extending a rebound that has lifted the obesity drug developer about 70% off its 52-week low and pushed it within about 7% of its 52-week high.",
-      "fuente": "Benzinga",
-      "fecha": "14 Dec 2026 15:39 UTC",
-      "url": "https://finnhub.io/api/news?id=f6ce67dfa01687ce60482cc4ee97ceeecda7299dc464a04b25f2dced44bf330e",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/14/Viking-Therapeutics.jpg?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Syndax Pharmaceuticals, Inc. (SNDX) ASH Investor Event: AML and GVHD Pipeline Progress Transcript",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "14 Dec 2026 18:44 UTC",
-      "url": "https://finnhub.io/api/news?id=ca840766fc00f90971e0f5ba68f6f07fe961d1dd971f0269b17d149e1615e425",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "ALNY",
-      "titulo": "Alnylam Reports Positive Phase 1 Results for Pexamsiran (ALN-6400) Supporting Development in Bleeding Disorders",
-      "resumen": "CAMBRIDGE, Mass., December 14, 2026--Alnylam Pharmaceuticals, Inc. (Nasdaq: ALNY), the leading RNAi therapeutics company, today presented positive Phase 1 results for ALN-6400, an investigational RNAi therapeutic designed to reduce hepatic plasminogen (PLG) production and thereby reduce fibrinolysis",
-      "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 20:45 UTC",
-      "url": "https://finnhub.io/api/news?id=1b8801ca0a1105d2df43211faf19f74320b07fda35a4158b38ee6c5d2658496f",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Syndax Pharmaceuticals, Inc. (SNDX) ASH Investor Event: AML and GVHD Pipeline Progress - Slideshow",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "15 Dec 2026 00:02 UTC",
-      "url": "https://finnhub.io/api/news?id=217f016e415ceadcac0149003c74cf51544b5d5a22774fbb5a6568796df4da38",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "BEAM",
-      "titulo": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
-      "resumen": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors disposed of positions amid broader market pessimism and the lac",
-      "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 01:49 UTC",
-      "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Ocular Therapeutix Starts AXPAXLI FDA Submission After Fast Track Designation",
-      "resumen": "Ocular Therapeutix (NASDAQ:OCUL) has begun a rolling submission of its application for AXPAXLI in wet macular degeneration, with Chief Executive Pravin U. Dugel saying the company’s discussions with the Food and Drug Administration have put it on an efficient path toward a potential approval. Speak",
-      "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 02:12 UTC",
-      "url": "https://finnhub.io/api/news?id=98316d80dda0c51b13eb3654963f276f64ac5158fdf0977a341ce794edf74c61",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
-      "resumen": "U.S. futures rose, while Kestra Medical fell 14% after earnings; Mangoceuticals and several financial, tech and biotech stocks also declined premarket.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 09:02 UTC",
-      "url": "https://finnhub.io/api/news?id=41f13fc16e68bb609477f31fe26737bc1a45ad1a76ef2d295bf7f7973fec8e27",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/15/Section-Of-A-Financial-Newspaper-Titled-.jpg?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Jefferies Downgrades Syndax Pharmaceuticals to Hold, Lowers Price Target to $10",
-      "resumen": "Jefferies  analyst Faisal Khurshid   downgrades Syndax Pharmaceuticals (NASDAQ:SNDX) from Buy to Hold and lowers the price target from $17 to $10.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 09:23 UTC",
-      "url": "https://finnhub.io/api/news?id=31398924176f303ca07831b09fe7518ef91fe40b1132cefc15ab6cc15c5e75a7",
-      "imagen": "",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "OCUL",
-      "titulo": "Cloudflare, Relay Therapeutics, Oracle And Other Big Stocks Moving Higher On Tuesday",
-      "resumen": "U.S. stocks mixed; Cloudflare jumped on an $8.6B AI deal and raised guidance. Relay, Oracle and other stocks also posted strong gains.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 11:20 UTC",
-      "url": "https://finnhub.io/api/news?id=e52032d0f0ff1e6dfe2aec1ea0912fd7261212ecf72cb9f68c17a960f1d323a7",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/15/Display-Of-Stock-Market-Quotes.jpg?width=2048&height=1536",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "4 Profitable Biotech Stocks Worth Watching as 2027 Approaches",
-      "resumen": "VRTX, REGN, AMGN and ALNY stand out as 2027 approaches, supported by growing revenues, profitable operations and promising drug pipelines.",
-      "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 13:07 UTC",
-      "url": "https://finnhub.io/api/news?id=73683075e7f493db8b9c48d1b0ab3c513883ed949e01598ccf4b2ff9290a41a4",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "ALNY",
-      "titulo": "4 Profitable Biotech Stocks Worth Watching as 2027 Approaches",
-      "resumen": "VRTX, REGN, AMGN and ALNY stand out as 2027 approaches, supported by growing revenues, profitable operations and promising drug pipelines.",
-      "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 13:07 UTC",
-      "url": "https://finnhub.io/api/news?id=73683075e7f493db8b9c48d1b0ab3c513883ed949e01598ccf4b2ff9290a41a4",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences Receives FDA Approval for RNA-based ALK Fusion Companion Diagnostic Indication in Non-Small Cell Lung Cancer",
-      "resumen": "Caris Life Sciences® (Caris), a leading next-generation AI TechBio company, today announced that the U.S. Food and Drug Administration (FDA) has approved an additional companion diagnostic (CDx) indication for MI Cancer Seek® to detect defined ALK fusion transcripts in non-small cell lung cancer (NS",
-      "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 13:30 UTC",
-      "url": "https://finnhub.io/api/news?id=5152086039697d8566dd57e20c3f504aa0936f70e3d1d2f512c89658bc95d058",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "ABVX",
       "titulo": "The Zacks Analyst Blog Highlights Abivax, Relmada Therapeutics and Gossamer Bio",
@@ -764,18 +549,6 @@
       "badge": "🔴"
     },
     {
-      "ticker": "TARA",
-      "titulo": "Protara Announces Proposed Public Offering",
-      "resumen": "NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced that it has commenced an underwritten public offering of",
-      "fuente": "Yahoo",
-      "fecha": "16 Dec 2026 21:01 UTC",
-      "url": "https://finnhub.io/api/news?id=a4248f241539f801f40342cd832dd1445a5c2591840a6baff4cbdedf1a6a747b",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
       "ticker": "DYN",
       "titulo": "Dyne Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
       "resumen": "WALTHAM, Mass., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Dyne Therapeutics, Inc. (Nasdaq: DYN), a clinical-stage company focused on delivering functional improvement for people living with genetically driven neuromuscular diseases, today announced that it has granted inducement equity awards to 17 newly hi",
@@ -812,88 +585,40 @@
       "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-      "resumen": "Anthropic is set to join the Nasdaq-100 next week as part of a group that includes General Motors and Hilton, while CoreWeave is among the stocks being removed.",
+      "ticker": "VRTX",
+      "titulo": "Editas to Receive $30M in BEAM Shares for Certain Cas9 Patent Rights",
+      "resumen": "EDIT is set to receive $30M in Beam shares for Cas9 patent rights, adding financial flexibility as its EDIT-401 program approaches clinical milestones.",
       "fuente": "Yahoo",
-      "fecha": "14 Dec 2026 17:07 UTC",
-      "url": "https://finnhub.io/api/news?id=7bd711ced6c00f9fa174770ee0fe9246e8aeeae2044496e0e669c482df4f16cd",
+      "fecha": "17 Dec 2026 14:48 UTC",
+      "url": "https://finnhub.io/api/news?id=05d62a272f12bc048a99eed11b596682f04d8aa4482fc280627f817074b67e49",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "INSM",
-      "titulo": "Tracking Baker Brothers Portfolio - Q3 2026 Update",
-      "resumen": "Baker Brothers' 13F portfolio rose to $21.04B in Q3 2026, with Incyte and BeOne Medicines at approximately 18% and 15% of assets.",
-      "fuente": "SeekingAlpha",
-      "fecha": "14 Dec 2026 19:53 UTC",
-      "url": "https://finnhub.io/api/news?id=185a1e84c0e63f5f154916a313dcf398c666a3da251764da8819f80658506d27",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1160060870/image_1160060870.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching",
-      "resumen": "Levin Capital estimated a 10% takeover probability and outlined conditions that could double those odds to 20%.",
+      "ticker": "BEAM",
+      "titulo": "Editas to Receive $30M in BEAM Shares for Certain Cas9 Patent Rights",
+      "resumen": "EDIT is set to receive $30M in Beam shares for Cas9 patent rights, adding financial flexibility as its EDIT-401 program approaches clinical milestones.",
       "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 01:58 UTC",
-      "url": "https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925",
+      "fecha": "17 Dec 2026 14:48 UTC",
+      "url": "https://finnhub.io/api/news?id=05d62a272f12bc048a99eed11b596682f04d8aa4482fc280627f817074b67e49",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "OCUL",
-      "titulo": "Stifel Initiates Coverage On Ocular Therapeutix with Buy Rating, Announces Price Target of $31",
-      "resumen": "Stifel  analyst Colleen Kusy   initiates coverage on Ocular Therapeutix (NASDAQ:OCUL) with a Buy rating and announces Price Target of $31.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 05:43 UTC",
-      "url": "https://finnhub.io/api/news?id=7e7a3ecc4b13c0607771d24a94aa8a6717fc5c0552b1dfd9883a1adc5e839241",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ARGX",
-      "titulo": "Morgan Stanley Maintains Overweight on argenx, Lowers Price Target to $1140",
-      "resumen": "Morgan Stanley  analyst Sean Laaman   maintains argenx (NASDAQ:ARGX) with a Overweight and lowers the price target from $1250 to $1140.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 06:54 UTC",
-      "url": "https://finnhub.io/api/news?id=e75987a944b6f761976a454edbc1cb076da60d5d8baaeda05490ee310ac8ca46",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Morgan Stanley Maintains Overweight on Vertex Pharmaceuticals, Raises Price Target to $664",
-      "resumen": "Morgan Stanley  analyst Terence Flynn   maintains Vertex Pharmaceuticals (NASDAQ:VRTX) with a Overweight and raises the price target from $660 to $664.",
-      "fuente": "Benzinga",
-      "fecha": "15 Dec 2026 12:03 UTC",
-      "url": "https://finnhub.io/api/news?id=130624f8f36f200b40356be11c944e9db4c855d12f6fdf0f3009777843b79597",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Cathie Wood Just Bought $13 Million of CRISPR Therapeutics",
-      "resumen": "Key TakeawaysCathie Wood’s ARK Invest bought 333,808 shares of CRISPR Therapeutics on Dec. 14, worth about $13 million at that day’s close, all in its ARK Innovation ETF.",
+      "titulo": "Ocular Therapeutix Stock In Focus After Fast Track Nod For Wet AMD Drug",
+      "resumen": "Ocular Therapeutix reported that the FDA granted Fast Track status to AXPAXLI for wet AMD and that the firm has started a rolling New Drug Application submission relying on Phase 3 SOL-1 superiority data and a 505(b)(2) pathway. This Fast Track nod spotlights how central AXPAXLI has become to Ocular",
       "fuente": "Yahoo",
-      "fecha": "15 Dec 2026 12:36 UTC",
-      "url": "https://finnhub.io/api/news?id=31fef8b2d9ae48e99b797ec88b97880543318291e61c5ba633fc9e8ef2a09b0f",
+      "fecha": "18 Dec 2026 06:14 UTC",
+      "url": "https://finnhub.io/api/news?id=175f02f36ba673b3bf7ba8db5cf4c55891d8e66d9338686af8b51d648d8694d9",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ABVX",
@@ -915,6 +640,18 @@
       "fecha": "16 Dec 2026 02:11 UTC",
       "url": "https://finnhub.io/api/news?id=3f113e7cff68f646fd9651889a346ae56e671b9cd2a0bcb5bead2c37da097154",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ACRV",
+      "titulo": "Maxim Group Downgrades Acrivon Therapeutics to Hold",
+      "resumen": "Maxim Group  analyst Michael Okunewitch   downgrades Acrivon Therapeutics (NASDAQ:ACRV) from Buy to Hold.",
+      "fuente": "Benzinga",
+      "fecha": "16 Dec 2026 10:42 UTC",
+      "url": "https://finnhub.io/api/news?id=323ca3afe98abf78436eef091ca58d75374e2f8ca2624302261f58a91dd4cf8e",
+      "imagen": "",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
@@ -945,18 +682,6 @@
     },
     {
       "ticker": "TARA",
-      "titulo": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
-      "resumen": "Gainers\n\nMira Pharmaceuticals (NASDAQ:MIRA) shares increased by 17.4% to $0.12 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $5.5 million. \nCosmos Health (NASDAQ:COSM)",
-      "fuente": "Benzinga",
-      "fecha": "16 Dec 2026 17:05 UTC",
-      "url": "https://finnhub.io/api/news?id=8a76c2e5bf3db3a417c89e7bf7c846a0a81148959e0e32d81c226ff6324484ff",
-      "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_4.jpg?width=2048&height=1536",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "TARA",
       "titulo": "After-Hours Stock Movers: Largest Gainers and Losers From Today's Session",
       "resumen": "ZNB led after-hours gainers, rising 43.64%, while DRMA led losers, falling 79.05%, among US stocks with the largest postmarket moves.",
       "fuente": "ChartMill",
@@ -980,6 +705,30 @@
       "badge": "🔵"
     },
     {
+      "ticker": "TARA",
+      "titulo": "Protara Therapeutics (TARA) Stock Slides 20% Overnight: What You Should Know",
+      "resumen": "Protara Therapeutics stock plunges overnight, drawing attention to TARA shares, biotechnology markets, and investor trading activity.",
+      "fuente": "Benzinga",
+      "fecha": "17 Dec 2026 02:42 UTC",
+      "url": "https://finnhub.io/api/news?id=67ab8a0cee2190d626f21265aa300e4e117d8d425b8814f3e4ff96fbd729cba0",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/17/Red-Glowing-Candlestick-Chart-On-Dark-Ba.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "TARA",
+      "titulo": "12 Health Care Stocks Moving In Thursday's Pre-Market Session",
+      "resumen": "Gainers\n\nAutonomix Medical (NASDAQ:AMIX) stock moved upwards by 28.2% to $1.34 during Thursday&#39;s pre-market session. The company&#39;s market cap stands at $2.1 million. \nModerna (NASDAQ:MRNA) stock rose 28.1% to",
+      "fuente": "Benzinga",
+      "fecha": "17 Dec 2026 08:05 UTC",
+      "url": "https://finnhub.io/api/news?id=15e64eee03ea80afa18858201892715424ba93ba5d4245dc45e480fc476e985e",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2025/11/06/movers_2.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
       "ticker": "INSM",
       "titulo": "Top 3 Health Care Stocks That Are Ticking Portfolio Bombs",
       "resumen": "Alkermes, Xenon and Insmed show overbought RSI readings of 89, 88.6 and 78.8 after strong gains and major healthcare news.",
@@ -987,6 +736,114 @@
       "fecha": "17 Dec 2026 09:47 UTC",
       "url": "https://finnhub.io/api/news?id=7139e1b034dc6aa6e35fb8c89c5900660fffeed90876d8b0ff1915961a296a79",
       "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/17/Healthcare-stocks.jpg?width=2048&height=1536",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Beam Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
+      "resumen": "CAMBRIDGE, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Beam Therapeutics Inc. (Nasdaq: BEAM), a biotechnology company developing precision genetic medicines through base editing, today announced that John Evans, chief executive officer of Beam, will present at the 45th Annual J.P. Morgan Healthcare Con",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 12:00 UTC",
+      "url": "https://finnhub.io/api/news?id=5d521074cfb95592d3bf2e3da4aebf1713869bd9d370e10d58be8c1d557ccc8c",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Caris GPSai Identifies 70 Misdiagnosed Tumors in Study of Triple-Negative Breast Cancer Cases",
+      "resumen": "Caris Life Sciences® (NASDAQ: CAI), a leading TechBio company, today announced the publication of a study in npj Breast Cancer demonstrating that Caris GPSai®, the company's proprietary AI-powered tissue-of-origin prediction platform, helped identify non-breast origins among tumors initially diagnos",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 13:30 UTC",
+      "url": "https://finnhub.io/api/news?id=62c7f47a982f3630a63d7071b18b2835634a6ed744eaa63643376d616420d6b0",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+      "resumen": "Healthcare stocks rose Thursday afternoon, with the NYSE Healthcare Index up 0.3% and the State Stre",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 18:44 UTC",
+      "url": "https://finnhub.io/api/news?id=a66750fd74edbcae26f660fd6fe7ca7903e8b4d8f2ebb131c889461e0e784242",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+      "resumen": "Healthcare stocks rose late Thursday afternoon with the NYSE Healthcare Index climbing 0.5% and the",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 20:46 UTC",
+      "url": "https://finnhub.io/api/news?id=3f1bf0e5fca91970586b83297d67b410aad58dc2e98bc8be103d3b63890baff5",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "SENS",
+      "titulo": "Senseonics Holdings, Inc. to Participate in the J.P. Morgan 2027 Healthcare Conference",
+      "resumen": "GERMANTOWN, Md., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Senseonics Holdings, Inc. (NASDAQ: SENS), a diabetes company redefining continuous glucose monitoring (CGM) with long-term implantable sensing technology, today announced that management will present at the J.P. Morgan 2027 Healthcare Conference in ",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 21:05 UTC",
+      "url": "https://finnhub.io/api/news?id=fabb76e6a7620601e2c179851f69e08728b0d2c13c20e1c5cfc2f73c2404338a",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+      "resumen": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 21:16 UTC",
+      "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Here's Why Viking Therapeutics, Inc. (VKTX) Gained But Lagged the Market Today",
+      "resumen": "In the most recent trading session, Viking Therapeutics, Inc. (VKTX) closed at $39.84, indicating a +1.76% shift from the previous trading day.",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 21:45 UTC",
+      "url": "https://finnhub.io/api/news?id=4d35ce51012884bb1f505baf77ec3f1673714d25856207a82ed6690d7d201760",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+      "resumen": "Amgen and Viking Therapeutics might break the Eli Lilly and Novo Nordisk duopoly.",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 22:03 UTC",
+      "url": "https://finnhub.io/api/news?id=effcf01134ee8e9bbc749c280700f627e5b79851de56eb238d146ed6399d5990",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
+      "resumen": "One of these stocks looks a lot less risky than the other.",
+      "fuente": "Yahoo",
+      "fecha": "17 Dec 2026 22:35 UTC",
+      "url": "https://finnhub.io/api/news?id=43724aab1cf9053d2a44ca16964c10a54c655aed4b31e8ce65608be9d6a358dc",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

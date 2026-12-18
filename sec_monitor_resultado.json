@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "17/12/2026 13:59",
+  "generado": "18/12/2026 13:39",
   "periodo_dias": 7,
-  "desde": "2026-12-10",
-  "hasta": "2026-12-17",
+  "desde": "2026-12-11",
+  "hasta": "2026-12-18",
   "resumen": {
-    "total_filings": 3,
-    "alertas_rojas": 1,
+    "total_filings": 8,
+    "alertas_rojas": 2,
     "alertas_verdes": 1,
-    "alertas_amarillas": 0,
-    "alertas_azules": 1,
-    "sin_novedad": 14
+    "alertas_amarillas": 3,
+    "alertas_azules": 2,
+    "sin_novedad": 12
   },
   "tickers": {
     "SNDX": {
@@ -101,9 +101,60 @@
       "cik": "0000875320",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "4",
+          "fecha": "2026-12-17",
+          "nivel": "azul",
+          "badge": "🔵 INFO",
+          "resumen": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos",
+          "detalle": "FORM 4",
+          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/xslF345X06/wk-form4_1797542035.xml",
+          "form4_detail": {
+            "insider_nombre": "LEIDEN JEFFREY M",
+            "insider_cargo": "Director / Executive Chairman",
+            "transaccion_codigo": "A",
+            "transaccion_tipo": "Concesión",
+            "transaccion_acciones": "11232",
+            "transaccion_precio": "0",
+            "transaccion_fecha": "2026-12-15",
+            "acciones_post": "46029",
+            "footnotes": "Restricted stock unit award that fully vested upon grant.",
+            "es_rutinaria": true,
+            "resumen_detail": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
+        {
+          "form": "8-K",
+          "fecha": "2026-12-17",
+          "nivel": "amarillo",
+          "badge": "🟡 MEDIA",
+          "resumen": "8-K — Posible financiación/dilución: pipe [Items: 5.02, 9.01]",
+          "detalle": "8-K",
+          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
+          "form4_detail": null,
+          "8k_detail": {
+            "items_detectados": [
+              "5.02",
+              "9.01"
+            ],
+            "clasificacion_item": null,
+            "extracto": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 15, 2026, the Board of Directors (the Board ) of Vertex Pharmaceuticals Incorporated (the Company ), upon the recommendation of the Management Development and Compensation Committee of the Board, granted special equity awards to Dr. Reshma Kewalramani, our Chief Executive Officer and President, and Dr. Jeffrey Leiden, our Executive Chairman. These special equity awards are intended to link a more significant portion of each executive s compensation to the achievement of ambitious long-term strategic milestones and the creation of shareholder value. Dr. Kewalramani has been instrumental in the growth of the Company since she became Chief Executive Officer in 2020, and her continued leadership is essential as the Company advances its pipeline and expands its commercial portfolio. Dr. Leiden has been integral as Executive Chairman since 2020, having previously served as the Chief Executive Officer. Dr. Leiden continues to lead the Board and at Dr. Kewalramani s request, focus on business development and several strategic pipeline programs. In addition to the special equity awards, on December 15, 2026, the Company and Dr. Leiden entered into an Amended and Restated Employment Agreement that extends the term of his employment until March 31, 2030. The Board believes that, as physician-scientists with proven track records of business leadership, Dr. Kewalramani and Dr. Leiden are best positioned to continue in th",
+            "nivel_ajustado": "amarillo",
+            "badge_ajustado": "🟡 MEDIA",
+            "resumen_ajustado": "8-K — Posible financiación/dilución: pipe"
+          },
+          "10q_detail": null,
+          "prospecto_detail": null
+        }
+      ],
+      "nivel": "amarillo",
+      "badge": "🟡",
       "error": null
     },
     "ALNY": {
@@ -124,6 +175,32 @@
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
       "filings": [
+        {
+          "form": "4",
+          "fecha": "2026-12-18",
+          "nivel": "amarillo",
+          "badge": "🟡 MEDIA",
+          "resumen": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070",
+          "detalle": "4",
+          "empresa_sec": "Beam Therapeutics Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526502178/xslF345X06/ownership.xml",
+          "form4_detail": {
+            "insider_nombre": "FMR LLC",
+            "insider_cargo": null,
+            "transaccion_codigo": "S",
+            "transaccion_tipo": "Venta",
+            "transaccion_acciones": "185161",
+            "transaccion_precio": "26.68",
+            "transaccion_fecha": "2026-12-16",
+            "acciones_post": "656070",
+            "footnotes": null,
+            "es_rutinaria": false,
+            "resumen_detail": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        },
         {
           "form": "8-K",
           "fecha": "2026-12-16",
@@ -180,9 +257,36 @@
       "cik": "0001888886",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [],
-      "nivel": "ok",
-      "badge": "✅",
+      "filings": [
+        {
+          "form": "4",
+          "fecha": "2026-12-18",
+          "nivel": "amarillo",
+          "badge": "🟡 MEDIA",
+          "resumen": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532",
+          "detalle": "4",
+          "empresa_sec": "Structure Therapeutics Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1888886/000119312526502180/xslF345X06/ownership.xml",
+          "form4_detail": {
+            "insider_nombre": "FMR LLC",
+            "insider_cargo": null,
+            "transaccion_codigo": "S",
+            "transaccion_tipo": "Venta",
+            "transaccion_acciones": "108026",
+            "transaccion_precio": "21.06",
+            "transaccion_fecha": "2026-12-16",
+            "acciones_post": "1407532",
+            "footnotes": "Reported securities are represented by American Depositary Shares, each of which represents three Ordinary Shares of the Issuer.",
+            "es_rutinaria": false,
+            "resumen_detail": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532"
+          },
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": null
+        }
+      ],
+      "nivel": "amarillo",
+      "badge": "🟡",
       "error": null
     },
     "ABVX": {
@@ -225,6 +329,25 @@
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
       "filings": [
+        {
+          "form": "424B5",
+          "fecha": "2026-12-18",
+          "nivel": "rojo",
+          "badge": "🔴 ALTA",
+          "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+          "detalle": "PROSPECTUS SUPPLEMENT",
+          "empresa_sec": "Protara Therapeutics, Inc.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
+          "form4_detail": null,
+          "8k_detail": null,
+          "10q_detail": null,
+          "prospecto_detail": {
+            "importe_mm": 300000000.0,
+            "tipo_oferta": "ATM (At-The-Market)",
+            "riesgo_dilucion": "🔴 ALTO",
+            "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+          }
+        },
         {
           "form": "424B5",
           "fecha": "2026-12-16",
@@ -281,6 +404,27 @@
   },
   "alertas_criticas": [
     {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "424B5",
+      "fecha": "2026-12-18",
+      "nivel": "rojo",
+      "badge": "🔴 ALTA",
+      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+      "detalle": "PROSPECTUS SUPPLEMENT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
+      "form4_detail": null,
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": {
+        "importe_mm": 300000000.0,
+        "tipo_oferta": "ATM (At-The-Market)",
+        "riesgo_dilucion": "🔴 ALTO",
+        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+      }
+    },
+    {
       "ticker": "BEAM",
       "nombre": "Beam Therapeutics Inc.",
       "form": "8-K",
@@ -328,6 +472,137 @@
     }
   ],
   "todos_filings": [
+    {
+      "ticker": "BEAM",
+      "nombre": "Beam Therapeutics Inc.",
+      "form": "4",
+      "fecha": "2026-12-18",
+      "nivel": "amarillo",
+      "badge": "🟡 MEDIA",
+      "resumen": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070",
+      "detalle": "4",
+      "empresa_sec": "Beam Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526502178/xslF345X06/ownership.xml",
+      "form4_detail": {
+        "insider_nombre": "FMR LLC",
+        "insider_cargo": null,
+        "transaccion_codigo": "S",
+        "transaccion_tipo": "Venta",
+        "transaccion_acciones": "185161",
+        "transaccion_precio": "26.68",
+        "transaccion_fecha": "2026-12-16",
+        "acciones_post": "656070",
+        "footnotes": null,
+        "es_rutinaria": false,
+        "resumen_detail": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "GPCR",
+      "nombre": "Structure Therapeutics Inc.",
+      "form": "4",
+      "fecha": "2026-12-18",
+      "nivel": "amarillo",
+      "badge": "🟡 MEDIA",
+      "resumen": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532",
+      "detalle": "4",
+      "empresa_sec": "Structure Therapeutics Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000119312526502180/xslF345X06/ownership.xml",
+      "form4_detail": {
+        "insider_nombre": "FMR LLC",
+        "insider_cargo": null,
+        "transaccion_codigo": "S",
+        "transaccion_tipo": "Venta",
+        "transaccion_acciones": "108026",
+        "transaccion_precio": "21.06",
+        "transaccion_fecha": "2026-12-16",
+        "acciones_post": "1407532",
+        "footnotes": "Reported securities are represented by American Depositary Shares, each of which represents three Ordinary Shares of the Issuer.",
+        "es_rutinaria": false,
+        "resumen_detail": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "TARA",
+      "nombre": "Protara Therapeutics, Inc.",
+      "form": "424B5",
+      "fecha": "2026-12-18",
+      "nivel": "rojo",
+      "badge": "🔴 ALTA",
+      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
+      "detalle": "PROSPECTUS SUPPLEMENT",
+      "empresa_sec": "Protara Therapeutics, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
+      "form4_detail": null,
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": {
+        "importe_mm": 300000000.0,
+        "tipo_oferta": "ATM (At-The-Market)",
+        "riesgo_dilucion": "🔴 ALTO",
+        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
+      }
+    },
+    {
+      "ticker": "VRTX",
+      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
+      "form": "4",
+      "fecha": "2026-12-17",
+      "nivel": "azul",
+      "badge": "🔵 INFO",
+      "resumen": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos",
+      "detalle": "FORM 4",
+      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/xslF345X06/wk-form4_1797542035.xml",
+      "form4_detail": {
+        "insider_nombre": "LEIDEN JEFFREY M",
+        "insider_cargo": "Director / Executive Chairman",
+        "transaccion_codigo": "A",
+        "transaccion_tipo": "Concesión",
+        "transaccion_acciones": "11232",
+        "transaccion_precio": "0",
+        "transaccion_fecha": "2026-12-15",
+        "acciones_post": "46029",
+        "footnotes": "Restricted stock unit award that fully vested upon grant.",
+        "es_rutinaria": true,
+        "resumen_detail": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos"
+      },
+      "8k_detail": null,
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
+    {
+      "ticker": "VRTX",
+      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
+      "form": "8-K",
+      "fecha": "2026-12-17",
+      "nivel": "amarillo",
+      "badge": "🟡 MEDIA",
+      "resumen": "8-K — Posible financiación/dilución: pipe [Items: 5.02, 9.01]",
+      "detalle": "8-K",
+      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
+      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
+      "form4_detail": null,
+      "8k_detail": {
+        "items_detectados": [
+          "5.02",
+          "9.01"
+        ],
+        "clasificacion_item": null,
+        "extracto": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 15, 2026, the Board of Directors (the Board ) of Vertex Pharmaceuticals Incorporated (the Company ), upon the recommendation of the Management Development and Compensation Committee of the Board, granted special equity awards to Dr. Reshma Kewalramani, our Chief Executive Officer and President, and Dr. Jeffrey Leiden, our Executive Chairman. These special equity awards are intended to link a more significant portion of each executive s compensation to the achievement of ambitious long-term strategic milestones and the creation of shareholder value. Dr. Kewalramani has been instrumental in the growth of the Company since she became Chief Executive Officer in 2020, and her continued leadership is essential as the Company advances its pipeline and expands its commercial portfolio. Dr. Leiden has been integral as Executive Chairman since 2020, having previously served as the Chief Executive Officer. Dr. Leiden continues to lead the Board and at Dr. Kewalramani s request, focus on business development and several strategic pipeline programs. In addition to the special equity awards, on December 15, 2026, the Company and Dr. Leiden entered into an Amended and Restated Employment Agreement that extends the term of his employment until March 31, 2030. The Board believes that, as physician-scientists with proven track records of business leadership, Dr. Kewalramani and Dr. Leiden are best positioned to continue in th",
+        "nivel_ajustado": "amarillo",
+        "badge_ajustado": "🟡 MEDIA",
+        "resumen_ajustado": "8-K — Posible financiación/dilución: pipe"
+      },
+      "10q_detail": null,
+      "prospecto_detail": null
+    },
     {
       "ticker": "BEAM",
       "nombre": "Beam Therapeutics Inc.",
@@ -640,7 +915,7 @@
         "nivel": "azul",
         "badge": "🔵",
         "enrollment": 350,
-        "ultima_actualizacion": "2026-12-14",
+        "ultima_actualizacion": "2026-12-18",
         "fecha_completion_primaria": "2027-05-30",
         "changed": true,
         "url": "https://clinicaltrials.gov/study/NCT05548296"

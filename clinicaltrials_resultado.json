@@ -1,7 +1,7 @@
 {
   "version": "v9.3",
-  "generado": "18/12/2026 15:11",
-  "fecha": "2026-12-18",
+  "generado": "21/12/2026 18:04",
+  "fecha": "2026-12-21",
   "resumen": {
     "total_ensayos": 34,
     "prioridad_alta": 25,
@@ -1180,14 +1180,7 @@
           "ventana": "2027",
           "monitorizar": true,
           "peso_importancia": 8,
-          "cambios": [
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-12-14 → 2026-12-18"
-            }
-          ],
+          "cambios": [],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -2574,14 +2567,7 @@
       "peso_importancia": 8,
       "validacion_ok": true,
       "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-12-14 → 2026-12-18"
-        }
-      ],
+      "cambios": [],
       "url": "https://clinicaltrials.gov/study/NCT05548296"
     },
     {

@@ -1,10 +1,10 @@
 ══════════════════════════════════════════════════════════════
 SEC EDGAR MONITOR v3 · Modelo Biotech v3.0
-Generado: 18/12/2026 13:39 | Período: últimos 7 días
-Desde: 2026-12-11 → Hasta: 2026-12-18
+Generado: 21/12/2026 16:40 | Período: últimos 7 días
+Desde: 2026-12-14 → Hasta: 2026-12-21
 ══════════════════════════════════════════════════════════════
 
-RESUMEN: 8 filings | 🔴 2 | 🟢 1 | 🟡 3 | 🔵 2 | ✅ 12 sin novedad
+RESUMEN: 10 filings | 🔴 2 | 🟢 1 | 🟡 4 | 🔵 3 | ✅ 12 sin novedad
 
 ──────────────────────────────────────────────────
 🚨 ALERTAS CRÍTICAS (3)
@@ -34,11 +34,7 @@ DETALLE POR TICKER — SEC EDGAR
   ✅ [ARGX] Sin novedades
   ✅ [DYN] Sin novedades
   ✅ [DNLI] Sin novedades
-
-  🔵 [VKTX] Viking Therapeutics, Inc. — 1 filing(s)
-     🔵 INFO 4 | 2026-12-11 | Rowland Charles A Jr → Ejercicio opción 22,000 acciones @ $8.32 | Post: 55,150 | Rutinaria/RSU/impuestos
-     Insider: Rowland Charles A Jr → Ejercicio opción 22,000 acciones @ $8.32 | Post: 55,150 | Rutinaria/RSU/impuestos
-     → https://www.sec.gov/Archives/edgar/data/1607678/000119312526494812/xslF345X06/ownership.xml
+  ✅ [VKTX] Sin novedades
 
   🟡 [VRTX] VERTEX PHARMACEUTICALS INC / MA — 2 filing(s)
      🔵 INFO 4 | 2026-12-17 | LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos
@@ -65,7 +61,9 @@ DETALLE POR TICKER — SEC EDGAR
   ✅ [VERA] Sin novedades
   ✅ [ACRV] Sin novedades
 
-  🔴 [TARA] Protara Therapeutics, Inc. — 2 filing(s)
+  🔴 [TARA] Protara Therapeutics, Inc. — 3 filing(s)
+     🟡 MEDIA 8-K | 2026-12-18 | 8-K — Posibles warrants ligados a financiación; revisar [Items: 1.01, 9.01]
+     → https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm
      🔴 ALTA 424B5 | 2026-12-18 | ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
      Oferta: ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
      → https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm
@@ -73,7 +71,14 @@ DETALLE POR TICKER — SEC EDGAR
      Oferta: ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO
      → https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm
   ✅ [SENS] Sin novedades
-  ✅ [INSM] Sin novedades
+
+  🔵 [INSM] INSMED Inc — 2 filing(s)
+     🔵 INFO 4 | 2026-12-18 | Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos
+     Insider: Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos
+     → https://www.sec.gov/Archives/edgar/data/1104506/000162828026080406/xslF345X06/wk-form4_1797628527.xml
+     🔵 INFO 4 | 2026-12-18 | Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756
+     Insider: Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756
+     → https://www.sec.gov/Archives/edgar/data/1104506/000162828026080403/xslF345X06/wk-form4_1797628483.xml
   ⚪ [NWL] Sin CIK SEC
 
 ──────────────────────────────────────────────────

@@ -1,13 +1,13 @@
 {
   "version": "v3",
-  "generado": "23/12/2026 14:40",
+  "generado": "24/12/2026 14:39",
   "periodo_dias": 7,
-  "desde": "2026-12-16",
-  "hasta": "2026-12-23",
+  "desde": "2026-12-17",
+  "hasta": "2026-12-24",
   "resumen": {
-    "total_filings": 10,
-    "alertas_rojas": 2,
-    "alertas_verdes": 1,
+    "total_filings": 8,
+    "alertas_rojas": 1,
+    "alertas_verdes": 0,
     "alertas_amarillas": 4,
     "alertas_azules": 3,
     "sin_novedad": 12
@@ -173,33 +173,10 @@
           "8k_detail": null,
           "10q_detail": null,
           "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-12-16",
-          "nivel": "verde",
-          "badge": "🟢 ALTA",
-          "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
-          "detalle": "8-K",
-          "empresa_sec": "Beam Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "3.02"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
-            "nivel_ajustado": "verde",
-            "badge_ajustado": "🟢 ALTA",
-            "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
         }
       ],
-      "nivel": "verde",
-      "badge": "🟢",
+      "nivel": "amarillo",
+      "badge": "🟡",
       "error": null
     },
     "OCUL": {
@@ -344,25 +321,6 @@
             "riesgo_dilucion": "🔴 ALTO",
             "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
           }
-        },
-        {
-          "form": "424B5",
-          "fecha": "2026-12-16",
-          "nivel": "rojo",
-          "badge": "🔴 ALTA",
-          "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-          "detalle": "PROSPECTUS SUPPLEMENT",
-          "empresa_sec": "Protara Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
-          "form4_detail": null,
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": {
-            "importe_mm": 300000000.0,
-            "tipo_oferta": "ATM (At-The-Market)",
-            "riesgo_dilucion": "🔴 ALTO",
-            "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-          }
         }
       ],
       "nivel": "rojo",
@@ -464,52 +422,6 @@
       "detalle": "PROSPECTUS SUPPLEMENT",
       "empresa_sec": "Protara Therapeutics, Inc.",
       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
-      "form4_detail": null,
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": {
-        "importe_mm": 300000000.0,
-        "tipo_oferta": "ATM (At-The-Market)",
-        "riesgo_dilucion": "🔴 ALTO",
-        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-      }
-    },
-    {
-      "ticker": "BEAM",
-      "nombre": "Beam Therapeutics Inc.",
-      "form": "8-K",
-      "fecha": "2026-12-16",
-      "nivel": "verde",
-      "badge": "🟢 ALTA",
-      "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
-      "detalle": "8-K",
-      "empresa_sec": "Beam Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "3.02"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
-        "nivel_ajustado": "verde",
-        "badge_ajustado": "🟢 ALTA",
-        "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "424B5",
-      "fecha": "2026-12-16",
-      "nivel": "rojo",
-      "badge": "🔴 ALTA",
-      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-      "detalle": "PROSPECTUS SUPPLEMENT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
       "form4_detail": null,
       "8k_detail": null,
       "10q_detail": null,
@@ -734,52 +646,6 @@
       },
       "10q_detail": null,
       "prospecto_detail": null
-    },
-    {
-      "ticker": "BEAM",
-      "nombre": "Beam Therapeutics Inc.",
-      "form": "8-K",
-      "fecha": "2026-12-16",
-      "nivel": "verde",
-      "badge": "🟢 ALTA",
-      "resumen": "8-K — Evento positivo potencial: Acuerdo de licencia [Items: 3.02]",
-      "detalle": "8-K",
-      "empresa_sec": "Beam Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "3.02"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 3.02 Unregistered Sales of Equity Securities. On December 16, 2026, Beam Therapeutics Inc. (the Company ) delivered notice to Editas Medicine, Inc. ( Editas ) of the Company s exercise of an option to obtain a license to certain Cas9 patents from Editas pursuant to the license agreement by and between the Company and Editas, dated as of May 9, 2018 (the License Agreement ). In the notice, the Company also elected, pursuant to the License Agreement, to satisfy its $30.0 million option exercise payment obligation in shares of the Company s common stock, par value $0.01 per share (the Common Stock ). As consideration for the option exercise under the License Agreement, the Company is obligated to issue to Editas 1,078,036 shares of Common Stock (the Shares ). Pursuant to the terms of the License Agreement, the Company has until December 26, 2026 to issue the Shares to Editas. The Company intends to issue the Shares in reliance on the exemption from registration under Section 4(a)(2) of the Securities Act of 1933, as amended (the Securities Act ). The Company is relying on this exemption from registration for private placements based in part on the representations made by Editas, including that Editas is acquiring the Shares for its own account and not with a view to any distribution in violation of the Securities Act, and an appropriate legend will be applied to the Shares. The Shares have not been registered under the Securities Act or any state securities laws and may not be offered or sold in the United States absent registration under the Securities Act or an applicab",
-        "nivel_ajustado": "verde",
-        "badge_ajustado": "🟢 ALTA",
-        "resumen_ajustado": "8-K — Evento positivo potencial: Acuerdo de licencia"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "424B5",
-      "fecha": "2026-12-16",
-      "nivel": "rojo",
-      "badge": "🔴 ALTA",
-      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-      "detalle": "PROSPECTUS SUPPLEMENT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm",
-      "form4_detail": null,
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": {
-        "importe_mm": 300000000.0,
-        "tipo_oferta": "ATM (At-The-Market)",
-        "riesgo_dilucion": "🔴 ALTO",
-        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-      }
     }
   ],
   "clinicaltrials": {

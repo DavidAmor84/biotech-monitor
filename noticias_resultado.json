@@ -1,8 +1,8 @@
 {
-  "generado": "24/12/2026 14:47 UTC",
+  "generado": "25/12/2026 14:43 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-21",
-  "hasta": "2026-12-24",
+  "desde": "2026-12-22",
+  "hasta": "2026-12-25",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -18,22 +18,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "SNDX",
-          "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "22 Dec 2026 08:15 UTC",
-          "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 1
     },
     "ARGX": {
       "nombre": "ARGX",
@@ -62,32 +50,33 @@
     },
     "DNLI": {
       "nombre": "DNLI",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "DNLI",
+          "titulo": "Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027",
+          "resumen": "William Blair names its five top biotech picks for 2027: Viking Therapeutics, Xencor, Denali, IDEAYA and Harrow.",
+          "fuente": "Benzinga",
+          "fecha": "24 Dec 2026 12:24 UTC",
+          "url": "https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/24/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "VKTX": {
       "nombre": "VKTX",
       "noticias": [
         {
           "ticker": "VKTX",
-          "titulo": "After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year",
-          "resumen": "Viking Therapeutics shares fell nearly 28% after AbbVie licensed drugs from Raynovent instead of acquiring Viking, shifting focus to VK2735's 2027 Phase 3 trial results.",
+          "titulo": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+          "resumen": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
           "fuente": "Yahoo",
-          "fecha": "23 Dec 2026 20:10 UTC",
-          "url": "https://finnhub.io/api/news?id=faae4de9162d45775be8cbdb77012845bcecc2af75436122891e4e37939d4605",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "2026’s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027",
-          "resumen": "Moderna crushed every other S&P 500 stock this year, and almost nobody saw it coming. We ranked three long shots on catalysts, cash, and upside, and the riskiest-looking name may not be the one to fear.",
-          "fuente": "Yahoo",
-          "fecha": "23 Dec 2026 18:38 UTC",
-          "url": "https://finnhub.io/api/news?id=248ab9d73701164a9e731ef0e9db39f471a5f29b554744ee91c31946912afdd8",
+          "fecha": "24 Dec 2026 23:48 UTC",
+          "url": "https://finnhub.io/api/news?id=e6bca07326ccdbeb920761c00c133d0e3cd261dd5c15de5efcc07d6011507f64",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -95,11 +84,11 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "Viking Therapeutics Just Crashed. Is It a Stock to Avoid or a Buy Before the New Year?",
-          "resumen": "The biotech dropped 28% in one trading session.",
+          "titulo": "Viking Therapeutics, Inc. (VKTX) Laps the Stock Market: Here's Why",
+          "resumen": "Viking Therapeutics, Inc. (VKTX) closed the most recent trading day at $28.77, moving +2.28% from the previous trading session.",
           "fuente": "Yahoo",
-          "fecha": "23 Dec 2026 10:35 UTC",
-          "url": "https://finnhub.io/api/news?id=ed2e913008609ead786335d68321011f09360c60de4c9dc4eca9400d04f6481d",
+          "fecha": "24 Dec 2026 21:45 UTC",
+          "url": "https://finnhub.io/api/news?id=6442f8a94ffe1a528e99c928d80eccb249dd52c15979baf7fa922c6df6dca109",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -107,11 +96,11 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "What Just Happened To Viking Stock?",
-          "resumen": "Viking Therapeutics stock fell about 28% on Monday, December 21. The S&P 500 rose 0.7% the same day, and the drop came as AbbVie licensed a rival obesity drug that works the same way as Viking's own. The deal also dimmed hopes that AbbVie would buy Viking, which had lifted the stock earlier in Decem",
+          "titulo": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
+          "resumen": "AbbVie announced a licensing deal with China’s Guangdong Raynovent Biotech for RAY1225, an experimental obesity drug, on Monday.",
           "fuente": "Yahoo",
-          "fecha": "23 Dec 2026 00:43 UTC",
-          "url": "https://finnhub.io/api/news?id=e4f914a3a876729750f9d4c6e61e7a311aeae974a33015e65f27abb4718e1e03",
+          "fecha": "24 Dec 2026 20:44 UTC",
+          "url": "https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -119,12 +108,24 @@
         },
         {
           "ticker": "VKTX",
-          "titulo": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
-          "resumen": "According to The Fly, H.C. Wainwright maintained its $102 price target on VKTX, citing continued interest in GLP-1/GIP drugs.",
-          "fuente": "Yahoo",
-          "fecha": "22 Dec 2026 15:10 UTC",
-          "url": "https://finnhub.io/api/news?id=65190fbba55eab0c8468ae3f2e10a8ef4d5152b7b8c71c88592874feaeddb587",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "titulo": "Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027",
+          "resumen": "William Blair names its five top biotech picks for 2027: Viking Therapeutics, Xencor, Denali, IDEAYA and Harrow.",
+          "fuente": "Benzinga",
+          "fecha": "24 Dec 2026 12:24 UTC",
+          "url": "https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314",
+          "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/24/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Viking Therapeutics: The Pill Is The Real Wild Card",
+          "resumen": "Viking Therapeutics is a Hold, as its oral VK2735 may outperform Wegovy's pill, but Phase II tolerability issues and trial results are not expected before 2028.",
+          "fuente": "SeekingAlpha",
+          "fecha": "24 Dec 2026 09:54 UTC",
+          "url": "https://finnhub.io/api/news?id=3d33fa99a65f2b8a3641de79e81a2c2a240c945921163ef83bcc7d829c7d8dc2",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1163536584/image_1163536584.jpg?io=getty-c-og",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
@@ -136,6 +137,30 @@
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
+        {
+          "ticker": "VRTX",
+          "titulo": "Viatris Stock Is Up 57% in 2026, and Now It Has a Non-Opioid Painkiller",
+          "resumen": "The FDA just approved a new pain pill from Viatris, and Wall Street shrugged. The bigger story may be what the company bought a month earlier, and the manufacturing problem that could still derail it all.",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 18:02 UTC",
+          "url": "https://finnhub.io/api/news?id=3b26693005e725c71abb74a49a6dc3c069ccabe7e5ccef2f63ec0999535c577d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+          "resumen": "New drug launches and expanding treatment markets could drive growth next year.",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 17:38 UTC",
+          "url": "https://finnhub.io/api/news?id=4993a836d67d63af71017265e40ef2f359bd77299d7c6b3f25b11bee7cd1123d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "VRTX",
           "titulo": "Is Vertex Stock's Next Big Thing Already Here?",
@@ -171,30 +196,6 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
-          "resumen": "Investing.com -- UBS has identified its top picks in the pharma and large-cap biotech sector, highlighting five companies with strong growth potential heading into 2027. The rankings are based on pipeline catalysts, commercial momentum, and earnings upside.",
-          "fuente": "Yahoo",
-          "fecha": "24 Dec 2026 06:27 UTC",
-          "url": "https://finnhub.io/api/news?id=4a14c3d50ff120255a0d14abdd75b781279e9733315a8f72bb8b0a091bd07b09",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Does DM1 Trial Data Change The Bull Case For Vertex Pharmaceuticals (VRTX)?",
-          "resumen": "Vertex Pharmaceuticals reported interim Phase 1/2 GALILEO data for VX-670 in adults with myotonic dystrophy type 1, with the 12 mg/kg cohort showing mean splicing correction of 24.5% at Day 15 and 38.6% at Day 120 alongside a generally well tolerated safety profile. The decision to shift open label ",
-          "fuente": "Yahoo",
-          "fecha": "24 Dec 2026 06:11 UTC",
-          "url": "https://finnhub.io/api/news?id=d216ff7313f4ffa9e4c6a392fc857433e5a10a025d7f6716be8d1b0eb68963f2",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
@@ -203,6 +204,18 @@
     "ALNY": {
       "nombre": "ALNY",
       "noticias": [
+        {
+          "ticker": "ALNY",
+          "titulo": "Is Vertex Stock's Next Big Thing Already Here?",
+          "resumen": "Vertex Pharmaceuticals has made nearly all of its money from medicines for cystic fibrosis, an inherited lung disease. Yet investors pay about 33 times its earnings over the past year for the stock, against about 21 for the S&P 500. At that price, the stock appears to assume more than cystic fibrosi",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 12:30 UTC",
+          "url": "https://finnhub.io/api/news?id=566a5b8bb982e207b6855dd9f094a2dcb48becdb2983428efb2a3b7f8893ddf5",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ALNY",
           "titulo": "Regeneron And Alnylam: The 'Roche X Chugai' Moment",
@@ -226,52 +239,29 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
-          "resumen": "The Nasdaq-100 started the holiday week with a new lineup. Five companies entered the index before the open on Monday, December 21, as part of the annual reconstitution that Nasdaq announced on December 11. The newcomers are Anthropic, which joined under the index's Fast Entry provisions, General Mo",
-          "fuente": "Yahoo",
-          "fecha": "22 Dec 2026 14:00 UTC",
-          "url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "Alnylam Pharmaceuticals: The Price Asks For Far Less Growth Than Sales Show",
-          "resumen": "The bull case for Alnylam Pharmaceuticals: Q3 sales rose 52% and shares fell 56.5% year over year; a 2027 Amvuttra forecast adds 2,600 US patients.",
-          "fuente": "SeekingAlpha",
-          "fecha": "22 Dec 2026 07:07 UTC",
-          "url": "https://finnhub.io/api/news?id=6a954a51e4939a4ad371236f1139de4805ce08845de14a593a485892ee81db7d",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1456207377/image_1456207377.jpg?io=getty-c-og",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "ALNY",
-          "titulo": "siRNA Therapeutics Market Forecast to Grow from $3.58 Billion (2026) to $6.61 Billion by 2032, Profiling Alnylam Pharmaceuticals, Arrowhead Pharmaceuticals, Novartis & 25 Other Key Players",
-          "resumen": "Advances in ligand conjugates, lipid delivery systems and chemical stabilization support durable gene silencing, while AI accelerates sequence optimization and candidate selection.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"siRNA Therapeutics Market - Global Forecast 2026-2032\" has been added to Rese",
-          "fuente": "Yahoo",
-          "fecha": "21 Dec 2026 14:59 UTC",
-          "url": "https://finnhub.io/api/news?id=6711a31c0d79388d9ed134990ea2676bf5cf9518941953e1641737408f3d96c0",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 5
+      "total": 3
     },
     "BEAM": {
       "nombre": "BEAM",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Beam Therapeutics Files Prospectus For Resale Of Up To 1,078,036 Shares By Editas Medicine",
+          "resumen": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm",
+          "fuente": "Benzinga",
+          "fecha": "23 Dec 2026 17:10 UTC",
+          "url": "https://finnhub.io/api/news?id=30f29a897977ab8879fc4fb0ece0f07ba524164e272fe8b3b091d068aeade23f",
+          "imagen": "",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "OCUL": {
       "nombre": "OCUL",
@@ -290,6 +280,18 @@
       "noticias": [
         {
           "ticker": "GPCR",
+          "titulo": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
+          "resumen": "AbbVie announced a licensing deal with China’s Guangdong Raynovent Biotech for RAY1225, an experimental obesity drug, on Monday.",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 20:44 UTC",
+          "url": "https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "GPCR",
           "titulo": "Viking Therapeutics Crashes on AbbVie’s Raynovent Deal -- Time to Buy",
           "resumen": "Shares in Viking Therapeutics, MBX Biosciences, and Structure Therapeutics crashed on recent news unrelated to their progress in clinical trials.",
           "fuente": "Yahoo",
@@ -302,11 +304,35 @@
         }
       ],
       "nivel": "rojo",
-      "total": 1
+      "total": 2
     },
     "ABVX": {
       "nombre": "ABVX",
       "noticias": [
+        {
+          "ticker": "ABVX",
+          "titulo": "European Equities Traded in the US as American Depositary Receipts Rise Thursday",
+          "resumen": "European equities traded in the US as American depositary receipts were rising on Thursday, up 0.4%",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 16:18 UTC",
+          "url": "https://finnhub.io/api/news?id=b8008dfdcc37b46f44260ec7fc70c9522d3ee4354bd130210d409bd132435a7f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ABVX",
+          "titulo": "Abivax rises after filing FDA application for ulcerative colitis drug obefazimod",
+          "resumen": "Investing.com -- Abivax stock rose more than 3% Thursday after the company announced it submitted a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for obefazimod, its treatment for adults with moderately to severely active ulcerative colitis (UC).",
+          "fuente": "Yahoo",
+          "fecha": "24 Dec 2026 09:28 UTC",
+          "url": "https://finnhub.io/api/news?id=23c9f1bd203c4ff3276ca5ed7e9883b3a8ededd26680173495c61a8dac82c644",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "ABVX",
           "titulo": "Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis",
@@ -330,22 +356,10 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ABVX",
-          "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "22 Dec 2026 08:15 UTC",
-          "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 4
     },
     "VERA": {
       "nombre": "VERA",
@@ -471,43 +485,18 @@
     },
     "INSM": {
       "nombre": "INSM",
-      "noticias": [
-        {
-          "ticker": "INSM",
-          "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-          "resumen": "",
-          "fuente": "SeekingAlpha",
-          "fecha": "22 Dec 2026 08:15 UTC",
-          "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-          "imagen": "",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        }
-      ],
-      "nivel": "azul",
-      "total": 1
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     }
   },
   "resumen": {
     "total_noticias": 31,
-    "tickers_con_noticias": 10,
-    "alertas_urgentes": 9,
-    "sin_noticias": 7
+    "tickers_con_noticias": 11,
+    "alertas_urgentes": 11,
+    "sin_noticias": 6
   },
   "todas_noticias": [
-    {
-      "ticker": "ALNY",
-      "titulo": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
-      "resumen": "The Nasdaq-100 started the holiday week with a new lineup. Five companies entered the index before the open on Monday, December 21, as part of the annual reconstitution that Nasdaq announced on December 11. The newcomers are Anthropic, which joined under the index's Fast Entry provisions, General Mo",
-      "fuente": "Yahoo",
-      "fecha": "22 Dec 2026 14:00 UTC",
-      "url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "GPCR",
       "titulo": "Viking Therapeutics Crashes on AbbVie’s Raynovent Deal -- Time to Buy",
@@ -515,18 +504,6 @@
       "fuente": "Yahoo",
       "fecha": "22 Dec 2026 14:53 UTC",
       "url": "https://finnhub.io/api/news?id=b99fd6c9d02a0ad1f9721141c6527e474f8e21fa5bbcaa905fe98b99bf3fd14d",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "VKTX, ABBV Stocks In Focus: Analysts Weigh Obesity Drug Deal As Drugmaker Resubmits TrenibotE To FDA",
-      "resumen": "According to The Fly, H.C. Wainwright maintained its $102 price target on VKTX, citing continued interest in GLP-1/GIP drugs.",
-      "fuente": "Yahoo",
-      "fecha": "22 Dec 2026 15:10 UTC",
-      "url": "https://finnhub.io/api/news?id=65190fbba55eab0c8468ae3f2e10a8ef4d5152b7b8c71c88592874feaeddb587",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -575,18 +552,6 @@
       "fuente": "Yahoo",
       "fecha": "22 Dec 2026 21:15 UTC",
       "url": "https://finnhub.io/api/news?id=7dcc36bf68ed49955e735a4cebcd97e751889576b7bc155ec9efb5b9fa423688",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "What Just Happened To Viking Stock?",
-      "resumen": "Viking Therapeutics stock fell about 28% on Monday, December 21. The S&P 500 rose 0.7% the same day, and the drop came as AbbVie licensed a rival obesity drug that works the same way as Viking's own. The deal also dimmed hopes that AbbVie would buy Viking, which had lifted the stock earlier in Decem",
-      "fuente": "Yahoo",
-      "fecha": "23 Dec 2026 00:43 UTC",
-      "url": "https://finnhub.io/api/news?id=e4f914a3a876729750f9d4c6e61e7a311aeae974a33015e65f27abb4718e1e03",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
@@ -665,13 +630,13 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year",
-      "resumen": "Viking Therapeutics shares fell nearly 28% after AbbVie licensed drugs from Raynovent instead of acquiring Viking, shifting focus to VK2735's 2027 Phase 3 trial results.",
-      "fuente": "Yahoo",
-      "fecha": "23 Dec 2026 20:10 UTC",
-      "url": "https://finnhub.io/api/news?id=faae4de9162d45775be8cbdb77012845bcecc2af75436122891e4e37939d4605",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "ticker": "BEAM",
+      "titulo": "Beam Therapeutics Files Prospectus For Resale Of Up To 1,078,036 Shares By Editas Medicine",
+      "resumen": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm",
+      "fuente": "Benzinga",
+      "fecha": "23 Dec 2026 17:10 UTC",
+      "url": "https://finnhub.io/api/news?id=30f29a897977ab8879fc4fb0ece0f07ba524164e272fe8b3b091d068aeade23f",
+      "imagen": "",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
@@ -690,36 +655,60 @@
     },
     {
       "ticker": "VRTX",
-      "titulo": "Does DM1 Trial Data Change The Bull Case For Vertex Pharmaceuticals (VRTX)?",
-      "resumen": "Vertex Pharmaceuticals reported interim Phase 1/2 GALILEO data for VX-670 in adults with myotonic dystrophy type 1, with the 12 mg/kg cohort showing mean splicing correction of 24.5% at Day 15 and 38.6% at Day 120 alongside a generally well tolerated safety profile. The decision to shift open label ",
-      "fuente": "Yahoo",
-      "fecha": "24 Dec 2026 06:11 UTC",
-      "url": "https://finnhub.io/api/news?id=d216ff7313f4ffa9e4c6a392fc857433e5a10a025d7f6716be8d1b0eb68963f2",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
-      "resumen": "Investing.com -- UBS has identified its top picks in the pharma and large-cap biotech sector, highlighting five companies with strong growth potential heading into 2027. The rankings are based on pipeline catalysts, commercial momentum, and earnings upside.",
-      "fuente": "Yahoo",
-      "fecha": "24 Dec 2026 06:27 UTC",
-      "url": "https://finnhub.io/api/news?id=4a14c3d50ff120255a0d14abdd75b781279e9733315a8f72bb8b0a091bd07b09",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
       "titulo": "Neurocrine Biosciences: Strong Growth, But The Risks After 2032 Leave Little Room",
       "resumen": "Neurocrine Biosciences' Q3 revenue rose 41% to $1.12 billion; I expect Ingrezza volume growth to offset 2027 pricing headwinds, with a 15% Medicare cut in 2029.",
       "fuente": "SeekingAlpha",
       "fecha": "24 Dec 2026 07:59 UTC",
       "url": "https://finnhub.io/api/news?id=29db296dd38f8ffe1799e8586b8d537477110d3d798c8f54320873717a68aae5",
       "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2264565753/image_2264565753.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "ABVX",
+      "titulo": "Abivax rises after filing FDA application for ulcerative colitis drug obefazimod",
+      "resumen": "Investing.com -- Abivax stock rose more than 3% Thursday after the company announced it submitted a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) for obefazimod, its treatment for adults with moderately to severely active ulcerative colitis (UC).",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 09:28 UTC",
+      "url": "https://finnhub.io/api/news?id=23c9f1bd203c4ff3276ca5ed7e9883b3a8ededd26680173495c61a8dac82c644",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics: The Pill Is The Real Wild Card",
+      "resumen": "Viking Therapeutics is a Hold, as its oral VK2735 may outperform Wegovy's pill, but Phase II tolerability issues and trial results are not expected before 2028.",
+      "fuente": "SeekingAlpha",
+      "fecha": "24 Dec 2026 09:54 UTC",
+      "url": "https://finnhub.io/api/news?id=3d33fa99a65f2b8a3641de79e81a2c2a240c945921163ef83bcc7d829c7d8dc2",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1163536584/image_1163536584.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "DNLI",
+      "titulo": "Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027",
+      "resumen": "William Blair names its five top biotech picks for 2027: Viking Therapeutics, Xencor, Denali, IDEAYA and Harrow.",
+      "fuente": "Benzinga",
+      "fecha": "24 Dec 2026 12:24 UTC",
+      "url": "https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/24/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking, Xencor, Denali Among William Blair's Top Biotech Picks for 2027",
+      "resumen": "William Blair names its five top biotech picks for 2027: Viking Therapeutics, Xencor, Denali, IDEAYA and Harrow.",
+      "fuente": "Benzinga",
+      "fecha": "24 Dec 2026 12:24 UTC",
+      "url": "https://finnhub.io/api/news?id=f9e5f16a8c8105fcc6a062fe5ea563045619f9f1540953f23baf38d52c5b2314",
+      "imagen": "https://cdn.benzinga.com/files/images/story/2026/12/24/Genetic-Research-And-Biotech-Science-Con.jpg?width=2048&height=1536",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
@@ -738,75 +727,51 @@
     },
     {
       "ticker": "ALNY",
-      "titulo": "siRNA Therapeutics Market Forecast to Grow from $3.58 Billion (2026) to $6.61 Billion by 2032, Profiling Alnylam Pharmaceuticals, Arrowhead Pharmaceuticals, Novartis & 25 Other Key Players",
-      "resumen": "Advances in ligand conjugates, lipid delivery systems and chemical stabilization support durable gene silencing, while AI accelerates sequence optimization and candidate selection.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) -- \"siRNA Therapeutics Market - Global Forecast 2026-2032\" has been added to Rese",
+      "titulo": "Is Vertex Stock's Next Big Thing Already Here?",
+      "resumen": "Vertex Pharmaceuticals has made nearly all of its money from medicines for cystic fibrosis, an inherited lung disease. Yet investors pay about 33 times its earnings over the past year for the stock, against about 21 for the S&P 500. At that price, the stock appears to assume more than cystic fibrosi",
       "fuente": "Yahoo",
-      "fecha": "21 Dec 2026 14:59 UTC",
-      "url": "https://finnhub.io/api/news?id=6711a31c0d79388d9ed134990ea2676bf5cf9518941953e1641737408f3d96c0",
+      "fecha": "24 Dec 2026 12:30 UTC",
+      "url": "https://finnhub.io/api/news?id=566a5b8bb982e207b6855dd9f094a2dcb48becdb2983428efb2a3b7f8893ddf5",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "ALNY",
-      "titulo": "Alnylam Pharmaceuticals: The Price Asks For Far Less Growth Than Sales Show",
-      "resumen": "The bull case for Alnylam Pharmaceuticals: Q3 sales rose 52% and shares fell 56.5% year over year; a 2027 Amvuttra forecast adds 2,600 US patients.",
-      "fuente": "SeekingAlpha",
-      "fecha": "22 Dec 2026 07:07 UTC",
-      "url": "https://finnhub.io/api/news?id=6a954a51e4939a4ad371236f1139de4805ce08845de14a593a485892ee81db7d",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1456207377/image_1456207377.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "SNDX",
-      "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "22 Dec 2026 08:15 UTC",
-      "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ABVX",
-      "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "22 Dec 2026 08:15 UTC",
-      "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "INSM",
-      "titulo": "Healthcare And Biotech In 2027: M&A Is On The Menu",
-      "resumen": "",
-      "fuente": "SeekingAlpha",
-      "fecha": "22 Dec 2026 08:15 UTC",
-      "url": "https://finnhub.io/api/news?id=437504f4e7e31696f6ff1de1ea10bf5dbe44036b3f7dcea631ed92d9fd4ff596",
-      "imagen": "",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "VRTX",
+      "titulo": "Viatris Stock Is Up 57% in 2026, and Now It Has a Non-Opioid Painkiller",
+      "resumen": "The FDA just approved a new pain pill from Viatris, and Wall Street shrugged. The bigger story may be what the company bought a month earlier, and the manufacturing problem that could still derail it all.",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 18:02 UTC",
+      "url": "https://finnhub.io/api/news?id=3b26693005e725c71abb74a49a6dc3c069ccabe7e5ccef2f63ec0999535c577d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VKTX",
-      "titulo": "Viking Therapeutics Just Crashed. Is It a Stock to Avoid or a Buy Before the New Year?",
-      "resumen": "The biotech dropped 28% in one trading session.",
+      "titulo": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
+      "resumen": "AbbVie announced a licensing deal with China’s Guangdong Raynovent Biotech for RAY1225, an experimental obesity drug, on Monday.",
       "fuente": "Yahoo",
-      "fecha": "23 Dec 2026 10:35 UTC",
-      "url": "https://finnhub.io/api/news?id=ed2e913008609ead786335d68321011f09360c60de4c9dc4eca9400d04f6481d",
+      "fecha": "24 Dec 2026 20:44 UTC",
+      "url": "https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "GPCR",
+      "titulo": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
+      "resumen": "AbbVie announced a licensing deal with China’s Guangdong Raynovent Biotech for RAY1225, an experimental obesity drug, on Monday.",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 20:44 UTC",
+      "url": "https://finnhub.io/api/news?id=68722bbadcab1d75d1142923a0b07f3d9e61d94bf12684c4b38beb1b9fb59797",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ABVX",
@@ -815,18 +780,6 @@
       "fuente": "Yahoo",
       "fecha": "23 Dec 2026 16:22 UTC",
       "url": "https://finnhub.io/api/news?id=fc071ef6640ef6c7e00e86fc8a07241fdb0fd28a1afb6f2f48a478d5b7397c34",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VKTX",
-      "titulo": "2026’s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027",
-      "resumen": "Moderna crushed every other S&P 500 stock this year, and almost nobody saw it coming. We ranked three long shots on catalysts, cash, and upside, and the riskiest-looking name may not be the one to fear.",
-      "fuente": "Yahoo",
-      "fecha": "23 Dec 2026 18:38 UTC",
-      "url": "https://finnhub.io/api/news?id=248ab9d73701164a9e731ef0e9db39f471a5f29b554744ee91c31946912afdd8",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
@@ -863,6 +816,54 @@
       "fuente": "Yahoo",
       "fecha": "24 Dec 2026 11:28 UTC",
       "url": "https://finnhub.io/api/news?id=4c871251f14116ccbafccda1f228fcd39a238dd88e1694a01784c96005b9678e",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ABVX",
+      "titulo": "European Equities Traded in the US as American Depositary Receipts Rise Thursday",
+      "resumen": "European equities traded in the US as American depositary receipts were rising on Thursday, up 0.4%",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 16:18 UTC",
+      "url": "https://finnhub.io/api/news?id=b8008dfdcc37b46f44260ec7fc70c9522d3ee4354bd130210d409bd132435a7f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+      "resumen": "New drug launches and expanding treatment markets could drive growth next year.",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 17:38 UTC",
+      "url": "https://finnhub.io/api/news?id=4993a836d67d63af71017265e40ef2f359bd77299d7c6b3f25b11bee7cd1123d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics, Inc. (VKTX) Laps the Stock Market: Here's Why",
+      "resumen": "Viking Therapeutics, Inc. (VKTX) closed the most recent trading day at $28.77, moving +2.28% from the previous trading session.",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 21:45 UTC",
+      "url": "https://finnhub.io/api/news?id=6442f8a94ffe1a528e99c928d80eccb249dd52c15979baf7fa922c6df6dca109",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "resumen": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "fuente": "Yahoo",
+      "fecha": "24 Dec 2026 23:48 UTC",
+      "url": "https://finnhub.io/api/news?id=e6bca07326ccdbeb920761c00c133d0e3cd261dd5c15de5efcc07d6011507f64",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",

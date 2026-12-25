@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "24/12/2026 14:39",
+  "generado": "25/12/2026 14:32",
   "periodo_dias": 7,
-  "desde": "2026-12-17",
-  "hasta": "2026-12-24",
+  "desde": "2026-12-18",
+  "hasta": "2026-12-25",
   "resumen": {
-    "total_filings": 8,
+    "total_filings": 6,
     "alertas_rojas": 1,
     "alertas_verdes": 0,
-    "alertas_amarillas": 4,
-    "alertas_azules": 3,
-    "sin_novedad": 12
+    "alertas_amarillas": 3,
+    "alertas_azules": 2,
+    "sin_novedad": 13
   },
   "tickers": {
     "SNDX": {
@@ -74,60 +74,9 @@
       "cik": "0000875320",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-12-17",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/xslF345X06/wk-form4_1797542035.xml",
-          "form4_detail": {
-            "insider_nombre": "LEIDEN JEFFREY M",
-            "insider_cargo": "Director / Executive Chairman",
-            "transaccion_codigo": "A",
-            "transaccion_tipo": "Concesión",
-            "transaccion_acciones": "11232",
-            "transaccion_precio": "0",
-            "transaccion_fecha": "2026-12-15",
-            "acciones_post": "46029",
-            "footnotes": "Restricted stock unit award that fully vested upon grant.",
-            "es_rutinaria": true,
-            "resumen_detail": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "8-K",
-          "fecha": "2026-12-17",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "8-K — Posible financiación/dilución: pipe [Items: 5.02, 9.01]",
-          "detalle": "8-K",
-          "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-          "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "5.02",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 15, 2026, the Board of Directors (the Board ) of Vertex Pharmaceuticals Incorporated (the Company ), upon the recommendation of the Management Development and Compensation Committee of the Board, granted special equity awards to Dr. Reshma Kewalramani, our Chief Executive Officer and President, and Dr. Jeffrey Leiden, our Executive Chairman. These special equity awards are intended to link a more significant portion of each executive s compensation to the achievement of ambitious long-term strategic milestones and the creation of shareholder value. Dr. Kewalramani has been instrumental in the growth of the Company since she became Chief Executive Officer in 2020, and her continued leadership is essential as the Company advances its pipeline and expands its commercial portfolio. Dr. Leiden has been integral as Executive Chairman since 2020, having previously served as the Chief Executive Officer. Dr. Leiden continues to lead the Board and at Dr. Kewalramani s request, focus on business development and several strategic pipeline programs. In addition to the special equity awards, on December 15, 2026, the Company and Dr. Leiden entered into an Amended and Restated Employment Agreement that extends the term of his employment until March 31, 2030. The Board believes that, as physician-scientists with proven track records of business leadership, Dr. Kewalramani and Dr. Leiden are best positioned to continue in th",
-            "nivel_ajustado": "amarillo",
-            "badge_ajustado": "🟡 MEDIA",
-            "resumen_ajustado": "8-K — Posible financiación/dilución: pipe"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "ALNY": {
@@ -590,60 +539,6 @@
         "resumen_detail": "Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756"
       },
       "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "VRTX",
-      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
-      "form": "4",
-      "fecha": "2026-12-17",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000321/xslF345X06/wk-form4_1797542035.xml",
-      "form4_detail": {
-        "insider_nombre": "LEIDEN JEFFREY M",
-        "insider_cargo": "Director / Executive Chairman",
-        "transaccion_codigo": "A",
-        "transaccion_tipo": "Concesión",
-        "transaccion_acciones": "11232",
-        "transaccion_precio": "0",
-        "transaccion_fecha": "2026-12-15",
-        "acciones_post": "46029",
-        "footnotes": "Restricted stock unit award that fully vested upon grant.",
-        "es_rutinaria": true,
-        "resumen_detail": "LEIDEN JEFFREY M (Director / Executive Chairman) → Concesión 11,232 acciones @ $0.00 | Post: 46,029 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "VRTX",
-      "nombre": "VERTEX PHARMACEUTICALS INC / MA",
-      "form": "8-K",
-      "fecha": "2026-12-17",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "8-K — Posible financiación/dilución: pipe [Items: 5.02, 9.01]",
-      "detalle": "8-K",
-      "empresa_sec": "VERTEX PHARMACEUTICALS INC / MA",
-      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/vrtx-20261215.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "5.02",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 15, 2026, the Board of Directors (the Board ) of Vertex Pharmaceuticals Incorporated (the Company ), upon the recommendation of the Management Development and Compensation Committee of the Board, granted special equity awards to Dr. Reshma Kewalramani, our Chief Executive Officer and President, and Dr. Jeffrey Leiden, our Executive Chairman. These special equity awards are intended to link a more significant portion of each executive s compensation to the achievement of ambitious long-term strategic milestones and the creation of shareholder value. Dr. Kewalramani has been instrumental in the growth of the Company since she became Chief Executive Officer in 2020, and her continued leadership is essential as the Company advances its pipeline and expands its commercial portfolio. Dr. Leiden has been integral as Executive Chairman since 2020, having previously served as the Chief Executive Officer. Dr. Leiden continues to lead the Board and at Dr. Kewalramani s request, focus on business development and several strategic pipeline programs. In addition to the special equity awards, on December 15, 2026, the Company and Dr. Leiden entered into an Amended and Restated Employment Agreement that extends the term of his employment until March 31, 2030. The Board believes that, as physician-scientists with proven track records of business leadership, Dr. Kewalramani and Dr. Leiden are best positioned to continue in th",
-        "nivel_ajustado": "amarillo",
-        "badge_ajustado": "🟡 MEDIA",
-        "resumen_ajustado": "8-K — Posible financiación/dilución: pipe"
-      },
       "10q_detail": null,
       "prospecto_detail": null
     }

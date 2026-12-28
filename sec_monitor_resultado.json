@@ -1,16 +1,16 @@
 {
   "version": "v3",
-  "generado": "25/12/2026 14:32",
+  "generado": "28/12/2026 17:30",
   "periodo_dias": 7,
-  "desde": "2026-12-18",
-  "hasta": "2026-12-25",
+  "desde": "2026-12-21",
+  "hasta": "2026-12-28",
   "resumen": {
-    "total_filings": 6,
-    "alertas_rojas": 1,
+    "total_filings": 0,
+    "alertas_rojas": 0,
     "alertas_verdes": 0,
-    "alertas_amarillas": 3,
-    "alertas_azules": 2,
-    "sin_novedad": 13
+    "alertas_amarillas": 0,
+    "alertas_azules": 0,
+    "sin_novedad": 17
   },
   "tickers": {
     "SNDX": {
@@ -96,36 +96,9 @@
       "cik": "0001745999",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-12-18",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070",
-          "detalle": "4",
-          "empresa_sec": "Beam Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526502178/xslF345X06/ownership.xml",
-          "form4_detail": {
-            "insider_nombre": "FMR LLC",
-            "insider_cargo": null,
-            "transaccion_codigo": "S",
-            "transaccion_tipo": "Venta",
-            "transaccion_acciones": "185161",
-            "transaccion_precio": "26.68",
-            "transaccion_fecha": "2026-12-16",
-            "acciones_post": "656070",
-            "footnotes": null,
-            "es_rutinaria": false,
-            "resumen_detail": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "OCUL": {
@@ -156,36 +129,9 @@
       "cik": "0001888886",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-12-18",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532",
-          "detalle": "4",
-          "empresa_sec": "Structure Therapeutics Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1888886/000119312526502180/xslF345X06/ownership.xml",
-          "form4_detail": {
-            "insider_nombre": "FMR LLC",
-            "insider_cargo": null,
-            "transaccion_codigo": "S",
-            "transaccion_tipo": "Venta",
-            "transaccion_acciones": "108026",
-            "transaccion_precio": "21.06",
-            "transaccion_fecha": "2026-12-16",
-            "acciones_post": "1407532",
-            "footnotes": "Reported securities are represented by American Depositary Shares, each of which represents three Ordinary Shares of the Issuer.",
-            "es_rutinaria": false,
-            "resumen_detail": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "amarillo",
-      "badge": "🟡",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "ABVX": {
@@ -227,53 +173,9 @@
       "cik": "0001359931",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "8-K",
-          "fecha": "2026-12-18",
-          "nivel": "amarillo",
-          "badge": "🟡 MEDIA",
-          "resumen": "8-K — Posibles warrants ligados a financiación; revisar [Items: 1.01, 9.01]",
-          "detalle": "CURRENT REPORT",
-          "empresa_sec": "Protara Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm",
-          "form4_detail": null,
-          "8k_detail": {
-            "items_detectados": [
-              "1.01",
-              "9.01"
-            ],
-            "clasificacion_item": null,
-            "extracto": "Item 1.01 Entry into a Material Definitive Agreement. On December 16, 2026, Protara Therapeutics, Inc. (the Company ) entered into an Underwriting Agreement (the Underwriting Agreement ) with TD Securities (USA) LLC, Cantor Fitzgerald &amp; Co. and LifeSci Capital LLC, as representatives (the Representatives ) of the several underwriters named therein (collectively, the Underwriters ), pursuant to which the Company agreed to sell and issue to the Underwriters an aggregate of 27,002,473 shares (the Shares ) of common stock of the Company, par value $0.001 per share (the Common Stock ) and, in lieu of Shares of Common Stock to certain investors that so choose, pre-funded warrants (the Pre-Funded Warrants ) to purchase up to 9,597,527 shares of Common Stock (the Offering ). In each case, the Shares or Pre-Funded Warrants will be accompanied by common warrants (the Common Warrants ) to purchase an aggregate of up to 18,300,000 shares of Common Stock (or Pre-Funded Warrants in lieu thereof), with an exercise price of $2.050 per share of Common Stock (or $2.049 per Pre-Funded Warrant). The Shares (or Pre-Funded Warrants) and Common Warrants are immediately separable and were issued separately but were only able to be purchased together in the Offering. The price to the public in the Offering was $2.050 per Share and accompanying Common Warrant and $2.049 per Pre-Funded Warrant and accompanying Common Warrant, which is the price per share at which the Shares and accompanying Common Warrants were sold to the public in the Offering, minus the $0.001 exercise price per Pre-Funded War",
-            "nivel_ajustado": "amarillo",
-            "badge_ajustado": "🟡 MEDIA",
-            "resumen_ajustado": "8-K — Posibles warrants ligados a financiación; revisar"
-          },
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "424B5",
-          "fecha": "2026-12-18",
-          "nivel": "rojo",
-          "badge": "🔴 ALTA",
-          "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-          "detalle": "PROSPECTUS SUPPLEMENT",
-          "empresa_sec": "Protara Therapeutics, Inc.",
-          "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
-          "form4_detail": null,
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": {
-            "importe_mm": 300000000.0,
-            "tipo_oferta": "ATM (At-The-Market)",
-            "riesgo_dilucion": "🔴 ALTO",
-            "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-          }
-        }
-      ],
-      "nivel": "rojo",
-      "badge": "🔴",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "SENS": {
@@ -293,62 +195,9 @@
       "cik": "0001104506",
       "origen_cik": "SEC company_tickers.json",
       "validacion_empresa": "OK",
-      "filings": [
-        {
-          "form": "4",
-          "fecha": "2026-12-18",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos",
-          "detalle": "FORM 4",
-          "empresa_sec": "INSMED Inc",
-          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000162828026080406/xslF345X06/wk-form4_1797628527.xml",
-          "form4_detail": {
-            "insider_nombre": "Kane Patrick Kevin",
-            "insider_cargo": "Corporate Controller",
-            "transaccion_codigo": "M",
-            "transaccion_tipo": "Ejercicio opción",
-            "transaccion_acciones": "643",
-            "transaccion_precio": "26.43",
-            "transaccion_fecha": "2026-12-16",
-            "acciones_post": "10564",
-            "footnotes": "This is the weighted average sales price representing 16,000 shares sold at prices ranging from $170.00 to $170.13 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. These stock options were granted under the Company's Amended and Restated 2019 Incentive Plan, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first anniversary of the date of grant (the Initial Vesting Date) and an additional 12.5% vest on each six-month anniversary date of the Initial Vesting Date until fully vested. These stock options were granted under the Company's Amended and Restated 2019 Incentive Plan, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first day of the first month following the first anniversary of the date of grant and an additional 12.5% vest every six months thereafter until fully vested.",
-            "es_rutinaria": true,
-            "resumen_detail": "Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        },
-        {
-          "form": "4",
-          "fecha": "2026-12-18",
-          "nivel": "azul",
-          "badge": "🔵 INFO",
-          "resumen": "Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756",
-          "detalle": "FORM 4",
-          "empresa_sec": "INSMED Inc",
-          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000162828026080403/xslF345X06/wk-form4_1797628483.xml",
-          "form4_detail": {
-            "insider_nombre": "Desjardins Clarissa",
-            "insider_cargo": "Director",
-            "transaccion_codigo": "G",
-            "transaccion_tipo": "Donación",
-            "transaccion_acciones": "4556",
-            "transaccion_precio": "0",
-            "transaccion_fecha": "2026-12-16",
-            "acciones_post": "65756",
-            "footnotes": null,
-            "es_rutinaria": false,
-            "resumen_detail": "Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756"
-          },
-          "8k_detail": null,
-          "10q_detail": null,
-          "prospecto_detail": null
-        }
-      ],
-      "nivel": "azul",
-      "badge": "🔵",
+      "filings": [],
+      "nivel": "ok",
+      "badge": "✅",
       "error": null
     },
     "NWL": {
@@ -359,190 +208,8 @@
       "error": "Sin CIK SEC"
     }
   },
-  "alertas_criticas": [
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "424B5",
-      "fecha": "2026-12-18",
-      "nivel": "rojo",
-      "badge": "🔴 ALTA",
-      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-      "detalle": "PROSPECTUS SUPPLEMENT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
-      "form4_detail": null,
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": {
-        "importe_mm": 300000000.0,
-        "tipo_oferta": "ATM (At-The-Market)",
-        "riesgo_dilucion": "🔴 ALTO",
-        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-      }
-    }
-  ],
-  "todos_filings": [
-    {
-      "ticker": "BEAM",
-      "nombre": "Beam Therapeutics Inc.",
-      "form": "4",
-      "fecha": "2026-12-18",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070",
-      "detalle": "4",
-      "empresa_sec": "Beam Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526502178/xslF345X06/ownership.xml",
-      "form4_detail": {
-        "insider_nombre": "FMR LLC",
-        "insider_cargo": null,
-        "transaccion_codigo": "S",
-        "transaccion_tipo": "Venta",
-        "transaccion_acciones": "185161",
-        "transaccion_precio": "26.68",
-        "transaccion_fecha": "2026-12-16",
-        "acciones_post": "656070",
-        "footnotes": null,
-        "es_rutinaria": false,
-        "resumen_detail": "FMR LLC → Venta 185,161 acciones @ $26.68 | Post: 656,070"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "GPCR",
-      "nombre": "Structure Therapeutics Inc.",
-      "form": "4",
-      "fecha": "2026-12-18",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532",
-      "detalle": "4",
-      "empresa_sec": "Structure Therapeutics Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1888886/000119312526502180/xslF345X06/ownership.xml",
-      "form4_detail": {
-        "insider_nombre": "FMR LLC",
-        "insider_cargo": null,
-        "transaccion_codigo": "S",
-        "transaccion_tipo": "Venta",
-        "transaccion_acciones": "108026",
-        "transaccion_precio": "21.06",
-        "transaccion_fecha": "2026-12-16",
-        "acciones_post": "1407532",
-        "footnotes": "Reported securities are represented by American Depositary Shares, each of which represents three Ordinary Shares of the Issuer.",
-        "es_rutinaria": false,
-        "resumen_detail": "FMR LLC → Venta 108,026 acciones @ $21.06 | Post: 1,407,532"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "8-K",
-      "fecha": "2026-12-18",
-      "nivel": "amarillo",
-      "badge": "🟡 MEDIA",
-      "resumen": "8-K — Posibles warrants ligados a financiación; revisar [Items: 1.01, 9.01]",
-      "detalle": "CURRENT REPORT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm",
-      "form4_detail": null,
-      "8k_detail": {
-        "items_detectados": [
-          "1.01",
-          "9.01"
-        ],
-        "clasificacion_item": null,
-        "extracto": "Item 1.01 Entry into a Material Definitive Agreement. On December 16, 2026, Protara Therapeutics, Inc. (the Company ) entered into an Underwriting Agreement (the Underwriting Agreement ) with TD Securities (USA) LLC, Cantor Fitzgerald &amp; Co. and LifeSci Capital LLC, as representatives (the Representatives ) of the several underwriters named therein (collectively, the Underwriters ), pursuant to which the Company agreed to sell and issue to the Underwriters an aggregate of 27,002,473 shares (the Shares ) of common stock of the Company, par value $0.001 per share (the Common Stock ) and, in lieu of Shares of Common Stock to certain investors that so choose, pre-funded warrants (the Pre-Funded Warrants ) to purchase up to 9,597,527 shares of Common Stock (the Offering ). In each case, the Shares or Pre-Funded Warrants will be accompanied by common warrants (the Common Warrants ) to purchase an aggregate of up to 18,300,000 shares of Common Stock (or Pre-Funded Warrants in lieu thereof), with an exercise price of $2.050 per share of Common Stock (or $2.049 per Pre-Funded Warrant). The Shares (or Pre-Funded Warrants) and Common Warrants are immediately separable and were issued separately but were only able to be purchased together in the Offering. The price to the public in the Offering was $2.050 per Share and accompanying Common Warrant and $2.049 per Pre-Funded Warrant and accompanying Common Warrant, which is the price per share at which the Shares and accompanying Common Warrants were sold to the public in the Offering, minus the $0.001 exercise price per Pre-Funded War",
-        "nivel_ajustado": "amarillo",
-        "badge_ajustado": "🟡 MEDIA",
-        "resumen_ajustado": "8-K — Posibles warrants ligados a financiación; revisar"
-      },
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "TARA",
-      "nombre": "Protara Therapeutics, Inc.",
-      "form": "424B5",
-      "fecha": "2026-12-18",
-      "nivel": "rojo",
-      "badge": "🔴 ALTA",
-      "resumen": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO",
-      "detalle": "PROSPECTUS SUPPLEMENT",
-      "empresa_sec": "Protara Therapeutics, Inc.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm",
-      "form4_detail": null,
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": {
-        "importe_mm": 300000000.0,
-        "tipo_oferta": "ATM (At-The-Market)",
-        "riesgo_dilucion": "🔴 ALTO",
-        "resumen_oferta": "ATM (At-The-Market) · $300000000.0M · Dilución 🔴 ALTO"
-      }
-    },
-    {
-      "ticker": "INSM",
-      "nombre": "INSMED Inc",
-      "form": "4",
-      "fecha": "2026-12-18",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos",
-      "detalle": "FORM 4",
-      "empresa_sec": "INSMED Inc",
-      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000162828026080406/xslF345X06/wk-form4_1797628527.xml",
-      "form4_detail": {
-        "insider_nombre": "Kane Patrick Kevin",
-        "insider_cargo": "Corporate Controller",
-        "transaccion_codigo": "M",
-        "transaccion_tipo": "Ejercicio opción",
-        "transaccion_acciones": "643",
-        "transaccion_precio": "26.43",
-        "transaccion_fecha": "2026-12-16",
-        "acciones_post": "10564",
-        "footnotes": "This is the weighted average sales price representing 16,000 shares sold at prices ranging from $170.00 to $170.13 per share. The Reporting Person undertakes to provide to the SEC staff, the issuer, or a security holder of the issuer the number of shares sold at each price within the price range upon request. These stock options were granted under the Company's Amended and Restated 2019 Incentive Plan, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first anniversary of the date of grant (the Initial Vesting Date) and an additional 12.5% vest on each six-month anniversary date of the Initial Vesting Date until fully vested. These stock options were granted under the Company's Amended and Restated 2019 Incentive Plan, as amended. The options become exercisable based on the following vesting schedule: 25% vest on the first day of the first month following the first anniversary of the date of grant and an additional 12.5% vest every six months thereafter until fully vested.",
-        "es_rutinaria": true,
-        "resumen_detail": "Kane Patrick Kevin (Corporate Controller) → Ejercicio opción 643 acciones @ $26.43 | Post: 10,564 | Rutinaria/RSU/impuestos"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    },
-    {
-      "ticker": "INSM",
-      "nombre": "INSMED Inc",
-      "form": "4",
-      "fecha": "2026-12-18",
-      "nivel": "azul",
-      "badge": "🔵 INFO",
-      "resumen": "Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756",
-      "detalle": "FORM 4",
-      "empresa_sec": "INSMED Inc",
-      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000162828026080403/xslF345X06/wk-form4_1797628483.xml",
-      "form4_detail": {
-        "insider_nombre": "Desjardins Clarissa",
-        "insider_cargo": "Director",
-        "transaccion_codigo": "G",
-        "transaccion_tipo": "Donación",
-        "transaccion_acciones": "4556",
-        "transaccion_precio": "0",
-        "transaccion_fecha": "2026-12-16",
-        "acciones_post": "65756",
-        "footnotes": null,
-        "es_rutinaria": false,
-        "resumen_detail": "Desjardins Clarissa (Director) → Donación 4,556 acciones @ $0.00 | Post: 65,756"
-      },
-      "8k_detail": null,
-      "10q_detail": null,
-      "prospecto_detail": null
-    }
-  ],
+  "alertas_criticas": [],
+  "todos_filings": [],
   "clinicaltrials": {
     "SNDX": [
       {
@@ -554,7 +221,7 @@
         "nivel": "verde",
         "badge": "🟢",
         "enrollment": 447,
-        "ultima_actualizacion": "2026-11-23",
+        "ultima_actualizacion": "2026-12-28",
         "fecha_completion_primaria": "2027-12-15",
         "changed": true,
         "url": "https://clinicaltrials.gov/study/NCT04065399"
@@ -568,7 +235,7 @@
         "nivel": "verde",
         "badge": "🟢",
         "enrollment": 468,
-        "ultima_actualizacion": "2026-11-25",
+        "ultima_actualizacion": "2026-12-28",
         "fecha_completion_primaria": "2029-06",
         "changed": true,
         "url": "https://clinicaltrials.gov/study/NCT07211958"
@@ -612,7 +279,7 @@
         "nivel": "verde",
         "badge": "🟢",
         "enrollment": 150,
-        "ultima_actualizacion": "2026-12-02",
+        "ultima_actualizacion": "2026-12-28",
         "fecha_completion_primaria": "2028-07",
         "changed": true,
         "url": "https://clinicaltrials.gov/study/NCT07486934"

@@ -1,8 +1,8 @@
 {
-  "generado": "28/12/2026 17:41 UTC",
+  "generado": "29/12/2026 15:44 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-25",
-  "hasta": "2026-12-28",
+  "desde": "2026-12-26",
+  "hasta": "2026-12-29",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -13,6 +13,18 @@
     "ARGX": {
       "nombre": "ARGX",
       "noticias": [
+        {
+          "ticker": "ARGX",
+          "titulo": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
+          "resumen": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
+          "fuente": "Yahoo",
+          "fecha": "28 Dec 2026 15:40 UTC",
+          "url": "https://finnhub.io/api/news?id=2bf3f772105dc567807042c180b7a412e053b14177358a677f8f7af12f6ee3d8",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "ARGX",
           "titulo": "THW: 10% Managed Distribution Policy With Discount Looking More Appealing",
@@ -27,7 +39,7 @@
         }
       ],
       "nivel": "azul",
-      "total": 1
+      "total": 2
     },
     "DYN": {
       "nombre": "DYN",
@@ -46,47 +58,35 @@
       "noticias": [
         {
           "ticker": "VKTX",
-          "titulo": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
-          "resumen": "These three healthcare leaders could keep on giving well beyond the holidays.",
+          "titulo": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
+          "resumen": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
           "fuente": "Yahoo",
-          "fecha": "26 Dec 2026 10:22 UTC",
-          "url": "https://finnhub.io/api/news?id=cce45792878582ca8eecab1c1c67a750721c112a2f4bc83c372508abe5e59b89",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
-          "resumen": "Viking Therapeutics (VKTX) drew attention after its shares gained 2.28% in the latest session, outpacing the S&P 500, as investors looked ahead to an earnings report projected to show a smaller loss. That move comes after a sharp pullback, with the 7-day share price return down 25.81% and the 90-day",
-          "fuente": "Yahoo",
-          "fecha": "26 Dec 2026 03:08 UTC",
-          "url": "https://finnhub.io/api/news?id=8d354e1a6ae01ebeaa0aebb29e0b0b66ff7d8a0c1caeb9016cbdc66d6520291e",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
-          "resumen": "This small biotech has a weight-loss candidate that could disrupt the market.",
-          "fuente": "Yahoo",
-          "fecha": "25 Dec 2026 23:05 UTC",
-          "url": "https://finnhub.io/api/news?id=a9e7a573969dcbb19105d0e85395aeceffe87d9b51952be036a12e2a247c79c6",
+          "fecha": "28 Dec 2026 20:50 UTC",
+          "url": "https://finnhub.io/api/news?id=8123d9dc55c2b6b1742c648680ac14939b8e166adf6574f7274762b181c40708",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         }
       ],
-      "nivel": "rojo",
-      "total": 3
+      "nivel": "azul",
+      "total": 1
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
+        {
+          "ticker": "VRTX",
+          "titulo": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
+          "resumen": "I believe Vertex Pharmaceuticals Incorporated shares have completed their technical pullback following the FDA's unexpected review extension for povetacicept.",
+          "fuente": "SeekingAlpha",
+          "fecha": "29 Dec 2026 08:41 UTC",
+          "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2217679992/image_2217679992.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
         {
           "ticker": "VRTX",
           "titulo": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
@@ -110,21 +110,9 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
-          "resumen": "These three healthcare leaders could keep on giving well beyond the holidays.",
-          "fuente": "Yahoo",
-          "fecha": "26 Dec 2026 10:22 UTC",
-          "url": "https://finnhub.io/api/news?id=cce45792878582ca8eecab1c1c67a750721c112a2f4bc83c372508abe5e59b89",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
-      "nivel": "azul",
+      "nivel": "rojo",
       "total": 3
     },
     "ALNY": {
@@ -147,27 +135,91 @@
     },
     "CAI": {
       "nombre": "CAI",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "CAI",
+          "titulo": "Caris Life Sciences: Some Uncertainties For Their Early Cancer Detection Test, But Attractive Reward/Risk",
+          "resumen": "The bull case for Caris Life Sciences: its sequencing data supports a narrow moat, while Caris Detect coverage remains uncertain.",
+          "fuente": "SeekingAlpha",
+          "fecha": "29 Dec 2026 03:11 UTC",
+          "url": "https://finnhub.io/api/news?id=7e82948c634587ea6548e0be7fb9dbafabe4ac431398a732fa076cc7a4e0662b",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1495638667/image_1495638667.jpg?io=getty-c-og",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "GPCR": {
       "nombre": "GPCR",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "GPCR",
+          "titulo": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
+          "resumen": "Novo will cut Wegovy’s list price by about 50% and Ozempic’s by 35%, while Lilly plans price cuts of up to 71% on two diabetes treatments.",
+          "fuente": "Yahoo",
+          "fecha": "28 Dec 2026 13:08 UTC",
+          "url": "https://finnhub.io/api/news?id=36e71e2c06a5e0ec9493267aa99cdbf37a868968033d6f2ad46dfd80daffaf7c",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "ABVX": {
       "nombre": "ABVX",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "ABVX",
+          "titulo": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
+          "resumen": "European equities traded in the US as American depositary receipts were slightly higher on Monday mo",
+          "fuente": "Yahoo",
+          "fecha": "28 Dec 2026 16:25 UTC",
+          "url": "https://finnhub.io/api/news?id=cf8efce49769286275804b3064b6ea1d126a583e363c5ebf00b461ccc8e9be4b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 1
     },
     "VERA": {
       "nombre": "VERA",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "VERA",
+          "titulo": "Why Vera Therapeutics Stock Topped the Market Today",
+          "resumen": "An analyst reiterated his extremely bullish take on the biotech.",
+          "fuente": "Yahoo",
+          "fecha": "28 Dec 2026 23:30 UTC",
+          "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VERA",
+          "titulo": "VERA's Trutakna sBLA Gets FDA Priority Review for Kidney Disease",
+          "resumen": "Vera Therapeutics wins priority review for Trutakna's full IgAN approval bid after phase III data show a 76% lower risk of kidney disease progression.",
+          "fuente": "Yahoo",
+          "fecha": "28 Dec 2026 14:19 UTC",
+          "url": "https://finnhub.io/api/news?id=9b1ea2a3050fdc38018111a15acf891a86bc60296280031d487660ecf2e57e56",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        }
+      ],
+      "nivel": "rojo",
+      "total": 2
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -208,59 +260,59 @@
     }
   },
   "resumen": {
-    "total_noticias": 8,
-    "tickers_con_noticias": 4,
-    "alertas_urgentes": 1,
-    "sin_noticias": 13
+    "total_noticias": 12,
+    "tickers_con_noticias": 8,
+    "alertas_urgentes": 4,
+    "sin_noticias": 9
   },
   "todas_noticias": [
     {
-      "ticker": "VKTX",
-      "titulo": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
-      "resumen": "Viking Therapeutics (VKTX) drew attention after its shares gained 2.28% in the latest session, outpacing the S&P 500, as investors looked ahead to an earnings report projected to show a smaller loss. That move comes after a sharp pullback, with the 7-day share price return down 25.81% and the 90-day",
+      "ticker": "VERA",
+      "titulo": "VERA's Trutakna sBLA Gets FDA Priority Review for Kidney Disease",
+      "resumen": "Vera Therapeutics wins priority review for Trutakna's full IgAN approval bid after phase III data show a 76% lower risk of kidney disease progression.",
       "fuente": "Yahoo",
-      "fecha": "26 Dec 2026 03:08 UTC",
-      "url": "https://finnhub.io/api/news?id=8d354e1a6ae01ebeaa0aebb29e0b0b66ff7d8a0c1caeb9016cbdc66d6520291e",
+      "fecha": "28 Dec 2026 14:19 UTC",
+      "url": "https://finnhub.io/api/news?id=9b1ea2a3050fdc38018111a15acf891a86bc60296280031d487660ecf2e57e56",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
-      "resumen": "This small biotech has a weight-loss candidate that could disrupt the market.",
+      "ticker": "ABVX",
+      "titulo": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
+      "resumen": "European equities traded in the US as American depositary receipts were slightly higher on Monday mo",
       "fuente": "Yahoo",
-      "fecha": "25 Dec 2026 23:05 UTC",
-      "url": "https://finnhub.io/api/news?id=a9e7a573969dcbb19105d0e85395aeceffe87d9b51952be036a12e2a247c79c6",
+      "fecha": "28 Dec 2026 16:25 UTC",
+      "url": "https://finnhub.io/api/news?id=cf8efce49769286275804b3064b6ea1d126a583e363c5ebf00b461ccc8e9be4b",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
-      "resumen": "These three healthcare leaders could keep on giving well beyond the holidays.",
-      "fuente": "Yahoo",
-      "fecha": "26 Dec 2026 10:22 UTC",
-      "url": "https://finnhub.io/api/news?id=cce45792878582ca8eecab1c1c67a750721c112a2f4bc83c372508abe5e59b89",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "ticker": "CAI",
+      "titulo": "Caris Life Sciences: Some Uncertainties For Their Early Cancer Detection Test, But Attractive Reward/Risk",
+      "resumen": "The bull case for Caris Life Sciences: its sequencing data supports a narrow moat, while Caris Detect coverage remains uncertain.",
+      "fuente": "SeekingAlpha",
+      "fecha": "29 Dec 2026 03:11 UTC",
+      "url": "https://finnhub.io/api/news?id=7e82948c634587ea6548e0be7fb9dbafabe4ac431398a732fa076cc7a4e0662b",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1495638667/image_1495638667.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VRTX",
-      "titulo": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
-      "resumen": "These three healthcare leaders could keep on giving well beyond the holidays.",
-      "fuente": "Yahoo",
-      "fecha": "26 Dec 2026 10:22 UTC",
-      "url": "https://finnhub.io/api/news?id=cce45792878582ca8eecab1c1c67a750721c112a2f4bc83c372508abe5e59b89",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "titulo": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
+      "resumen": "I believe Vertex Pharmaceuticals Incorporated shares have completed their technical pullback following the FDA's unexpected review extension for povetacicept.",
+      "fuente": "SeekingAlpha",
+      "fecha": "29 Dec 2026 08:41 UTC",
+      "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2217679992/image_2217679992.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VRTX",
@@ -306,6 +358,54 @@
       "fecha": "28 Dec 2026 09:04 UTC",
       "url": "https://finnhub.io/api/news?id=474dc8c625d9a61cb157f9fe852d189650ccf5f3c273e4251ef86be92d1a85d0",
       "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2242190549/image_2242190549.jpg?io=getty-c-og",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "GPCR",
+      "titulo": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
+      "resumen": "Novo will cut Wegovy’s list price by about 50% and Ozempic’s by 35%, while Lilly plans price cuts of up to 71% on two diabetes treatments.",
+      "fuente": "Yahoo",
+      "fecha": "28 Dec 2026 13:08 UTC",
+      "url": "https://finnhub.io/api/news?id=36e71e2c06a5e0ec9493267aa99cdbf37a868968033d6f2ad46dfd80daffaf7c",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ARGX",
+      "titulo": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
+      "resumen": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
+      "fuente": "Yahoo",
+      "fecha": "28 Dec 2026 15:40 UTC",
+      "url": "https://finnhub.io/api/news?id=2bf3f772105dc567807042c180b7a412e053b14177358a677f8f7af12f6ee3d8",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
+      "resumen": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
+      "fuente": "Yahoo",
+      "fecha": "28 Dec 2026 20:50 UTC",
+      "url": "https://finnhub.io/api/news?id=8123d9dc55c2b6b1742c648680ac14939b8e166adf6574f7274762b181c40708",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VERA",
+      "titulo": "Why Vera Therapeutics Stock Topped the Market Today",
+      "resumen": "An analyst reiterated his extremely bullish take on the biotech.",
+      "fuente": "Yahoo",
+      "fecha": "28 Dec 2026 23:30 UTC",
+      "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"

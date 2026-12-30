@@ -1,8 +1,8 @@
 {
-  "generado": "29/12/2026 15:44 UTC",
+  "generado": "30/12/2026 15:01 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-26",
-  "hasta": "2026-12-29",
+  "desde": "2026-12-27",
+  "hasta": "2026-12-30",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -77,6 +77,30 @@
       "noticias": [
         {
           "ticker": "VRTX",
+          "titulo": "Own Eli Lilly? Its Supply Quiet Is Good News",
+          "resumen": "At Tuesday's close, Eli Lilly stock cost about 44 times the company's earnings over the past year, roughly twice the S&P 500's 22 times. At that price, you want to know what management thinks you are buying. In 2025, it kept making the case that Lilly could make enough of its weight-loss and diabete",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 12:15 UTC",
+          "url": "https://finnhub.io/api/news?id=e9943d8d64354912bb39a4a8a8189b79afa3367f459f70c869b5bb63ea5cf735",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Gilead Stock Once Took Nine Years To Recover",
+          "resumen": "After a year like this one, most owners of Gilead Sciences, the drug maker, see little reason to sell. Counting dividends, it is up about 36% over the past year, while an S&P 500 fund, which holds the 500 largest US companies, gained about 8%. But Gilead once took more than nine years to climb back ",
+          "fuente": "Yahoo",
+          "fecha": "29 Dec 2026 15:25 UTC",
+          "url": "https://finnhub.io/api/news?id=156af471082d169b992775de45d165963893637d4a4ace2cd1fc286bac5406eb",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
           "titulo": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
           "resumen": "I believe Vertex Pharmaceuticals Incorporated shares have completed their technical pullback following the FDA's unexpected review extension for povetacicept.",
           "fuente": "SeekingAlpha",
@@ -113,7 +137,7 @@
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 5
     },
     "ALNY": {
       "nombre": "ALNY",
@@ -260,7 +284,7 @@
     }
   },
   "resumen": {
-    "total_noticias": 12,
+    "total_noticias": 14,
     "tickers_con_noticias": 8,
     "alertas_urgentes": 4,
     "sin_noticias": 9
@@ -310,6 +334,18 @@
       "fecha": "29 Dec 2026 08:41 UTC",
       "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
       "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2217679992/image_2217679992.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Own Eli Lilly? Its Supply Quiet Is Good News",
+      "resumen": "At Tuesday's close, Eli Lilly stock cost about 44 times the company's earnings over the past year, roughly twice the S&P 500's 22 times. At that price, you want to know what management thinks you are buying. In 2025, it kept making the case that Lilly could make enough of its weight-loss and diabete",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 12:15 UTC",
+      "url": "https://finnhub.io/api/news?id=e9943d8d64354912bb39a4a8a8189b79afa3367f459f70c869b5bb63ea5cf735",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
@@ -405,6 +441,18 @@
       "fuente": "Yahoo",
       "fecha": "28 Dec 2026 23:30 UTC",
       "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Gilead Stock Once Took Nine Years To Recover",
+      "resumen": "After a year like this one, most owners of Gilead Sciences, the drug maker, see little reason to sell. Counting dividends, it is up about 36% over the past year, while an S&P 500 fund, which holds the 500 largest US companies, gained about 8%. But Gilead once took more than nine years to climb back ",
+      "fuente": "Yahoo",
+      "fecha": "29 Dec 2026 15:25 UTC",
+      "url": "https://finnhub.io/api/news?id=156af471082d169b992775de45d165963893637d4a4ace2cd1fc286bac5406eb",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",

@@ -1,7 +1,7 @@
 {
   "version": "v9.3",
-  "generado": "29/12/2026 16:41",
-  "fecha": "2026-12-29",
+  "generado": "30/12/2026 16:23",
+  "fecha": "2026-12-30",
   "resumen": {
     "total_ensayos": 34,
     "prioridad_alta": 25,
@@ -1577,14 +1577,7 @@
           "ventana": "2026-2027",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-12-09 → 2026-12-29"
-            }
-          ],
+          "cambios": [],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -1647,14 +1640,7 @@
           "ventana": "2027-2030",
           "monitorizar": true,
           "peso_importancia": 7,
-          "cambios": [
-            {
-              "tipo": "last_update_posted",
-              "nivel": "azul",
-              "badge": "🔵",
-              "mensaje": "Última actualización: 2026-12-16 → 2026-12-29"
-            }
-          ],
+          "cambios": [],
           "nivel": "azul",
           "badge": "🔵",
           "error": null
@@ -2663,60 +2649,6 @@
       "errores_validacion": [],
       "cambios": [],
       "url": "https://clinicaltrials.gov/study/NCT06298552"
-    },
-    {
-      "ticker": "ARGX",
-      "nct": "NCT06742190",
-      "nombre": "EMPASSION Ph3 — empasiprubart vs IVIg — MMN",
-      "nivel": "azul",
-      "badge": "🔵",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "primary_completion_date": "2026-10-22",
-      "mensaje": "Activo, sin reclutamiento",
-      "prioridad": "media",
-      "estrellas": "⭐⭐",
-      "tipo": "pivotal",
-      "catalizador": "datos Phase 3",
-      "ventana": "2026-2027",
-      "peso_importancia": 7,
-      "validacion_ok": true,
-      "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-12-09 → 2026-12-29"
-        }
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06742190"
-    },
-    {
-      "ticker": "ARGX",
-      "nct": "NCT06920004",
-      "nombre": "emvigorate Ph3 — empasiprubart vs IVIg — CIDP head-to-head",
-      "nivel": "azul",
-      "badge": "🔵",
-      "status": "RECRUITING",
-      "primary_completion_date": "2027-09",
-      "mensaje": "Reclutando",
-      "prioridad": "media",
-      "estrellas": "⭐⭐",
-      "tipo": "pivotal",
-      "catalizador": "datos Phase 3",
-      "ventana": "2027-2030",
-      "peso_importancia": 7,
-      "validacion_ok": true,
-      "errores_validacion": [],
-      "cambios": [
-        {
-          "tipo": "last_update_posted",
-          "nivel": "azul",
-          "badge": "🔵",
-          "mensaje": "Última actualización: 2026-12-16 → 2026-12-29"
-        }
-      ],
-      "url": "https://clinicaltrials.gov/study/NCT06920004"
     },
     {
       "ticker": "DNLI",

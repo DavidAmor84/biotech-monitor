@@ -1,8 +1,8 @@
 {
-  "generado": "30/12/2026 15:01 UTC",
+  "generado": "31/12/2026 15:14 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-27",
-  "hasta": "2026-12-30",
+  "desde": "2026-12-28",
+  "hasta": "2026-12-31",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -24,22 +24,10 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "ARGX",
-          "titulo": "THW: 10% Managed Distribution Policy With Discount Looking More Appealing",
-          "resumen": "The abrdn World Healthcare Fund offers global healthcare exposure, an attractive monthly distribution, and a discount that has been widening.",
-          "fuente": "SeekingAlpha",
-          "fecha": "28 Dec 2026 09:04 UTC",
-          "url": "https://finnhub.io/api/news?id=474dc8c625d9a61cb157f9fe852d189650ccf5f3c273e4251ef86be92d1a85d0",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2242190549/image_2242190549.jpg?io=getty-c-og",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "azul",
-      "total": 2
+      "total": 1
     },
     "DYN": {
       "nombre": "DYN",
@@ -58,6 +46,30 @@
       "noticias": [
         {
           "ticker": "VKTX",
+          "titulo": "Viking Therapeutics, Inc. (VKTX) Declines More Than Market: Some Information for Investors",
+          "resumen": "Viking Therapeutics, Inc. (VKTX) closed at $27.42 in the latest trading session, marking a -2.77% move from the prior day.",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 21:50 UTC",
+          "url": "https://finnhub.io/api/news?id=eac021abed5aea9400a3da812d6fe19da3b5210e10e3b6c46219ec69cd6d6523",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Viking Stock's Cash Won't Protect Your Shares",
+          "resumen": "If you own Viking Therapeutics after it lost more than a quarter of its value on Monday, Dec 21, you might take comfort in the cash it holds, about $960 million. That cash is real, but it covers only $7.53 of the $28.20 the stock closed at on Tuesday, Dec 29. The rest of what you own is a bet on one",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 12:35 UTC",
+          "url": "https://finnhub.io/api/news?id=c359f8acc798b1b9b7c782f9c113accca5ec488bce066ccf6ebf6d9b32a25e7d",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VKTX",
           "titulo": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
           "resumen": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
           "fuente": "Yahoo",
@@ -69,19 +81,19 @@
           "badge": "🔵"
         }
       ],
-      "nivel": "azul",
-      "total": 1
+      "nivel": "rojo",
+      "total": 3
     },
     "VRTX": {
       "nombre": "VRTX",
       "noticias": [
         {
           "ticker": "VRTX",
-          "titulo": "Own Eli Lilly? Its Supply Quiet Is Good News",
-          "resumen": "At Tuesday's close, Eli Lilly stock cost about 44 times the company's earnings over the past year, roughly twice the S&P 500's 22 times. At that price, you want to know what management thinks you are buying. In 2025, it kept making the case that Lilly could make enough of its weight-loss and diabete",
+          "titulo": "Before the Ball Drops: The One Healthcare Stock I'd Buy With My Last Dollar of 2026",
+          "resumen": "This biotech company recently raised full-year guidance.",
           "fuente": "Yahoo",
-          "fecha": "30 Dec 2026 12:15 UTC",
-          "url": "https://finnhub.io/api/news?id=e9943d8d64354912bb39a4a8a8189b79afa3367f459f70c869b5bb63ea5cf735",
+          "fecha": "31 Dec 2026 11:22 UTC",
+          "url": "https://finnhub.io/api/news?id=3f73b9668a3e0b49a45d5153d70df71ceab154e0849a25562cb57998022629da",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": true,
           "nivel": "rojo",
@@ -89,35 +101,23 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "Gilead Stock Once Took Nine Years To Recover",
-          "resumen": "After a year like this one, most owners of Gilead Sciences, the drug maker, see little reason to sell. Counting dividends, it is up about 36% over the past year, while an S&P 500 fund, which holds the 500 largest US companies, gained about 8%. But Gilead once took more than nine years to climb back ",
-          "fuente": "Yahoo",
-          "fecha": "29 Dec 2026 15:25 UTC",
-          "url": "https://finnhub.io/api/news?id=156af471082d169b992775de45d165963893637d4a4ace2cd1fc286bac5406eb",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
-        },
-        {
-          "ticker": "VRTX",
-          "titulo": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
-          "resumen": "I believe Vertex Pharmaceuticals Incorporated shares have completed their technical pullback following the FDA's unexpected review extension for povetacicept.",
+          "titulo": "Incyte: The Jakafi Patent Cliff Is Priced In, The Pipeline Isn't",
+          "resumen": "Incyte trades at 13.8x forward 2027 earnings and 3.9x forward sales, reflecting fears that appear excessive relative to its growth and margins.",
           "fuente": "SeekingAlpha",
-          "fecha": "29 Dec 2026 08:41 UTC",
-          "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2217679992/image_2217679992.jpg?io=getty-c-og",
+          "fecha": "31 Dec 2026 04:54 UTC",
+          "url": "https://finnhub.io/api/news?id=c2796be7482fb8c430efca1ce7564485104569e14bceefb27d666389f502da95",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1893449171/image_1893449171.jpg?io=getty-c-og",
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
         },
         {
           "ticker": "VRTX",
-          "titulo": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
-          "resumen": "Vertex's diversification strategy is finally starting to yield some fruit, with the possibility of more on the way in 2027.",
+          "titulo": "Vertex Pharmaceuticals (VRTX) Dips More Than Broader Market: What You Should Know",
+          "resumen": "In the closing of the recent trading day, Vertex Pharmaceuticals (VRTX) stood at $513.85, denoting a -1.61% move from the preceding trading day.",
           "fuente": "Yahoo",
-          "fecha": "27 Dec 2026 22:36 UTC",
-          "url": "https://finnhub.io/api/news?id=d9212755d3a8eae9b9cd7bc2f42e4e2c8c35291fa9c0c64d0ea83ff915231276",
+          "fecha": "30 Dec 2026 22:00 UTC",
+          "url": "https://finnhub.io/api/news?id=eb65ca6ea09a1b596628307388628db3683be970991a07758d9f645d8268fe4b",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -125,11 +125,23 @@
         },
         {
           "ticker": "VRTX",
-          "titulo": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
-          "resumen": "One thing they have in common: They have attractive pipelines.",
+          "titulo": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+          "resumen": "AI has been the sole obsession of the smartest money on Wall Street for the better part of the last two years. That obsession has loosened a bit in recent days. A sell-off that began in chip and memory stocks this fall had a reach that went beyond the technology sector. And along with the […]",
           "fuente": "Yahoo",
-          "fecha": "27 Dec 2026 20:05 UTC",
-          "url": "https://finnhub.io/api/news?id=6dc999d7b9f84ed93e4c94e1162eb2ad1e83fe625353630d78fabf6d3afe567b",
+          "fecha": "30 Dec 2026 20:34 UTC",
+          "url": "https://finnhub.io/api/news?id=44a600a1e3c6bb11969b028e5af5f3faaf1b118f433c89abceae34f916b53217",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VRTX",
+          "titulo": "Should You Sell AbbVie Stock Or Hold It?",
+          "resumen": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on wh",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 14:30 UTC",
+          "url": "https://finnhub.io/api/news?id=7e35b122ea9f4a9cf4f91c075fdb2c54d4bd1be8a7113d3e192547f4c0ba9fdd",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -162,6 +174,42 @@
       "noticias": [
         {
           "ticker": "CAI",
+          "titulo": "CAI Stock Gains After Hours On S&P SmallCap 600 Inclusion While PZZA Stock Slips On Ouster",
+          "resumen": "PZZA stock has more than halved this year amid persistent pressure from weaker North American sales, restaurant closures, and a suspended dividend as it executes a multi-year turnaround.",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 00:04 UTC",
+          "url": "https://finnhub.io/api/news?id=54256b82ed52a7ce823462aee000cd64dc340737834552969302b9861e5da03b",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
+          "titulo": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+          "resumen": "S&P Dow Jones Indices will make the following changes to the S&P SmallCap 600:",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 22:57 UTC",
+          "url": "https://finnhub.io/api/news?id=52b78fcb1b021832e0343addcbf85b172b871c489e91580fced0e1083a0a4a0a",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
+          "titulo": "ARDT vs. CAI: Which Stock Should Value Investors Buy Now?",
+          "resumen": "ARDT vs. CAI: Which Stock Is the Better Value Option?",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 15:40 UTC",
+          "url": "https://finnhub.io/api/news?id=adcd1200949add1163335dd6d6dd356ade53a90143c6860b976a40e37a0960ba",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "CAI",
           "titulo": "Caris Life Sciences: Some Uncertainties For Their Early Cancer Detection Test, But Attractive Reward/Risk",
           "resumen": "The bull case for Caris Life Sciences: its sequencing data supports a narrow moat, while Caris Detect coverage remains uncertain.",
           "fuente": "SeekingAlpha",
@@ -174,18 +222,18 @@
         }
       ],
       "nivel": "rojo",
-      "total": 1
+      "total": 4
     },
     "GPCR": {
       "nombre": "GPCR",
       "noticias": [
         {
           "ticker": "GPCR",
-          "titulo": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
-          "resumen": "Novo will cut Wegovy’s list price by about 50% and Ozempic’s by 35%, while Lilly plans price cuts of up to 71% on two diabetes treatments.",
+          "titulo": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
+          "resumen": "This company is one of the smaller players in the weight loss industry and carries risk, but on balance, the risk/reward profile is attractive.",
           "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 13:08 UTC",
-          "url": "https://finnhub.io/api/news?id=36e71e2c06a5e0ec9493267aa99cdbf37a868968033d6f2ad46dfd80daffaf7c",
+          "fecha": "30 Dec 2026 18:50 UTC",
+          "url": "https://finnhub.io/api/news?id=60cbe113838182322b788d038c14febf3dfea9d6ec2603ecd50f8e168b9047a9",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -219,6 +267,18 @@
       "noticias": [
         {
           "ticker": "VERA",
+          "titulo": "Vera Therapeutics (VERA) Following FDA Priority Review Has Valuation Back In Focus",
+          "resumen": "Vera Therapeutics (VERA) is back in focus after the U.S. Food and Drug Administration granted Priority Review to its supplemental biologics filing for TRUTAKNA in primary IgA nephropathy, anchored by Phase 3 data on kidney function stabilization. While the FDA news has pulled Vera Therapeutics back ",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 03:07 UTC",
+          "url": "https://finnhub.io/api/news?id=d237f0c05a128a43c623fb5e2328a6f85685565223ffa54ead00f204e9da20e4",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": true,
+          "nivel": "rojo",
+          "badge": "🔴"
+        },
+        {
+          "ticker": "VERA",
           "titulo": "Why Vera Therapeutics Stock Topped the Market Today",
           "resumen": "An analyst reiterated his extremely bullish take on the biotech.",
           "fuente": "Yahoo",
@@ -228,18 +288,6 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "VERA",
-          "titulo": "VERA's Trutakna sBLA Gets FDA Priority Review for Kidney Disease",
-          "resumen": "Vera Therapeutics wins priority review for Trutakna's full IgAN approval bid after phase III data show a 76% lower risk of kidney disease progression.",
-          "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 14:19 UTC",
-          "url": "https://finnhub.io/api/news?id=9b1ea2a3050fdc38018111a15acf891a86bc60296280031d487660ecf2e57e56",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
       "nivel": "rojo",
@@ -259,49 +307,49 @@
     },
     "SENS": {
       "nombre": "SENS",
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
+    },
+    "INSM": {
+      "nombre": "INSM",
       "noticias": [
         {
-          "ticker": "SENS",
-          "titulo": "Senseonics: Operating Leverage Is Finally Kicking In (Rating Upgrade)",
-          "resumen": "Senseonics' Eversense 365 adoption and improving unit economics support continued outperformance despite premium valuation.",
-          "fuente": "SeekingAlpha",
-          "fecha": "28 Dec 2026 05:00 UTC",
-          "url": "https://finnhub.io/api/news?id=9584749c560ea03df4d3e3732221b6dcd1fc1de66b89be5d4ab819a426f80453",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1605752568/image_1605752568.jpg?io=getty-c-og",
+          "ticker": "INSM",
+          "titulo": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+          "resumen": "AI has been the sole obsession of the smartest money on Wall Street for the better part of the last two years. That obsession has loosened a bit in recent days. A sell-off that began in chip and memory stocks this fall had a reach that went beyond the technology sector. And along with the […]",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 20:34 UTC",
+          "url": "https://finnhub.io/api/news?id=44a600a1e3c6bb11969b028e5af5f3faaf1b118f433c89abceae34f916b53217",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "INSM",
+          "titulo": "LQDA Stock Surges 122.5% in Three Months: More Room to Grow?",
+          "resumen": "LQDA surges 122.6% in three months as Yutrepia sales soar. Can growing adoption and pipeline progress sustain the momentum?",
+          "fuente": "Yahoo",
+          "fecha": "30 Dec 2026 14:28 UTC",
+          "url": "https://finnhub.io/api/news?id=2d7e47b4ca5a1032fb89789ed1c8020dd3536a585d5231513b2a3d1a27caf151",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
         }
       ],
       "nivel": "azul",
-      "total": 1
-    },
-    "INSM": {
-      "nombre": "INSM",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "total": 2
     }
   },
   "resumen": {
-    "total_noticias": 14,
+    "total_noticias": 19,
     "tickers_con_noticias": 8,
-    "alertas_urgentes": 4,
+    "alertas_urgentes": 5,
     "sin_noticias": 9
   },
   "todas_noticias": [
-    {
-      "ticker": "VERA",
-      "titulo": "VERA's Trutakna sBLA Gets FDA Priority Review for Kidney Disease",
-      "resumen": "Vera Therapeutics wins priority review for Trutakna's full IgAN approval bid after phase III data show a 76% lower risk of kidney disease progression.",
-      "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 14:19 UTC",
-      "url": "https://finnhub.io/api/news?id=9b1ea2a3050fdc38018111a15acf891a86bc60296280031d487660ecf2e57e56",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "ABVX",
       "titulo": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
@@ -327,88 +375,52 @@
       "badge": "🔴"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "Vertex Pharmaceuticals: Alyftrek Growth Strengthens The Bull Case",
-      "resumen": "I believe Vertex Pharmaceuticals Incorporated shares have completed their technical pullback following the FDA's unexpected review extension for povetacicept.",
-      "fuente": "SeekingAlpha",
-      "fecha": "29 Dec 2026 08:41 UTC",
-      "url": "https://finnhub.io/api/news?id=6244ca4ad12e2253867187835c8bc517cc48e4a9b73e1c621a5dd38c4024b377",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2217679992/image_2217679992.jpg?io=getty-c-og",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "VRTX",
-      "titulo": "Own Eli Lilly? Its Supply Quiet Is Good News",
-      "resumen": "At Tuesday's close, Eli Lilly stock cost about 44 times the company's earnings over the past year, roughly twice the S&P 500's 22 times. At that price, you want to know what management thinks you are buying. In 2025, it kept making the case that Lilly could make enough of its weight-loss and diabete",
+      "ticker": "VERA",
+      "titulo": "Vera Therapeutics (VERA) Following FDA Priority Review Has Valuation Back In Focus",
+      "resumen": "Vera Therapeutics (VERA) is back in focus after the U.S. Food and Drug Administration granted Priority Review to its supplemental biologics filing for TRUTAKNA in primary IgA nephropathy, anchored by Phase 3 data on kidney function stabilization. While the FDA news has pulled Vera Therapeutics back ",
       "fuente": "Yahoo",
-      "fecha": "30 Dec 2026 12:15 UTC",
-      "url": "https://finnhub.io/api/news?id=e9943d8d64354912bb39a4a8a8189b79afa3367f459f70c869b5bb63ea5cf735",
+      "fecha": "30 Dec 2026 03:07 UTC",
+      "url": "https://finnhub.io/api/news?id=d237f0c05a128a43c623fb5e2328a6f85685565223ffa54ead00f204e9da20e4",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": true,
       "nivel": "rojo",
       "badge": "🔴"
     },
     {
+      "ticker": "VKTX",
+      "titulo": "Viking Stock's Cash Won't Protect Your Shares",
+      "resumen": "If you own Viking Therapeutics after it lost more than a quarter of its value on Monday, Dec 21, you might take comfort in the cash it holds, about $960 million. That cash is real, but it covers only $7.53 of the $28.20 the stock closed at on Tuesday, Dec 29. The rest of what you own is a bet on one",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 12:35 UTC",
+      "url": "https://finnhub.io/api/news?id=c359f8acc798b1b9b7c782f9c113accca5ec488bce066ccf6ebf6d9b32a25e7d",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
+    },
+    {
       "ticker": "VRTX",
-      "titulo": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
-      "resumen": "One thing they have in common: They have attractive pipelines.",
-      "fuente": "Yahoo",
-      "fecha": "27 Dec 2026 20:05 UTC",
-      "url": "https://finnhub.io/api/news?id=6dc999d7b9f84ed93e4c94e1162eb2ad1e83fe625353630d78fabf6d3afe567b",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "titulo": "Incyte: The Jakafi Patent Cliff Is Priced In, The Pipeline Isn't",
+      "resumen": "Incyte trades at 13.8x forward 2027 earnings and 3.9x forward sales, reflecting fears that appear excessive relative to its growth and margins.",
+      "fuente": "SeekingAlpha",
+      "fecha": "31 Dec 2026 04:54 UTC",
+      "url": "https://finnhub.io/api/news?id=c2796be7482fb8c430efca1ce7564485104569e14bceefb27d666389f502da95",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1893449171/image_1893449171.jpg?io=getty-c-og",
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "VRTX",
-      "titulo": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
-      "resumen": "Vertex's diversification strategy is finally starting to yield some fruit, with the possibility of more on the way in 2027.",
+      "titulo": "Before the Ball Drops: The One Healthcare Stock I'd Buy With My Last Dollar of 2026",
+      "resumen": "This biotech company recently raised full-year guidance.",
       "fuente": "Yahoo",
-      "fecha": "27 Dec 2026 22:36 UTC",
-      "url": "https://finnhub.io/api/news?id=d9212755d3a8eae9b9cd7bc2f42e4e2c8c35291fa9c0c64d0ea83ff915231276",
+      "fecha": "31 Dec 2026 11:22 UTC",
+      "url": "https://finnhub.io/api/news?id=3f73b9668a3e0b49a45d5153d70df71ceab154e0849a25562cb57998022629da",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "SENS",
-      "titulo": "Senseonics: Operating Leverage Is Finally Kicking In (Rating Upgrade)",
-      "resumen": "Senseonics' Eversense 365 adoption and improving unit economics support continued outperformance despite premium valuation.",
-      "fuente": "SeekingAlpha",
-      "fecha": "28 Dec 2026 05:00 UTC",
-      "url": "https://finnhub.io/api/news?id=9584749c560ea03df4d3e3732221b6dcd1fc1de66b89be5d4ab819a426f80453",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1605752568/image_1605752568.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "ARGX",
-      "titulo": "THW: 10% Managed Distribution Policy With Discount Looking More Appealing",
-      "resumen": "The abrdn World Healthcare Fund offers global healthcare exposure, an attractive monthly distribution, and a discount that has been widening.",
-      "fuente": "SeekingAlpha",
-      "fecha": "28 Dec 2026 09:04 UTC",
-      "url": "https://finnhub.io/api/news?id=474dc8c625d9a61cb157f9fe852d189650ccf5f3c273e4251ef86be92d1a85d0",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2242190549/image_2242190549.jpg?io=getty-c-og",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "GPCR",
-      "titulo": "Weight-Loss Wars Heat Up Ahead Of 2027 — NVO, LLY, GPCR, ABBV And AMGN Lead Biotech’s Year-End Watchlist",
-      "resumen": "Novo will cut Wegovy’s list price by about 50% and Ozempic’s by 35%, while Lilly plans price cuts of up to 71% on two diabetes treatments.",
-      "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 13:08 UTC",
-      "url": "https://finnhub.io/api/news?id=36e71e2c06a5e0ec9493267aa99cdbf37a868968033d6f2ad46dfd80daffaf7c",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
+      "urgente": true,
+      "nivel": "rojo",
+      "badge": "🔴"
     },
     {
       "ticker": "ARGX",
@@ -447,12 +459,120 @@
       "badge": "🔵"
     },
     {
-      "ticker": "VRTX",
-      "titulo": "Gilead Stock Once Took Nine Years To Recover",
-      "resumen": "After a year like this one, most owners of Gilead Sciences, the drug maker, see little reason to sell. Counting dividends, it is up about 36% over the past year, while an S&P 500 fund, which holds the 500 largest US companies, gained about 8%. But Gilead once took more than nine years to climb back ",
+      "ticker": "INSM",
+      "titulo": "LQDA Stock Surges 122.5% in Three Months: More Room to Grow?",
+      "resumen": "LQDA surges 122.6% in three months as Yutrepia sales soar. Can growing adoption and pipeline progress sustain the momentum?",
       "fuente": "Yahoo",
-      "fecha": "29 Dec 2026 15:25 UTC",
-      "url": "https://finnhub.io/api/news?id=156af471082d169b992775de45d165963893637d4a4ace2cd1fc286bac5406eb",
+      "fecha": "30 Dec 2026 14:28 UTC",
+      "url": "https://finnhub.io/api/news?id=2d7e47b4ca5a1032fb89789ed1c8020dd3536a585d5231513b2a3d1a27caf151",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Should You Sell AbbVie Stock Or Hold It?",
+      "resumen": "If you have owned AbbVie for years, the past year felt like proof you were right. $100,000 in the drug maker's stock a year ago is now worth about $132,000, counting dividends. But a stock can be a good one and still be wrong for money you need soon. Whether to sell depends less on AbbVie than on wh",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 14:30 UTC",
+      "url": "https://finnhub.io/api/news?id=7e35b122ea9f4a9cf4f91c075fdb2c54d4bd1be8a7113d3e192547f4c0ba9fdd",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "ARDT vs. CAI: Which Stock Should Value Investors Buy Now?",
+      "resumen": "ARDT vs. CAI: Which Stock Is the Better Value Option?",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 15:40 UTC",
+      "url": "https://finnhub.io/api/news?id=adcd1200949add1163335dd6d6dd356ade53a90143c6860b976a40e37a0960ba",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "GPCR",
+      "titulo": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
+      "resumen": "This company is one of the smaller players in the weight loss industry and carries risk, but on balance, the risk/reward profile is attractive.",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 18:50 UTC",
+      "url": "https://finnhub.io/api/news?id=60cbe113838182322b788d038c14febf3dfea9d6ec2603ecd50f8e168b9047a9",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+      "resumen": "AI has been the sole obsession of the smartest money on Wall Street for the better part of the last two years. That obsession has loosened a bit in recent days. A sell-off that began in chip and memory stocks this fall had a reach that went beyond the technology sector. And along with the […]",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 20:34 UTC",
+      "url": "https://finnhub.io/api/news?id=44a600a1e3c6bb11969b028e5af5f3faaf1b118f433c89abceae34f916b53217",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "INSM",
+      "titulo": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+      "resumen": "AI has been the sole obsession of the smartest money on Wall Street for the better part of the last two years. That obsession has loosened a bit in recent days. A sell-off that began in chip and memory stocks this fall had a reach that went beyond the technology sector. And along with the […]",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 20:34 UTC",
+      "url": "https://finnhub.io/api/news?id=44a600a1e3c6bb11969b028e5af5f3faaf1b118f433c89abceae34f916b53217",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Viking Therapeutics, Inc. (VKTX) Declines More Than Market: Some Information for Investors",
+      "resumen": "Viking Therapeutics, Inc. (VKTX) closed at $27.42 in the latest trading session, marking a -2.77% move from the prior day.",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 21:50 UTC",
+      "url": "https://finnhub.io/api/news?id=eac021abed5aea9400a3da812d6fe19da3b5210e10e3b6c46219ec69cd6d6523",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VRTX",
+      "titulo": "Vertex Pharmaceuticals (VRTX) Dips More Than Broader Market: What You Should Know",
+      "resumen": "In the closing of the recent trading day, Vertex Pharmaceuticals (VRTX) stood at $513.85, denoting a -1.61% move from the preceding trading day.",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 22:00 UTC",
+      "url": "https://finnhub.io/api/news?id=eb65ca6ea09a1b596628307388628db3683be970991a07758d9f645d8268fe4b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+      "resumen": "S&P Dow Jones Indices will make the following changes to the S&P SmallCap 600:",
+      "fuente": "Yahoo",
+      "fecha": "30 Dec 2026 22:57 UTC",
+      "url": "https://finnhub.io/api/news?id=52b78fcb1b021832e0343addcbf85b172b871c489e91580fced0e1083a0a4a0a",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "CAI Stock Gains After Hours On S&P SmallCap 600 Inclusion While PZZA Stock Slips On Ouster",
+      "resumen": "PZZA stock has more than halved this year amid persistent pressure from weaker North American sales, restaurant closures, and a suspended dividend as it executes a multi-year turnaround.",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 00:04 UTC",
+      "url": "https://finnhub.io/api/news?id=54256b82ed52a7ce823462aee000cd64dc340737834552969302b9861e5da03b",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",

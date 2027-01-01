@@ -1,8 +1,8 @@
 {
-  "generado": "31/12/2026 15:14 UTC",
+  "generado": "01/01/2027 15:46 UTC",
   "plazo_horas": 72,
-  "desde": "2026-12-28",
-  "hasta": "2026-12-31",
+  "desde": "2026-12-29",
+  "hasta": "2027-01-01",
   "tickers": {
     "SNDX": {
       "nombre": "SNDX",
@@ -12,14 +12,20 @@
     },
     "ARGX": {
       "nombre": "ARGX",
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
+    },
+    "DYN": {
+      "nombre": "DYN",
       "noticias": [
         {
-          "ticker": "ARGX",
-          "titulo": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
-          "resumen": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
+          "ticker": "DYN",
+          "titulo": "Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s Biggest Bets",
+          "resumen": "The new ETF's top holdings are AstraZeneca at roughly 4.4%, followed by Vir Biotechnology at 3.7%, Alnylam Pharmaceuticals at 3.7%, Eli Lilly & Co. at 3.6%, and Exelixis at 3.4%.",
           "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 15:40 UTC",
-          "url": "https://finnhub.io/api/news?id=2bf3f772105dc567807042c180b7a412e053b14177358a677f8f7af12f6ee3d8",
+          "fecha": "31 Dec 2026 18:31 UTC",
+          "url": "https://finnhub.io/api/news?id=f13b9fbb2d4971d7630fd988d033478d58fd037840fd033d3d12467c14786619",
           "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
           "urgente": false,
           "nivel": "azul",
@@ -28,12 +34,6 @@
       ],
       "nivel": "azul",
       "total": 1
-    },
-    "DYN": {
-      "nombre": "DYN",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
     },
     "DNLI": {
       "nombre": "DNLI",
@@ -44,6 +44,30 @@
     "VKTX": {
       "nombre": "VKTX",
       "noticias": [
+        {
+          "ticker": "VKTX",
+          "titulo": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts",
+          "resumen": "With a new year gearing up, now’s the perfect time to go looking for the high-upside stocks to refill the portfolio. Everyone has their own preferences when it comes to building an investment portfolio for high growth, but a few factors will always stand out. Chief among these is the average upside,",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 19:00 UTC",
+          "url": "https://finnhub.io/api/news?id=0439863cff1f90898223d6790a3236d18d522a99c7eff904d932a6f8d0406e39",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "VKTX",
+          "titulo": "Could Viking Therapeutics Be the Next Eli Lilly? Here's What Has to Go Right in 2027.",
+          "resumen": "The biotech might struggle to become self-sustaining, which makes it hard to see how it'd become a pharma juggernaut.",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 10:22 UTC",
+          "url": "https://finnhub.io/api/news?id=3fb4c04d04704919aefa00ff5a1cb702e6a4e771977e9133845aa9ed016e744e",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "VKTX",
           "titulo": "Viking Therapeutics, Inc. (VKTX) Declines More Than Market: Some Information for Investors",
@@ -67,22 +91,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VKTX",
-          "titulo": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
-          "resumen": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
-          "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 20:50 UTC",
-          "url": "https://finnhub.io/api/news?id=8123d9dc55c2b6b1742c648680ac14939b8e166adf6574f7274762b181c40708",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 3
+      "total": 4
     },
     "VRTX": {
       "nombre": "VRTX",
@@ -153,25 +165,88 @@
     },
     "ALNY": {
       "nombre": "ALNY",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "ALNY",
+          "titulo": "The Russell 1,000's Biggest Winners And Losers Of 2026",
+          "resumen": "In total, 28 stocks in the Russell 1000 index more than doubled in price this year, compared to 32 that lost more than half of their value.",
+          "fuente": "SeekingAlpha",
+          "fecha": "01 Jan 2027 01:20 UTC",
+          "url": "https://finnhub.io/api/news?id=8bc573f18d907832fbc8adecea0ed7bea9cab884a789fbb733b49d0652352c31",
+          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2185702612/image_2185702612.jpg?io=getty-c-og",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
+        {
+          "ticker": "ALNY",
+          "titulo": "Biogen Stock's Run Was Readable Early, Just Faintly",
+          "resumen": "If you missed the run in Biogen stock, it's easy to assume nobody could have seen it coming. The shares returned about 72%, dividends included, between December 29, 2025 and December 30, 2026. Over that year, what Biogen calls its growth portfolio came to make up most of its core drug sales. The fir",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 11:55 UTC",
+          "url": "https://finnhub.io/api/news?id=1a3d47e607e9f0b4c9c049cd9d42aabdd3c7b8316fd13127b35fa97d2211505f",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 2
     },
     "BEAM": {
       "nombre": "BEAM",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "BEAM",
+          "titulo": "Has Beam Therapeutics (BEAM) Fallen Too Far For Its Sales Base?",
+          "resumen": "Beam Therapeutics trades around US$26.45 after a mixed share price record, and the key issue now is whether that level can be squared with what the business currently delivers in sales. For a stock that has already put long term holders through a wide range of outcomes, the current quotation raises ",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 22:06 UTC",
+          "url": "https://finnhub.io/api/news?id=1cb60b257f8647c75a65645922d46578e897df49e38059df31deb053cd8525a4",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "OCUL": {
       "nombre": "OCUL",
-      "noticias": [],
-      "nivel": "ok",
-      "total": 0
+      "noticias": [
+        {
+          "ticker": "OCUL",
+          "titulo": "Ocular Therapeutix (OCUL) Stock May Look Fully Priced For Its Sales Base",
+          "resumen": "Ocular Therapeutix has seen a sharp pullback in its share price, and that kind of swing naturally raises a key question for you as an investor. Is the current market value of the stock still in line with what the business is generating in sales. Over the past year, the share price has fallen 57.2%, ",
+          "fuente": "Yahoo",
+          "fecha": "01 Jan 2027 05:08 UTC",
+          "url": "https://finnhub.io/api/news?id=6127d7bd35cb79a9de56212297bbd10fa065b39c08809bac400756c32ebacd15",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        }
+      ],
+      "nivel": "azul",
+      "total": 1
     },
     "CAI": {
       "nombre": "CAI",
       "noticias": [
+        {
+          "ticker": "CAI",
+          "titulo": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
+          "resumen": "Investing.com - U.S. stock index futures pointed lower on Thursday, as Wall Street headed into the final trading session of 2026 on a cautious note. Hawkish signals from the Federal Reserve’s latest meeting minutes, lingering doubts over the returns on artificial intelligence investment and renewed ",
+          "fuente": "Yahoo",
+          "fecha": "31 Dec 2026 12:30 UTC",
+          "url": "https://finnhub.io/api/news?id=8820d409819687d2cf2e3696919b9abcc9873b3c11d10956dcb9d3928d52bff2",
+          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+          "urgente": false,
+          "nivel": "azul",
+          "badge": "🔵"
+        },
         {
           "ticker": "CAI",
           "titulo": "CAI Stock Gains After Hours On S&P SmallCap 600 Inclusion While PZZA Stock Slips On Ouster",
@@ -207,21 +282,9 @@
           "urgente": false,
           "nivel": "azul",
           "badge": "🔵"
-        },
-        {
-          "ticker": "CAI",
-          "titulo": "Caris Life Sciences: Some Uncertainties For Their Early Cancer Detection Test, But Attractive Reward/Risk",
-          "resumen": "The bull case for Caris Life Sciences: its sequencing data supports a narrow moat, while Caris Detect coverage remains uncertain.",
-          "fuente": "SeekingAlpha",
-          "fecha": "29 Dec 2026 03:11 UTC",
-          "url": "https://finnhub.io/api/news?id=7e82948c634587ea6548e0be7fb9dbafabe4ac431398a732fa076cc7a4e0662b",
-          "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1495638667/image_1495638667.jpg?io=getty-c-og",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
         }
       ],
-      "nivel": "rojo",
+      "nivel": "azul",
       "total": 4
     },
     "GPCR": {
@@ -245,22 +308,9 @@
     },
     "ABVX": {
       "nombre": "ABVX",
-      "noticias": [
-        {
-          "ticker": "ABVX",
-          "titulo": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
-          "resumen": "European equities traded in the US as American depositary receipts were slightly higher on Monday mo",
-          "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 16:25 UTC",
-          "url": "https://finnhub.io/api/news?id=cf8efce49769286275804b3064b6ea1d126a583e363c5ebf00b461ccc8e9be4b",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": true,
-          "nivel": "rojo",
-          "badge": "🔴"
-        }
-      ],
-      "nivel": "rojo",
-      "total": 1
+      "noticias": [],
+      "nivel": "ok",
+      "total": 0
     },
     "VERA": {
       "nombre": "VERA",
@@ -276,22 +326,10 @@
           "urgente": true,
           "nivel": "rojo",
           "badge": "🔴"
-        },
-        {
-          "ticker": "VERA",
-          "titulo": "Why Vera Therapeutics Stock Topped the Market Today",
-          "resumen": "An analyst reiterated his extremely bullish take on the biotech.",
-          "fuente": "Yahoo",
-          "fecha": "28 Dec 2026 23:30 UTC",
-          "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
-          "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-          "urgente": false,
-          "nivel": "azul",
-          "badge": "🔵"
         }
       ],
       "nivel": "rojo",
-      "total": 2
+      "total": 1
     },
     "ACRV": {
       "nombre": "ACRV",
@@ -344,36 +382,12 @@
     }
   },
   "resumen": {
-    "total_noticias": 19,
-    "tickers_con_noticias": 8,
-    "alertas_urgentes": 5,
-    "sin_noticias": 9
+    "total_noticias": 22,
+    "tickers_con_noticias": 10,
+    "alertas_urgentes": 3,
+    "sin_noticias": 7
   },
   "todas_noticias": [
-    {
-      "ticker": "ABVX",
-      "titulo": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
-      "resumen": "European equities traded in the US as American depositary receipts were slightly higher on Monday mo",
-      "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 16:25 UTC",
-      "url": "https://finnhub.io/api/news?id=cf8efce49769286275804b3064b6ea1d126a583e363c5ebf00b461ccc8e9be4b",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
-    {
-      "ticker": "CAI",
-      "titulo": "Caris Life Sciences: Some Uncertainties For Their Early Cancer Detection Test, But Attractive Reward/Risk",
-      "resumen": "The bull case for Caris Life Sciences: its sequencing data supports a narrow moat, while Caris Detect coverage remains uncertain.",
-      "fuente": "SeekingAlpha",
-      "fecha": "29 Dec 2026 03:11 UTC",
-      "url": "https://finnhub.io/api/news?id=7e82948c634587ea6548e0be7fb9dbafabe4ac431398a732fa076cc7a4e0662b",
-      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1495638667/image_1495638667.jpg?io=getty-c-og",
-      "urgente": true,
-      "nivel": "rojo",
-      "badge": "🔴"
-    },
     {
       "ticker": "VERA",
       "titulo": "Vera Therapeutics (VERA) Following FDA Priority Review Has Valuation Back In Focus",
@@ -423,36 +437,24 @@
       "badge": "🔴"
     },
     {
-      "ticker": "ARGX",
-      "titulo": "KMDA or ARGX: Which Is the Better Value Stock Right Now?",
-      "resumen": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
-      "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 15:40 UTC",
-      "url": "https://finnhub.io/api/news?id=2bf3f772105dc567807042c180b7a412e053b14177358a677f8f7af12f6ee3d8",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "ticker": "ALNY",
+      "titulo": "The Russell 1,000's Biggest Winners And Losers Of 2026",
+      "resumen": "In total, 28 stocks in the Russell 1000 index more than doubled in price this year, compared to 32 that lost more than half of their value.",
+      "fuente": "SeekingAlpha",
+      "fecha": "01 Jan 2027 01:20 UTC",
+      "url": "https://finnhub.io/api/news?id=8bc573f18d907832fbc8adecea0ed7bea9cab884a789fbb733b49d0652352c31",
+      "imagen": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2185702612/image_2185702612.jpg?io=getty-c-og",
       "urgente": false,
       "nivel": "azul",
       "badge": "🔵"
     },
     {
-      "ticker": "VKTX",
-      "titulo": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
-      "resumen": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
+      "ticker": "OCUL",
+      "titulo": "Ocular Therapeutix (OCUL) Stock May Look Fully Priced For Its Sales Base",
+      "resumen": "Ocular Therapeutix has seen a sharp pullback in its share price, and that kind of swing naturally raises a key question for you as an investor. Is the current market value of the stock still in line with what the business is generating in sales. Over the past year, the share price has fallen 57.2%, ",
       "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 20:50 UTC",
-      "url": "https://finnhub.io/api/news?id=8123d9dc55c2b6b1742c648680ac14939b8e166adf6574f7274762b181c40708",
-      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
-      "urgente": false,
-      "nivel": "azul",
-      "badge": "🔵"
-    },
-    {
-      "ticker": "VERA",
-      "titulo": "Why Vera Therapeutics Stock Topped the Market Today",
-      "resumen": "An analyst reiterated his extremely bullish take on the biotech.",
-      "fuente": "Yahoo",
-      "fecha": "28 Dec 2026 23:30 UTC",
-      "url": "https://finnhub.io/api/news?id=b32a30ffb666010c40006d2479c38062eebefb717b787d7536afd5cdc381743f",
+      "fecha": "01 Jan 2027 05:08 UTC",
+      "url": "https://finnhub.io/api/news?id=6127d7bd35cb79a9de56212297bbd10fa065b39c08809bac400756c32ebacd15",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
@@ -573,6 +575,78 @@
       "fuente": "Yahoo",
       "fecha": "31 Dec 2026 00:04 UTC",
       "url": "https://finnhub.io/api/news?id=54256b82ed52a7ce823462aee000cd64dc340737834552969302b9861e5da03b",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Could Viking Therapeutics Be the Next Eli Lilly? Here's What Has to Go Right in 2027.",
+      "resumen": "The biotech might struggle to become self-sustaining, which makes it hard to see how it'd become a pharma juggernaut.",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 10:22 UTC",
+      "url": "https://finnhub.io/api/news?id=3fb4c04d04704919aefa00ff5a1cb702e6a4e771977e9133845aa9ed016e744e",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "ALNY",
+      "titulo": "Biogen Stock's Run Was Readable Early, Just Faintly",
+      "resumen": "If you missed the run in Biogen stock, it's easy to assume nobody could have seen it coming. The shares returned about 72%, dividends included, between December 29, 2025 and December 30, 2026. Over that year, what Biogen calls its growth portfolio came to make up most of its core drug sales. The fir",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 11:55 UTC",
+      "url": "https://finnhub.io/api/news?id=1a3d47e607e9f0b4c9c049cd9d42aabdd3c7b8316fd13127b35fa97d2211505f",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "CAI",
+      "titulo": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
+      "resumen": "Investing.com - U.S. stock index futures pointed lower on Thursday, as Wall Street headed into the final trading session of 2026 on a cautious note. Hawkish signals from the Federal Reserve’s latest meeting minutes, lingering doubts over the returns on artificial intelligence investment and renewed ",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 12:30 UTC",
+      "url": "https://finnhub.io/api/news?id=8820d409819687d2cf2e3696919b9abcc9873b3c11d10956dcb9d3928d52bff2",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "DYN",
+      "titulo": "Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s Biggest Bets",
+      "resumen": "The new ETF's top holdings are AstraZeneca at roughly 4.4%, followed by Vir Biotechnology at 3.7%, Alnylam Pharmaceuticals at 3.7%, Eli Lilly & Co. at 3.6%, and Exelixis at 3.4%.",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 18:31 UTC",
+      "url": "https://finnhub.io/api/news?id=f13b9fbb2d4971d7630fd988d033478d58fd037840fd033d3d12467c14786619",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "VKTX",
+      "titulo": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts",
+      "resumen": "With a new year gearing up, now’s the perfect time to go looking for the high-upside stocks to refill the portfolio. Everyone has their own preferences when it comes to building an investment portfolio for high growth, but a few factors will always stand out. Chief among these is the average upside,",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 19:00 UTC",
+      "url": "https://finnhub.io/api/news?id=0439863cff1f90898223d6790a3236d18d522a99c7eff904d932a6f8d0406e39",
+      "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
+      "urgente": false,
+      "nivel": "azul",
+      "badge": "🔵"
+    },
+    {
+      "ticker": "BEAM",
+      "titulo": "Has Beam Therapeutics (BEAM) Fallen Too Far For Its Sales Base?",
+      "resumen": "Beam Therapeutics trades around US$26.45 after a mixed share price record, and the key issue now is whether that level can be squared with what the business currently delivers in sales. For a stock that has already put long term holders through a wide range of outcomes, the current quotation raises ",
+      "fuente": "Yahoo",
+      "fecha": "31 Dec 2026 22:06 UTC",
+      "url": "https://finnhub.io/api/news?id=1cb60b257f8647c75a65645922d46578e897df49e38059df31deb053cd8525a4",
       "imagen": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
       "urgente": false,
       "nivel": "azul",
